@@ -1,59 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《眼科啓蒙》（田直方，文政七年序，千葉大學附屬圖書館亥鼻分館，國書 300055625） / Ganka keimō — A Japanese Introduction to Ophthalmology (Preface, 1824)</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>GitHub</publisher><idno type="URL">https://github.com/poplolioi11/chiba-300055625-ganka-keimo/releases/tag/v0.1.0</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「眼科啓蒙」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300055625">93765</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>〔 〕標小字與訓點，雙行作〔右｜左〕。〖 〗為暫讀，□ 為未辨。閱讀本略去部分旁訓及返點，校讀請核對逐欄本。 Each ab represents one vertical column. Paired bracket spans, including short headings and annotations, are encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text xml:lang="lzh"><body><div><head>眼科啓蒙</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/0"/>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《眼科啓蒙》（田直方，文政七年序，千葉大學附屬圖書館亥鼻分館，國書 300055625） / Ganka keimō — A Japanese Introduction to Ophthalmology (Preface, 1824)</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>GitHub</publisher><idno type="URL">https://github.com/poplolioi11/chiba-300055625-ganka-keimo/releases/tag/v0.2.0</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「眼科啓蒙」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300055625">93765</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>〔 〕標小字與訓點，雙行作〔右｜左〕。〖 〗為暫讀，□ 為未辨。閱讀本略去部分旁訓及返點，校讀請核對逐欄本。 Each ab represents one vertical column. Paired bracket spans, including short headings and annotations, are encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text xml:lang="lzh"><body><div><head>眼科啓蒙</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/0"/>
 <pb n="002" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/1"/>
 <pb n="003" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/2"/>
-<ab xml:id="c003L01" type="label" n="L01">刻眼科啓蒙敘</ab>
+<ab xml:id="c003L01" type="label" n="L01">刻眼科啓蒙叙</ab>
 <ab xml:id="c003L02" type="column" n="L02">古諺曰、盡<hi rend="bracketed">シ</hi>信<hi rend="bracketed">レ</hi>書不<hi rend="bracketed">レ</hi>如<hi rend="bracketed">レ</hi>無<hi rend="bracketed">レ</hi>書矣、宜乎<hi rend="bracketed">カナ</hi>、諸家偏什雖</ab>
 <ab xml:id="c003L03" type="column" n="L03">衆<hi rend="bracketed">トレ</hi>頗失焉、世々相<hi rend="bracketed">ヒ</hi>継<hi rend="bracketed">キ</hi>方書無<hi rend="bracketed">レ</hi>數爾、歳<hi rend="bracketed">ナ</hi>雖<hi rend="bracketed">三</hi>天下之</ab>
-<ab xml:id="c003L04" type="column" n="L04">豪俊所<hi rend="bracketed">ノト二</hi>輯録<hi rend="bracketed">スル一</hi>殆作<hi rend="bracketed">二</hi>五里<hi rend="bracketed">ノ</hi>霧<hi rend="bracketed">一</hi>、且<hi rend="bracketed">レ</hi>孰<hi rend="bracketed">ヲカ</hi>得<hi rend="bracketed">トシ</hi>孰<hi rend="bracketed">カ</hi>失<hi rend="bracketed">トセン</hi>、雖<hi rend="bracketed">三</hi>間<hi rend="bracketed">々</hi></ab>
+<ab xml:id="c003L04" type="column" n="L04">豪俊所<hi rend="bracketed"><unclear>ノト</unclear>二</hi>輯録<hi rend="bracketed">スル一</hi>殆作<hi rend="bracketed">二</hi>五里<hi rend="bracketed">ノ</hi>霧<hi rend="bracketed">一</hi>其<hi rend="bracketed">レ</hi>孰<hi rend="bracketed">ヨカ</hi>得<hi rend="bracketed"><unclear>カトシ</unclear></hi>孰<hi rend="bracketed">カ</hi>失<hi rend="bracketed">トセン</hi>、雖<hi rend="bracketed">三</hi>問</ab>
 <ab xml:id="c003L05" type="column" n="L05">有<hi rend="bracketed">ト二</hi>治驗<hi rend="bracketed">一</hi>、而亦有<hi rend="bracketed">二</hi>偏僻<hi rend="bracketed">一</hi>、慌忙紛擾<hi rend="bracketed">ヲ</hi>爲<hi rend="bracketed">二</hi>得失<hi rend="bracketed">一</hi>、豈<hi rend="bracketed">ニ</hi>可<hi rend="bracketed">三</hi>能</ab>
-<ab xml:id="c003L06" type="column" n="L06">達<hi rend="bracketed">二</hi>事<hi rend="bracketed">ノ</hi>變<hi rend="bracketed">ニ一</hi>、或區々<hi rend="bracketed">タル</hi>杜撰妄誕、往々欺<hi rend="bracketed">レ</hi>人耳矣、粤<hi rend="bracketed">イニ</hi>先</ab>
-<ab xml:id="c003L07" type="column" n="L07">生歎<hi rend="bracketed">二</hi>眼科有<hi rend="bracketed">ト</hi>流<hi rend="bracketed">ノ</hi>慣然<hi rend="bracketed">トシテ</hi>焉自放<hi rend="bracketed">セルヲ一</hi>矣、未<hi rend="bracketed">三</hi>曾<hi rend="bracketed">テ</hi>見<hi rend="bracketed">二</hi>辨析精詳<hi rend="bracketed">ヲ</hi></ab>
+<ab xml:id="c003L06" type="column" n="L06">達<hi rend="bracketed">二</hi>事<hi rend="bracketed">ノ</hi>變<hi rend="bracketed">ニ一</hi>或區々<hi rend="bracketed">タル</hi>杜撰妄誕、往々欺<hi rend="bracketed">レ</hi>人耳矣、奥<hi rend="bracketed">イテ</hi>先</ab>
+<ab xml:id="c003L07" type="column" n="L07">生歎<hi rend="bracketed">二</hi>眼科有<hi rend="bracketed">ト</hi>流<hi rend="bracketed">ノ</hi>慣然<hi rend="bracketed">トシテ</hi>焉自放<hi rend="bracketed"><unclear>セラ</unclear>一</hi>矣、未<hi rend="bracketed">三</hi>曾<hi rend="bracketed">テ</hi>見<hi rend="bracketed">二</hi>辨折精詳<hi rend="bracketed">ヲ</hi></ab>
 <ab xml:id="c003L08" type="column" n="L08">足<hi rend="bracketed">下</hi>以啓<hi rend="bracketed">中</hi>發<hi rend="bracketed">スルニ</hi>蒙學<hi rend="bracketed">ヲ上</hi>者<hi rend="bracketed">ヲ一</hi>、惟夫<hi rend="bracketed">レ</hi>醫治<hi rend="bracketed">ハ</hi>特<hi rend="bracketed">ニ</hi>貴<hi rend="bracketed">レ</hi>達<hi rend="bracketed">二</hi>其事<hi rend="bracketed">ノ</hi>變<hi rend="bracketed">ニ一</hi>、不<hi rend="bracketed">二</hi></ab>
-<ab xml:id="c003L09" type="column" n="L09">肯<hi rend="bracketed">テ</hi>復<hi rend="bracketed">タ</hi>抱<hi rend="bracketed">二</hi>其<hi rend="bracketed">ノ</hi>百家之論説<hi rend="bracketed">一</hi>、臨<hi rend="bracketed">レ</hi>事試<hi rend="bracketed">レ</hi>之<hi rend="bracketed">ヲ</hi>夕<hi rend="bracketed">ニ</hi>思<hi rend="bracketed">ヒ</hi>朝<hi rend="bracketed">ニ</hi>辨<hi rend="bracketed">ス</hi>、獨得</ab>
-<ab xml:id="c003L10" type="column" n="L10">之術、諸家所難<hi rend="bracketed">スルレ</hi>考窮析衷<hi rend="bracketed">ヲ</hi>著<hi rend="bracketed">二</hi>琢磨<hi rend="bracketed">ノ</hi>功<hi rend="bracketed">ヲ一</hi>、于有二篇</ab>
+<ab xml:id="c003L09" type="column" n="L09">肯<hi rend="bracketed">テ</hi>復<hi rend="bracketed">タ</hi>抱<hi rend="bracketed">二</hi>其<hi rend="bracketed">ノ</hi>百家之論説<hi rend="bracketed">一</hi>、臨<hi rend="bracketed">レ</hi>事試<hi rend="bracketed">レ</hi>之<hi rend="bracketed">ヲ</hi>夕<hi rend="bracketed">ニ</hi>思<hi rend="bracketed">ヒ</hi>朝<hi rend="bracketed">ニ</hi>辨<hi rend="bracketed"><unclear>ス</unclear></hi>、獨得</ab>
+<ab xml:id="c003L10" type="column" n="L10">之術、諸家所<hi rend="bracketed">レ</hi>難<hi rend="bracketed">スル</hi>考窮折衷<hi rend="bracketed">ヲ</hi>著<hi rend="bracketed">二</hi>琢磨<hi rend="bracketed">ノ</hi>功<hi rend="bracketed">ヲ一</hi>、于有二篇</ab>
 <pb n="004" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/3"/>
-<ab xml:id="c004R01" type="column" n="R01">一百章也、鍼眼磨目等、臻<hi rend="bracketed">テハ二</hi>於手術<hi rend="bracketed">ヲ</hi>施<hi rend="bracketed">スニ一サ</hi>、未<hi rend="bracketed">タレ</hi>及<hi rend="bracketed">二</hi>古人<hi rend="bracketed">ニ一</hi>乎<hi rend="bracketed">モ</hi>、</ab>
-<ab xml:id="c004R02" type="column" n="R02">況<hi rend="bracketed">ヤ</hi>於<hi rend="bracketed">二</hi>庸醫<hi rend="bracketed">一</hi>、或説<hi rend="bracketed">二</hi>未發理<hi rend="bracketed">一</hi>、更作<hi rend="bracketed">リ二</hi>一家<hi rend="bracketed">ヲ一</hi>、豈<hi rend="bracketed">ニ</hi>敢非<hi rend="bracketed">レ</hi>求<hi rend="bracketed">二</hi>聞達<hi rend="bracketed">一</hi></ab>
-<ab xml:id="c004R03" type="column" n="R03">矣、欲<hi rend="bracketed">レ</hi>具<hi rend="bracketed">フヲ二</hi>初學<hi rend="bracketed">ノ</hi>參考<hi rend="bracketed">ニ一</hi>耳、然<hi rend="bracketed">レ</hi>其蘊奥之精深<hi rend="bracketed">ハ</hi>、非<hi rend="bracketed">三</hi>毛穎<hi rend="bracketed">ノ</hi></ab>
-<ab xml:id="c004R04" type="column" n="R04">所<hi rend="bracketed">ノ二</hi>能<hi rend="bracketed">ノ</hi>盡<hi rend="bracketed">一</hi>也、學者不用<hi rend="bracketed">レ</hi>意<hi rend="bracketed">ヲ</hi>、則玉石俱<hi rend="bracketed">ニ</hi>混<hi rend="bracketed">セン</hi>、冀<hi rend="bracketed">フハ</hi>後學<hi rend="bracketed">ノ</hi>士</ab>
+<ab xml:id="c004R01" type="column" n="R01">一百章也、鍼眼磨目等、臻<hi rend="bracketed">テハ二</hi>於手術<hi rend="bracketed">ヲ</hi>施<hi rend="bracketed">スニ一</hi>、未<hi rend="bracketed">レ</hi>及<hi rend="bracketed">二</hi>古人<hi rend="bracketed">モ一</hi>乎、</ab>
+<ab xml:id="c004R02" type="column" n="R02">況<hi rend="bracketed">ヤ</hi>於<hi rend="bracketed">二</hi>庸醫<hi rend="bracketed">一</hi>或説<hi rend="bracketed">二</hi>未發理<hi rend="bracketed">一</hi>、更作<hi rend="bracketed">リ二</hi>一家<hi rend="bracketed">ヲ一</hi>、豈<hi rend="bracketed">ニ</hi>敢非<hi rend="bracketed">レ</hi>求<hi rend="bracketed">二</hi>聞達<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c004R03" type="column" n="R03">矣、欲<hi rend="bracketed">レ</hi>具<hi rend="bracketed">フヲ二</hi>初學<hi rend="bracketed">ノ</hi>參考<hi rend="bracketed">ニ一</hi>耳、然<hi rend="bracketed">モ</hi>其蘊奥之精深<hi rend="bracketed">ハ</hi>、非<hi rend="bracketed">三</hi>毛穎<hi rend="bracketed">ノ</hi></ab>
+<ab xml:id="c004R04" type="column" n="R04">所<hi rend="bracketed">ノ二</hi>能<hi rend="bracketed">ク</hi>盡<hi rend="bracketed">一</hi>也、學者不<hi rend="bracketed">レ</hi>用<hi rend="bracketed">レ</hi>意<hi rend="bracketed">ヲ</hi>、則玉石俱<hi rend="bracketed">ニ</hi>混<hi rend="bracketed">セン</hi>、冀<hi rend="bracketed"><unclear>ソハ</unclear></hi>後學<hi rend="bracketed">ノ</hi>士</ab>
 <ab xml:id="c004R05" type="column" n="R05">勿<hi rend="bracketed">二</hi>謬誤<hi rend="bracketed">スルコト一</hi>、復<hi rend="bracketed">タ</hi>恐<hi rend="bracketed">ハ</hi>不<hi rend="bracketed">レ</hi>盡<hi rend="bracketed">二</hi>書言<hi rend="bracketed">一</hi>矣、</ab>
 <ab xml:id="c004R06" type="label" n="R06">文政甲申年孟秋</ab>
 <ab xml:id="c004R07" type="label" n="R07">門人　武州　川元永撰</ab>
 <ab xml:id="c004L01" type="label" n="L01">眼科啓蒙目録</ab>
 <ab xml:id="c004L02" type="column" n="L02">睫毛篇第一</ab>
 <ab xml:id="c004L03" type="column" n="L03">睫毛内刺　重睫</ab>
-<ab xml:id="c004L04" type="column" n="L04">睫毛眵暗</ab>
+<ab xml:id="c004L04" type="column" n="L04">睫毛眊暗</ab>
 <ab xml:id="c004L05" type="column" n="L05">眼瞼篇第二</ab>
-<ab xml:id="c004L06" type="column" n="L06">眼瞼開着　瞼着眼球</ab>
+<ab xml:id="c004L06" type="column" n="L06">眼瞼閉着　瞼着眼球</ab>
 <ab xml:id="c004L07" type="column" n="L07">焮腫　水腫</ab>
 <ab xml:id="c004L08" type="column" n="L08">固結腫　諸腫</ab>
 <ab xml:id="c004L09" type="column" n="L09">瘤　瘻瘡</ab>
-<ab xml:id="c004L10" type="column" n="L10">飼瘤　疣</ab>
+<ab xml:id="c004L10" type="column" n="L10">餬瘤　疣</ab>
 <pb n="005" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/4"/>
 <ab xml:id="c005R01" type="column" n="R01">水泡　渋刺</ab>
 <ab xml:id="c005R02" type="column" n="R02">乾燥　上瞼低垂</ab>
 <ab xml:id="c005R03" type="column" n="R03">眼瞼外反　内巻</ab>
 <ab xml:id="c005R04" type="column" n="R04">腫硬　赤爛</ab>
-<ab xml:id="c005R05" type="column" n="R05">掻痒　眼瞼<unclear>瞤</unclear>動</ab>
+<ab xml:id="c005R05" type="column" n="R05">掻痒　眼瞼<unclear>亟</unclear>動</ab>
 <ab xml:id="c005R06" type="column" n="R06">攣急　兎眼</ab>
 <ab xml:id="c005R07" type="column" n="R07">疫毒腫</ab>
 <ab xml:id="c005R08" type="column" n="R08">涙管篇第三</ab>
 <ab xml:id="c005R09" type="column" n="R09">眼目乾燥　涙出不止</ab>
 <ab xml:id="c005R10" type="column" n="R10">眼眵　涙囊瘻</ab>
-<ab xml:id="c005L01" type="column" n="L01">涙囊蓄水腫　偸鍼眼</ab>
+<ab xml:id="c005L01" type="column" n="L01">涙囊蓄水腫　偷鍼眼</ab>
 <ab xml:id="c005L02" type="column" n="L02">内眥瘜肉　涙阜毀損</ab>
 <ab xml:id="c005L03" type="column" n="L03">大眥汚穢　眼眥爛蝕</ab>
-<ab xml:id="c005L04" type="column" n="L04">白膜篇第四</ab>
+<ab xml:id="c005L04" type="column" n="L04">白膜第四</ab>
 <ab xml:id="c005L05" type="column" n="L05">白膜焮腫　疫毒腫</ab>
-<ab xml:id="c005L06" type="column" n="L06">山徴毒眼　疥癬眼</ab>
+<ab xml:id="c005L06" type="column" n="L06">山黴毒眼　疥癬眼</ab>
 <ab xml:id="c005L07" type="column" n="L07">痘毒眼　胎毒眼</ab>
 <ab xml:id="c005L08" type="column" n="L08">疼痛眼　白膜脉腫</ab>
 <ab xml:id="c005L09" type="column" n="L09">白膜血班　膿疱</ab>
-<ab xml:id="c005L10" type="column" n="L10">水泡　顆肉</ab>
+<ab xml:id="c005L10" type="column" n="L10">水疱　顆肉</ab>
 <pb n="006" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/5"/>
 <ab xml:id="c006R01" type="column" n="R01">潰瘍　諸膜病</ab>
-<ab xml:id="c006R02" type="column" n="R02">裏醫　砂塵眼</ab>
+<ab xml:id="c006R02" type="column" n="R02">裏翳　砂塵眼</ab>
 <ab xml:id="c006R03" type="column" n="R03">角膜篇第五</ab>
 <ab xml:id="c006R04" type="column" n="R04">角膜曇暗　翳</ab>
 <ab xml:id="c006R05" type="column" n="R05">角膜汚點　翅翳</ab>
@@ -66,7 +66,7 @@
 <ab xml:id="c006L02" type="column" n="L02">瘤　瞤動</ab>
 <ab xml:id="c006L03" type="column" n="L03">葡萄膜篇第七</ab>
 <ab xml:id="c006L04" type="column" n="L04">瞳孔濶大　瞳孔収小</ab>
-<ab xml:id="c006L05" type="column" n="L05">瞳子陷缺　突岀</ab>
+<ab xml:id="c006L05" type="column" n="L05">瞳子陷缺　突出</ab>
 <ab xml:id="c006L06" type="column" n="L06">外障　中障</ab>
 <ab xml:id="c006L07" type="column" n="L07">蟹睛　瞳孔不動</ab>
 <ab xml:id="c006L08" type="column" n="L08">水様液篇第八</ab>
@@ -75,7 +75,7 @@
 <pb n="007" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/6"/>
 <ab xml:id="c007R01" type="column" n="R01">水様液渾濁　漏泄</ab>
 <ab xml:id="c007R02" type="column" n="R02">水晶液篇第九</ab>
-<ab xml:id="c007R03" type="column" n="R03">内障　水晶液突出</ab>
+<ab xml:id="c007R03" type="column" n="R03">内障　水<unclear>晶</unclear>液突出</ab>
 <ab xml:id="c007R04" type="column" n="R04">硝子液篇第十</ab>
 <ab xml:id="c007R05" type="column" n="R05">緑眼　硝子液突出</ab>
 <ab xml:id="c007R06" type="column" n="R06">網膜篇第十一</ab>
@@ -87,122 +87,122 @@
 <ab xml:id="c007L02" type="column" n="L02">斜視眼　大患後生翳</ab>
 <ab xml:id="c007L03" type="column" n="L03">總括第十二</ab>
 <ab xml:id="c007L04" type="column" n="L04">瘡瘍　創傷眼</ab>
-<ab xml:id="c007L05" type="column" n="L05">室女逆經　上氣膜</ab>
+<ab xml:id="c007L05" type="column" n="L05">室女逆經　上氣瞙</ab>
 <pb n="008" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/7"/>
 <ab xml:id="c008R01" type="label" n="R01">眼科啓蒙目録終</ab>
 <ab xml:id="c008L01" type="label" n="L01">眼科啓蒙</ab>
 <ab xml:id="c008L02" type="label" n="L02">淡海　田直方季大父著述</ab>
 <ab xml:id="c008L03" type="label" n="L03">川元永仲貞校</ab>
 <ab xml:id="c008L04" type="label" n="L04">總論</ab>
-<ab xml:id="c008L05" type="column" n="L05">夫眼目之爲要也、随<hi rend="bracketed">レ</hi>所<hi rend="bracketed">レ</hi>適<hi rend="bracketed">レ</hi>意<hi rend="bracketed">ノ</hi>、而遠近巨細洎<hi rend="bracketed">二</hi>於乾</ab>
-<ab xml:id="c008L06" type="column" n="L06">坤間<hi rend="bracketed">一</hi>者、其<hi rend="bracketed">ノ</hi>形體光彩、曽<hi rend="bracketed">テ</hi>無<hi rend="bracketed">レ</hi>不<hi rend="bracketed">二</hi>辨知<hi rend="bracketed">セ一</hi>焉、宜乎、稱<hi rend="bracketed">二</hi>人</ab>
+<ab xml:id="c008L05" type="column" n="L05">夫眼目之爲要也、随<hi rend="bracketed">レ</hi>所<hi rend="bracketed">レ</hi>適<hi rend="bracketed">レ</hi>意<hi rend="bracketed">ノ</hi>、而遠近巨細滿<hi rend="bracketed">二</hi>於乾</ab>
+<ab xml:id="c008L06" type="column" n="L06">坤間<hi rend="bracketed">一</hi>者、其<hi rend="bracketed">ノ</hi>形體光彩、曾<hi rend="bracketed">テ</hi>無<hi rend="bracketed">レ</hi>不<hi rend="bracketed">二</hi>辨知<hi rend="bracketed">セ一</hi>焉、宜乎、稱<hi rend="bracketed">二</hi>人</ab>
 <ab xml:id="c008L07" type="column" n="L07">身神<hi rend="bracketed">一</hi>也、然<hi rend="bracketed">レ</hi>禍福有<hi rend="bracketed">レ</hi>所<hi rend="bracketed">レ</hi>命、遽然、而有<hi rend="bracketed">下</hi>病<hi rend="bracketed">二</hi>其患<hi rend="bracketed">一</hi>者<hi rend="bracketed">上</hi>也、</ab>
 <ab xml:id="c008L08" type="column" n="L08">欲<hi rend="bracketed">レ</hi>療<hi rend="bracketed">レ</hi>之則先眼目之體用不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">レ</hi>弗<hi rend="bracketed">レ</hi>詳乎、蓋僅小分部、</ab>
-<ab xml:id="c008L09" type="column" n="L09">齊如然具<hi rend="bracketed">二</hi>神機<hi rend="bracketed">ニ一</hi>、盤々焉因々焉、而各爲<hi rend="bracketed">二</hi>其用<hi rend="bracketed">一</hi>也<hi rend="bracketed">ト</hi>、學</ab>
+<ab xml:id="c008L09" type="column" n="L09">齊如然具<hi rend="bracketed">二</hi>神機<hi rend="bracketed">ニ一</hi>、盤々焉困々焉、而各爲<hi rend="bracketed">二</hi>其用<hi rend="bracketed">一</hi>也<hi rend="bracketed">ト</hi>、學</ab>
 <ab xml:id="c008L10" type="column" n="L10">者不<hi rend="bracketed">レ</hi>用<hi rend="bracketed">レ</hi>心、則不能<hi rend="bracketed">レ</hi>明<hi rend="bracketed">二</hi>微細妙處<hi rend="bracketed">一</hi>也、能明<hi rend="bracketed">レ</hi>體用<hi rend="bracketed">ヲ</hi>、則臻<hi rend="bracketed">レ</hi>施<hi rend="bracketed">レ</hi>治、</ab>
 <pb n="009" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/8"/>
-<ab xml:id="c009R01" type="column" n="R01">而得<hi rend="bracketed">レ</hi>功矣<hi rend="bracketed">ヘシ</hi>、殆如<hi rend="bracketed">二</hi>熟路行<hi rend="bracketed">一</hi>乎、慌忙則不能<hi rend="bracketed">レ</hi>免<hi rend="bracketed">二</hi>雪</ab>
+<ab xml:id="c009R01" type="column" n="R01">而得<hi rend="bracketed">レ</hi>功奏<hi rend="bracketed">フレ</hi>効殆如<hi rend="bracketed">二</hi>熟路行<hi rend="bracketed">一</hi>乎、慌忙則不能<hi rend="bracketed">レ</hi>免<hi rend="bracketed">二</hi>雪</ab>
 <ab xml:id="c009R02" type="column" n="R02">上加<hi rend="bracketed">レ</hi>霜之謬誤<hi rend="bracketed">一</hi>也凡目之視<hi rend="bracketed">レ</hi>物、猶<hi rend="bracketed">ヲ三</hi>眼鏡移<hi rend="bracketed">二</hi>萬物<hi rend="bracketed">一</hi>、蓋</ab>
 <ab xml:id="c009R03" type="column" n="R03">蘭人解<hi rend="bracketed">レ</hi>眼球、而如<hi rend="bracketed">二</hi>硝子<hi rend="bracketed">一</hi>者、有<hi rend="bracketed">二</hi>幾個<hi rend="bracketed">一</hi>以推考之、種々</ab>
 <ab xml:id="c009R04" type="column" n="R04">製<hi rend="bracketed">二</hi>眼鏡<hi rend="bracketed">一</hi>、而萬物自由爲<hi rend="bracketed">二</hi>寫得<hi rend="bracketed">一</hi>也、故今相<hi rend="bracketed">二</hi>反之<hi rend="bracketed">一</hi>、以<hi rend="bracketed">レ</hi>眼鏡</ab>
 <ab xml:id="c009R05" type="column" n="R05">考、乃視<hi rend="bracketed">レ</hi>物理明也、雖<hi rend="bracketed">レ</hi>然人之視<hi rend="bracketed">二</hi>萬物<hi rend="bracketed">一</hi>各有<hi rend="bracketed">二</hi>號<hi rend="bracketed">レ</hi>神者<hi rend="bracketed">一</hi></ab>
-<ab xml:id="c009R06" type="column" n="R06">而萬物來移<hi rend="bracketed">ル</hi>爲<hi rend="bracketed">レ</hi>自得也、其自知之理、軋靈妙而非<hi rend="bracketed">レ</hi></ab>
+<ab xml:id="c009R06" type="column" n="R06">而萬物來移<hi rend="bracketed">ルヲ</hi>爲<hi rend="bracketed">レ</hi>自得也、其自知之理、<unclear>軋</unclear>靈妙而非<hi rend="bracketed">レ</hi></ab>
 <ab xml:id="c009R07" type="column" n="R07">可<hi rend="bracketed">レ</hi>得<hi rend="bracketed">レ</hi>測乎、蓋神通路解體新書曰<hi rend="bracketed">二</hi>神經<hi rend="bracketed">一</hi>也、乃目目</ab>
 <ab xml:id="c009R08" type="column" n="R08">有<hi rend="bracketed">二</hi>瞳神經<hi rend="bracketed">一</hi>、視神經等具<hi rend="bracketed">一</hi>也、其神經中、有白色粘汁</ab>
-<ab xml:id="c009R09" type="column" n="R09">是<hi rend="bracketed">ヲ</hi>也醫範綱提曰<hi rend="bracketed">二</hi>靈液<hi rend="bracketed">一</hi>也、茲汁中寓<hi rend="bracketed">二</hi>於彼神<hi rend="bracketed">一</hi>也、畢萬</ab>
-<ab xml:id="c009R10" type="column" n="R10">物來寫之理、依<hi rend="bracketed">二</hi>器物<hi rend="bracketed">一</hi>、而可<hi rend="bracketed">二</hi>度知<hi rend="bracketed">リ一</hi>也、亦有<hi rend="bracketed">二</hi>正映倒映别<hi rend="bracketed">一</hi>也、</ab>
+<ab xml:id="c009R09" type="column" n="R09">是<hi rend="bracketed">ヲ</hi>也醫範綱提曰<hi rend="bracketed">二</hi>靈液<hi rend="bracketed">一</hi>也、茲汁中寫<hi rend="bracketed">二</hi>於彼神<hi rend="bracketed">一</hi>也、<unclear>曾</unclear>萬</ab>
+<ab xml:id="c009R10" type="column" n="R10">物來寫之理、依<hi rend="bracketed">二</hi>器物<hi rend="bracketed">一</hi>、而可<hi rend="bracketed">二</hi>度<hi rend="bracketed">リ</hi>知<hi rend="bracketed">一</hi>也、亦有<hi rend="bracketed">二</hi>正映倒映別<hi rend="bracketed">一</hi>也、</ab>
 <ab xml:id="c009L01" type="column" n="L01">雖<hi rend="bracketed">二</hi>由來種々論<hi rend="bracketed">一</hi>、實不<hi rend="bracketed">レ</hi>明也、其號<hi rend="bracketed">二</hi>倒映<hi rend="bracketed">一</hi>者、大影入<hi rend="bracketed">二</hi>小</ab>
-<ab xml:id="c009L02" type="column" n="L02">孔<hi rend="bracketed">一</hi>則以<hi rend="bracketed">二</hi>縮入<hi rend="bracketed">一</hi>、上爲<hi rend="bracketed">レ</hi>下、右爲<hi rend="bracketed">レ</hi>左也、故目復雖所<hi rend="bracketed">二</hi>以爲<hi rend="bracketed">ヲ</hi>逆</ab>
-<ab xml:id="c009L03" type="column" n="L03">映<hi rend="bracketed">一</hi>、然<hi rend="bracketed">レ</hi>爲<hi rend="bracketed">レ</hi>正映、厥理不<hi rend="bracketed">レ</hi>審、而百家各雖<hi rend="bracketed">レ</hi>作<hi rend="bracketed">レ</hi>説、皆億度</ab>
-<ab xml:id="c009L04" type="column" n="L04">而難<hi rend="bracketed">レ</hi>信乎、予素雖<hi rend="bracketed">二</hi>寡聞<hi rend="bracketed">一</hi>、有<hi rend="bracketed">五</hi>畧會<hi rend="bracketed">四</hi>得爲<hi rend="bracketed">二</hi>寫映<hi rend="bracketed">一</hi>理<hi rend="bracketed">三</hi>絲</ab>
+<ab xml:id="c009L02" type="column" n="L02">孔<hi rend="bracketed">一</hi>則以<hi rend="bracketed">二</hi>縮入<hi rend="bracketed">一</hi>、上爲<hi rend="bracketed">レ</hi>下、右爲<hi rend="bracketed">レ</hi>左也、故目復雖所<hi rend="bracketed">三</hi>以爲<hi rend="bracketed">二</hi>逆</ab>
+<ab xml:id="c009L03" type="column" n="L03">映<hi rend="bracketed">一</hi>、然<hi rend="bracketed">モ</hi>爲<hi rend="bracketed">レ</hi>正映、厥理不<hi rend="bracketed">レ</hi>審、而百家各雖<hi rend="bracketed">レ</hi>作<hi rend="bracketed">レ</hi>説、皆億度</ab>
+<ab xml:id="c009L04" type="column" n="L04">而難<hi rend="bracketed">レ</hi>信乎、予素雖<hi rend="bracketed">二</hi>寡聞<hi rend="bracketed">一</hi>、有<hi rend="bracketed">リ五</hi>畧會<hi rend="bracketed">四</hi>得爲<hi rend="bracketed">二</hi>寫映<hi rend="bracketed">一</hi>理<hi rend="bracketed">三</hi>錄</ab>
 <ab xml:id="c009L05" type="column" n="L05">而爲<hi rend="bracketed">二</hi>童蒙晩學<hi rend="bracketed">一</hi>記矣、</ab>
-<ab xml:id="c009L06" type="column" n="L06">眼目欲<hi rend="bracketed">レ</hi>知<hi rend="bracketed">レ</hi>形體、則先宜<hi rend="bracketed">シクレ</hi>辨<hi rend="bracketed">二</hi>知其名目<hi rend="bracketed">一</hi>、解體新書有<hi rend="bracketed">二</hi>六</ab>
+<ab xml:id="c009L06" type="column" n="L06">眼目欲<hi rend="bracketed">レ</hi>知<hi rend="bracketed">レ</hi>形體、則先宜<hi rend="bracketed"><unclear>ク</unclear>レ</hi>辨<hi rend="bracketed">二</hi>知其名目<hi rend="bracketed">一</hi>、解體新書有<hi rend="bracketed">二</hi>六</ab>
 <ab xml:id="c009L07" type="column" n="L07">膜、三液、六筋、等名<hi rend="bracketed">一</hi>、也蓋稱<hi rend="bracketed">レ</hi>六膜者<hi rend="bracketed">ハ</hi>、即白膜、玲瓏角</ab>
 <ab xml:id="c009L08" type="column" n="L08">膜、葡萄膜、睫角膜、脉様膜、羅紋膜、等六也、其名以<hi rend="bracketed">レ</hi></ab>
 <ab xml:id="c009L09" type="column" n="L09">紛々、諸家大<hi rend="bracketed">ニ</hi>混矣、號<hi rend="bracketed">レ</hi>三液者、水様液、水晶液、硝子</ab>
 <ab xml:id="c009L10" type="column" n="L10">様液三也、蓋三液齊<hi rend="bracketed">ク</hi>非<hi rend="bracketed">レ</hi>重層也、六筋<hi rend="bracketed">ハ</hi>、即浮上筋等</ab>
 <pb n="010" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/9"/>
 <ab xml:id="c010R01" type="column" n="R01">下筋、外向筋、内向筋、斜上筋、斜下筋、等六也、何<hi rend="bracketed">モ</hi></ab>
-<ab xml:id="c010R02" type="column" n="R02">種々有<hi rend="bracketed">レ</hi>别名、委<hi rend="bracketed">ク</hi>可<hi rend="bracketed">二</hi>下<hi rend="bracketed">二</hi>辨<hi rend="bracketed">一</hi>也、目蓋、曰<hi rend="bracketed">レ</hi>瞼也、上曰<hi rend="bracketed">二</hi>上瞼<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c010R02" type="column" n="R02">種々有<hi rend="bracketed">レ</hi>別名、委<hi rend="bracketed">ク</hi>可<hi rend="bracketed">二</hi>下<hi rend="bracketed">ニ</hi>辨<hi rend="bracketed">一</hi>也、目蓋、曰<hi rend="bracketed">レ</hi>瞼也、上曰<hi rend="bracketed">二</hi>上瞼<hi rend="bracketed">一</hi></ab>
 <ab xml:id="c010R03" type="column" n="R03">亦曰<hi rend="bracketed">レ</hi>胞也、下曰<hi rend="bracketed">二</hi>下瞼<hi rend="bracketed">一</hi>也、目頭曰<hi rend="bracketed">二</hi>内眥<hi rend="bracketed">一</hi>、亦曰<hi rend="bracketed">二</hi>大眥<hi rend="bracketed">一</hi>也、目</ab>
-<ab xml:id="c010R04" type="column" n="R04">尾曰<hi rend="bracketed">二</hi>外眥<hi rend="bracketed">一</hi>、亦曰<hi rend="bracketed">二</hi>小眥<hi rend="bracketed">一</hi>或曰<hi rend="bracketed">二</hi>鋭眥<hi rend="bracketed">一</hi>也、目窠上下之骨、</ab>
-<ab xml:id="c010R05" type="column" n="R05">曰<hi rend="bracketed">二</hi>弓軟骨<hi rend="bracketed">一</hi>也、下瞼如<hi rend="bracketed">レ</hi>粟粒、累々焉竝<hi rend="bracketed">ハル</hi>者、曰<hi rend="bracketed">二</hi>メーバ</ab>
+<ab xml:id="c010R04" type="column" n="R04">尻曰<hi rend="bracketed">二</hi>外眥<hi rend="bracketed">一</hi>、亦曰<hi rend="bracketed">二</hi>小眥<hi rend="bracketed">一</hi>或曰<hi rend="bracketed">二</hi>鋭眥<hi rend="bracketed">一</hi>也、目窠上下之骨、</ab>
+<ab xml:id="c010R05" type="column" n="R05">曰<hi rend="bracketed">二</hi>弓軟骨<hi rend="bracketed">一</hi>也、下瞼如<hi rend="bracketed">レ</hi>粟粒、累々焉並<hi rend="bracketed"><unclear>ヘル</unclear></hi>者、曰<hi rend="bracketed">二</hi>メーボ</ab>
 <ab xml:id="c010R06" type="column" n="R06">ーム、而名<hi rend="bracketed">二</hi>涙腺<hi rend="bracketed">一</hi>也、亦有<hi rend="bracketed">二</hi>涙点、涙囊、涙管、等名<hi rend="bracketed">一</hi>也</ab>
-<ab xml:id="c010R07" type="column" n="R07">亦瞼<hi rend="bracketed">二</hi>有<hi rend="bracketed">二</hi>瞼圍筋、上瞼筋、睫毛等<hi rend="bracketed">一</hi>也、蓋貪有<hi rend="bracketed">レ</hi>外名目也、</ab>
-<ab xml:id="c010R08" type="column" n="R08">眼球<hi rend="bracketed">二</hi>有<hi rend="bracketed">二</hi>前室後室别<hi rend="bracketed">一</hi>也、能其不<hi rend="bracketed">レ</hi>明<hi rend="bracketed">二</hi>於名目品彚<hi rend="bracketed">一</hi>、則</ab>
-<ab xml:id="c010R09" type="column" n="R09">難施<hi rend="bracketed">レ</hi>治矣、後世漢雖<hi rend="bracketed">レ</hi>稱<hi rend="bracketed">二</hi>五輪八廓等<hi rend="bracketed">一</hi>、杜撰妄誕、</ab>
-<ab xml:id="c010R10" type="column" n="R10">同<hi rend="bracketed">レ</hi>日而不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">二</hi>俱論<hi rend="bracketed">一</hi>矣、</ab>
-<ab xml:id="c010L01" type="column" n="L01">六膜之名、雖<hi rend="bracketed">レ</hi>如<hi rend="bracketed">二</hi>前章<hi rend="bracketed">一</hi>、復有<hi rend="bracketed">二</hi>總膜白膜别<hi rend="bracketed">一</hi>也、迺外被膜、</ab>
+<ab xml:id="c010R07" type="column" n="R07">亦瞼<hi rend="bracketed">ニ</hi>有<hi rend="bracketed">二</hi>瞼圍筋、上瞼筋、睫毛等<hi rend="bracketed">一</hi>也、蓋<unclear>貪</unclear>有<hi rend="bracketed">レ</hi>外名目也、</ab>
+<ab xml:id="c010R08" type="column" n="R08">眼球<hi rend="bracketed">ニ</hi>有<hi rend="bracketed">二</hi>前室後室別<hi rend="bracketed">一</hi>也、能其不<hi rend="bracketed">レ</hi>明<hi rend="bracketed">二</hi>於名目品彚<hi rend="bracketed">一</hi>、則</ab>
+<ab xml:id="c010R09" type="column" n="R09">難<hi rend="bracketed"><unclear>レ</unclear></hi>施<hi rend="bracketed">レ</hi>治矣、後世漢雖<hi rend="bracketed">レ</hi>稱<hi rend="bracketed">二</hi>五輪八廓等<hi rend="bracketed">一</hi>、杜撰妄誕<unclear>耳</unclear>、</ab>
+<ab xml:id="c010R10" type="column" n="R10">同<hi rend="bracketed">レ</hi>日而不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">二</hi>倶論<hi rend="bracketed">一</hi>矣、</ab>
+<ab xml:id="c010L01" type="column" n="L01">六膜之名、雖<hi rend="bracketed">レ</hi>如<hi rend="bracketed">二</hi>前章<hi rend="bracketed">一</hi>、復有<hi rend="bracketed">二</hi>總膜白膜別<hi rend="bracketed">一</hi>也、迺外被膜、</ab>
 <ab xml:id="c010L02" type="column" n="L02">結膜、睫角膜、三爲<hi rend="bracketed">レ</hi>總膜也、玲瓏角膜、葡萄膜、羅紋</ab>
 <ab xml:id="c010L03" type="column" n="L03">膜、三爲<hi rend="bracketed">レ</hi>白膜也、稱<hi rend="bracketed">二</hi>外被膜<hi rend="bracketed">一</hi>者、瞼裏薄<hi rend="bracketed">キ</hi>膜也、一曰<hi rend="bracketed">二</hi>薄膜<hi rend="bracketed">一</hi>也、</ab>
 <ab xml:id="c010L04" type="column" n="L04">所<hi rend="bracketed">三</hi>以稱<hi rend="bracketed">二</hi>結膜<hi rend="bracketed">一</hi>、以<hi rend="bracketed">レ</hi>結<hi rend="bracketed">二</hi>着於目窠骨<hi rend="bracketed">一</hi>、號<hi rend="bracketed">二</hi>結膜<hi rend="bracketed">一</hi>、或稱<hi rend="bracketed">二</hi>白膜<hi rend="bracketed">一</hi>、</ab>
-<ab xml:id="c010L05" type="column" n="L05">一名<hi rend="bracketed">二</hi>白眼<hi rend="bracketed">一</hi>、亦曰<hi rend="bracketed">二</hi>質膜<hi rend="bracketed">一</hi>也、曽俗<hi rend="bracketed">二</hi>稱<hi rend="bracketed">二</hi>白球<hi rend="bracketed">ト一</hi>者是也、然<hi rend="bracketed">レ</hi>中央</ab>
+<ab xml:id="c010L05" type="column" n="L05">一名<hi rend="bracketed">二</hi>白眼<hi rend="bracketed">一</hi>、亦曰<hi rend="bracketed">二</hi>質膜<hi rend="bracketed">一</hi>也、曾俗<hi rend="bracketed">ニ</hi>稱<hi rend="bracketed">二</hi>白<hi rend="bracketed">ヲ</hi>球<hi rend="bracketed">ト一</hi>者是也、然<hi rend="bracketed">モ</hi>中央</ab>
 <ab xml:id="c010L06" type="column" n="L06">有<hi rend="bracketed">二</hi>孔鏤<hi rend="bracketed">一</hi>也、睫膜、亦稱<hi rend="bracketed">二</hi>無名膜<hi rend="bracketed">一</hi>也、更在<hi rend="bracketed">二</hi>結膜裏<hi rend="bracketed">一</hi>、而曳<hi rend="bracketed">二</hi></ab>
 <ab xml:id="c010L07" type="column" n="L07">動眼球<hi rend="bracketed">一</hi>膜也、一名<hi rend="bracketed">レ</hi>次膜也、玲瓏角膜、一名<hi rend="bracketed">二</hi>透明角膜<hi rend="bracketed">一</hi>也、</ab>
-<ab xml:id="c010L08" type="column" n="L08">或畧<hi rend="bracketed">メ</hi>而曰<hi rend="bracketed">二</hi>角膜<hi rend="bracketed">一</hi>也、蓋所<hi rend="bracketed">レ</hi>受<hi rend="bracketed">レ</hi>從<hi rend="bracketed">レ</hi>外當<hi rend="bracketed">二</hi>中央於小孔<hi rend="bracketed">一</hi>、而所<hi rend="bracketed">レ</hi>見</ab>
-<ab xml:id="c010L09" type="column" n="L09">如<hi rend="bracketed">二</hi>硝子<hi rend="bracketed">一</hi>以稱<hi rend="bracketed">レ</hi>角膜也、然角膜外皆白膜也、此角膜之名<hi rend="bracketed">ヲレ</hi></ab>
-<ab xml:id="c010L10" type="column" n="L10">所<hi rend="bracketed">三</hi>孔鏤<hi rend="bracketed">一</hi>而已、外所<hi rend="bracketed">レ</hi>爲<hi rend="bracketed">二</hi>周廻<hi rend="bracketed">一</hi>、曰<hi rend="bracketed">二</hi>強膜<hi rend="bracketed">一</hi>、一名<hi rend="bracketed">二</hi>剛膜<hi rend="bracketed">一</hi>也、號<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c010L08" type="column" n="L08">或畧<hi rend="bracketed">メ</hi>而曰<hi rend="bracketed">二</hi>角膜<hi rend="bracketed">一</hi>也、蓋所<hi rend="bracketed">レ</hi>察<hi rend="bracketed">レ</hi>從<hi rend="bracketed">レ</hi>外當<hi rend="bracketed">二</hi>中央於小孔<hi rend="bracketed">一</hi>、而所<hi rend="bracketed">レ</hi>見</ab>
+<ab xml:id="c010L09" type="column" n="L09">如<hi rend="bracketed">レ二</hi>硝子<hi rend="bracketed">一</hi>以稱<hi rend="bracketed">レ</hi>角膜也、然角膜<hi rend="bracketed">ノ</hi>外皆白膜也、此角膜之名<hi rend="bracketed">ヲレ</hi></ab>
+<ab xml:id="c010L10" type="column" n="L10">所<hi rend="bracketed">三</hi>孔鏤<hi rend="bracketed">一</hi>而已、外所<hi rend="bracketed">レ</hi>爲<hi rend="bracketed">二</hi>周廻<hi rend="bracketed">一</hi>、曰<hi rend="bracketed">二</hi>強膜<hi rend="bracketed">一</hi>、一名<hi rend="bracketed">二</hi><unclear>剛</unclear>膜<hi rend="bracketed">一</hi>也、號<hi rend="bracketed">二</hi></ab>
 <pb n="011" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/10"/>
-<ab xml:id="c011R01" type="column" n="R01">葡萄膜<hi rend="bracketed">一</hi>者、名<hi rend="bracketed">レ</hi>所<hi rend="bracketed">レ</hi>有<hi rend="bracketed">二</hi>於膜<hi rend="bracketed">二</hi>孔<hi rend="bracketed">一</hi>也、其孔殆似<hi rend="bracketed">レ</hi>爲<hi rend="bracketed">三</hi>截<hi rend="bracketed">二</hi>折</ab>
-<ab xml:id="c011R02" type="column" n="R02">於葡萄子<hi rend="bracketed">一</hi>、故名矣、其周廻稱<hi rend="bracketed">二</hi>脉様膜<hi rend="bracketed">一</hi>、一名<hi rend="bracketed">二</hi>血脉様膜<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c011R01" type="column" n="R01">葡萄膜<hi rend="bracketed">一</hi>者、名<hi rend="bracketed">レ</hi>所<hi rend="bracketed">レ</hi>有<hi rend="bracketed">二</hi>於膜<hi rend="bracketed">ニ</hi>孔<hi rend="bracketed">一</hi>也、其孔殆似<hi rend="bracketed">レ</hi>爲<hi rend="bracketed">三</hi>截<hi rend="bracketed">二</hi>斫</ab>
+<ab xml:id="c011R02" type="column" n="R02">於葡萄子<hi rend="bracketed">一</hi>、故名矣、其周廻稱<hi rend="bracketed">二</hi>脈様膜<hi rend="bracketed">一</hi>、一名<hi rend="bracketed">二</hi>血脈様膜</ab>
 <ab xml:id="c011R03" type="column" n="R03">也、蓋周圍<hi rend="bracketed">ハ</hi>襲<hi rend="bracketed">二</hi>於強膜裏面<hi rend="bracketed">一</hi>、而前面且離也、當中</ab>
-<ab xml:id="c011R04" type="column" n="R04">英<hi rend="bracketed">アツ</hi>有<hi rend="bracketed">二</hi>小孔<hi rend="bracketed">一</hi>、所<hi rend="bracketed">レ</hi>稱<hi rend="bracketed">二</hi>葡萄膜<hi rend="bracketed">一</hi>也、號<hi rend="bracketed">二</hi>脉様膜<hi rend="bracketed">一</hi>者蓋二</ab>
-<ab xml:id="c011R05" type="column" n="R05">重也、其孔鏤從<hi rend="bracketed">レ</hi>外察<hi rend="bracketed">レ</hi>之則厥色顯然<hi rend="bracketed">トシ</hi>而如<hi rend="bracketed">レ</hi>爲<hi rend="bracketed">カ二</hi>五彩之<hi rend="bracketed">一</hi></ab>
-<ab xml:id="c011R06" type="column" n="R06">故名<hi rend="bracketed">レ</hi>虹<hi rend="bracketed">ト</hi>也、其周匝如<hi rend="bracketed">レ</hi>車輪者、號<hi rend="bracketed">二</hi>毛状靱帶<hi rend="bracketed">一</hi>也、羅紋</ab>
+<ab xml:id="c011R04" type="column" n="R04">英<hi rend="bracketed">アウ</hi>有<hi rend="bracketed">二</hi>小孔<hi rend="bracketed">一</hi>、所<hi rend="bracketed">レ</hi>稱<hi rend="bracketed">二</hi>葡萄膜<hi rend="bracketed">一</hi>也、號<hi rend="bracketed">二</hi>脈様膜<hi rend="bracketed">一</hi>者蓋二</ab>
+<ab xml:id="c011R05" type="column" n="R05">重也、其孔鏤從<hi rend="bracketed">レ</hi>外察<hi rend="bracketed">レ</hi>之則厥色顯然<hi rend="bracketed">トシ</hi>而如<hi rend="bracketed">レ</hi>爲<hi rend="bracketed">カ二</hi>五彩文<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c011R06" type="column" n="R06">故名<hi rend="bracketed">レ</hi>虹<hi rend="bracketed">ト</hi>也、其周匝如<hi rend="bracketed">レ</hi>車輪者、號<hi rend="bracketed">二</hi>毛状<unclear>靭</unclear>帶<hi rend="bracketed">一</hi>也、羅紋</ab>
 <ab xml:id="c011R07" type="column" n="R07">膜一名<hi rend="bracketed">二</hi>網膜<hi rend="bracketed">一</hi>、蓋包<hi rend="bracketed">二</hi>裏於硝子液<hi rend="bracketed">ノ</hi>周廻<hi rend="bracketed">一</hi>也、故有<hi rend="bracketed">レ</hi>後</ab>
-<ab xml:id="c011R08" type="column" n="R08">室、而圍繞<hi rend="bracketed">メ</hi>以齊<hi rend="bracketed">二</hi>持於毛状靱帶<hi rend="bracketed">一</hi>也、蓋脉様膜、與<hi rend="bracketed">二</hi>葡</ab>
+<ab xml:id="c011R08" type="column" n="R08">室、而圍繞<hi rend="bracketed">メ</hi>以齊<hi rend="bracketed">二</hi>持於毛状<unclear>靭</unclear>帶<hi rend="bracketed">一</hi>也、蓋脈様膜、與<hi rend="bracketed">二</hi>葡</ab>
 <ab xml:id="c011R09" type="column" n="R09">萄膜<hi rend="bracketed">一</hi>、一體而前面與周圍二<hi rend="bracketed">レ</hi>名也、強膜、與角膜、一體</ab>
 <ab xml:id="c011R10" type="column" n="R10">而表面與周廻別<hi rend="bracketed">レ</hi>名也、所謂六膜者、雖<hi rend="bracketed">三</hi>所<hi rend="bracketed">レ</hi>論<hi rend="bracketed">レ</hi>前六<hi rend="bracketed">一</hi>、</ab>
 <ab xml:id="c011L01" type="column" n="L01">然有<hi rend="bracketed">二</hi>外被膜、結膜、睫角膜、強膜、葡萄<hi rend="bracketed">ドウ</hi>膜、脉様膜、</ab>
-<ab xml:id="c011L02" type="column" n="L02">羅紋膜、玲瓏角膜、等八<hi rend="bracketed">一</hi>也、曽脉様膜<hi rend="bracketed">ハ</hi>二重而在<hi rend="bracketed">レ</hi></ab>
+<ab xml:id="c011L02" type="column" n="L02">羅紋膜、玲瓏角膜、等八<hi rend="bracketed">一</hi>也、曾脉様膜<hi rend="bracketed">ハ</hi>二重而在<hi rend="bracketed">レ</hi></ab>
 <ab xml:id="c011L03" type="column" n="L03">裏者號<hi rend="bracketed">二</hi>リュイス膜<hi rend="bracketed">一</hi>也、蓋自<hi rend="bracketed">レ</hi>古無<hi rend="bracketed">レ</hi>所<hi rend="bracketed">レ</hi>名、リュイス人名</ab>
 <ab xml:id="c011L04" type="column" n="L04">以<hi rend="bracketed">二</hi>見出<hi rend="bracketed">一</hi>名矣、亦有<hi rend="bracketed">二</hi>蜘蛛絲膜<hi rend="bracketed">一</hi>是<hi rend="bracketed">ハ</hi>也、納<hi rend="bracketed">二</hi>水晶液<hi rend="bracketed">一</hi>囊也、</ab>
 <ab xml:id="c011L05" type="column" n="L05">硝子様液<hi rend="bracketed">ハ</hi>、質如<hi rend="bracketed">レ</hi>雞子白、而充<hi rend="bracketed">二</hi>於於羅紋膜中<hi rend="bracketed">一</hi>也、</ab>
-<ab xml:id="c011L06" type="column" n="L06">水様液質<hi rend="bracketed">ハ</hi>如<hi rend="bracketed">レ</hi>水、而方圓一寸三分<hi rend="bracketed">ヲ</hi>滿<hi rend="bracketed">二</hi>於前室<hi rend="bracketed">一</hi>也、水晶</ab>
+<ab xml:id="c011L06" type="column" n="L06">水様液質<hi rend="bracketed">ハ</hi>如<hi rend="bracketed">レ</hi>水、而方圓一寸三分<hi rend="bracketed">メ</hi>滿<hi rend="bracketed">二</hi>於前室<hi rend="bracketed">一</hi>也、水晶</ab>
 <ab xml:id="c011L07" type="column" n="L07">液中央如<hi rend="bracketed">レ</hi>珠而漂浮<hi rend="bracketed">ス</hi>也、故別有<hi rend="bracketed">二</hi>納<hi rend="bracketed">レ</hi>之囊<hi rend="bracketed">一</hi>、是號<hi rend="bracketed">二</hi>蜘蛛</ab>
-<ab xml:id="c011L08" type="column" n="L08">絲膜<hi rend="bracketed">一</hi>也、考<hi rend="bracketed">二</hi>水晶液<hi rend="bracketed">一</hi>則太硬、解見<hi rend="bracketed">レ</hi>之、薄膜疊層也、</ab>
-<ab xml:id="c011L09" type="column" n="L09">茲<hi rend="bracketed">レ</hi>覽<hi rend="bracketed">レ</hi>物第一主、而随<hi rend="bracketed">二</hi>遠近<hi rend="bracketed">一</hi>寄<hi rend="bracketed">レ</hi>前倚<hi rend="bracketed">レ</hi>後也、神機而</ab>
-<ab xml:id="c011L10" type="column" n="L10">可<hi rend="bracketed">レ</hi>謂<hi rend="bracketed">レ</hi>妙耳、三液無<hi rend="bracketed">レ</hi>别名、加<hi rend="bracketed">三</hi>氣液<hi rend="bracketed">ト</hi>與<hi rend="bracketed">二</hi>血液<hi rend="bracketed">ト一</hi>謂<hi rend="bracketed">二</hi>五液<hi rend="bracketed">一</hi>也、</ab>
+<ab xml:id="c011L08" type="column" n="L08">絲膜<hi rend="bracketed">一</hi>也、看<hi rend="bracketed">二</hi>水晶液<hi rend="bracketed">一</hi>則太硬、解見<hi rend="bracketed">レ</hi>之、薄膜疊<hi rend="bracketed"><unclear>シテ</unclear>重</hi>層<hi rend="bracketed"><unclear>カサナリテ</unclear></hi>也、</ab>
+<ab xml:id="c011L09" type="column" n="L09">茲<hi rend="bracketed">レ</hi>覺<hi rend="bracketed">レ</hi>物第一<hi rend="bracketed">ノ</hi>主、而隨<hi rend="bracketed">二</hi>遠近<hi rend="bracketed">一</hi>寄<hi rend="bracketed">レ</hi>前倚<hi rend="bracketed">レ</hi>後也、神機而</ab>
+<ab xml:id="c011L10" type="column" n="L10">可<hi rend="bracketed">レ</hi>謂<hi rend="bracketed">レ</hi>妙耳、三液無<hi rend="bracketed">レ</hi>別名、加<hi rend="bracketed">三</hi>氣液<hi rend="bracketed">ト</hi>與<hi rend="bracketed">二</hi>血液<hi rend="bracketed">ト一</hi>謂<hi rend="bracketed">二</hi>五液<hi rend="bracketed">一</hi>也、</ab>
 <pb n="012" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/11"/>
 <ab xml:id="c012R01" type="column" n="R01">眼球表爲前室、裏爲後室、也蓋前室三分、後室</ab>
 <ab xml:id="c012R02" type="column" n="R02">七分也、位於前室、爲水様液、位於後室、爲硝子</ab>
-<ab xml:id="c012R03" type="column" n="R03">様液也、水晶液位於二液中間也凡疾病貪有前</ab>
-<ab xml:id="c012R04" type="column" n="R04">室而入後室希也六筋各有别名擧上筋者上牽</ab>
-<ab xml:id="c012R05" type="column" n="R05">筋或曰傲慢筋畧而號傲筋亦曰祈神筋也擧下</ab>
+<ab xml:id="c012R03" type="column" n="R03">様液也、水晶液位於二液中間也凡疾病<unclear>貪</unclear>有前</ab>
+<ab xml:id="c012R04" type="column" n="R04">室而入後室希也六筋各有別名挙上筋者上牽</ab>
+<ab xml:id="c012R05" type="column" n="R05">筋或曰傲慢筋畧而號傲筋亦曰祈神筋也挙下</ab>
 <ab xml:id="c012R06" type="column" n="R06">筋者下牽筋或曰謙遜筋畧而曰謙筋也外向筋</ab>
-<ab xml:id="c012R07" type="column" n="R07">者睥睨筋或曰轉移筋亦曰嫌惡筋畧而號嫌筋</ab>
+<ab xml:id="c012R07" type="column" n="R07">者脾睨筋或曰轉移筋亦曰嫌惡筋畧而號嫌筋</ab>
 <ab xml:id="c012R08" type="column" n="R08">也内向筋者指揮筋或曰飲酒筋亦曰醉筋也斜上</ab>
-<ab xml:id="c012R09" type="column" n="R09">筋者滑車筋或曰<unclear>櫓</unclear>車筋也斜下筋者曰好愛筋</ab>
+<ab xml:id="c012R09" type="column" n="R09">筋者滑車筋或曰<unclear>楅</unclear>車筋也斜下筋者曰好愛筋</ab>
 <ab xml:id="c012R10" type="column" n="R10">或曰小筋也復斜上斜下之二筋名旋廻筋也號涙點</ab>
-<ab xml:id="c012L01" type="column" n="L01">者廻大眥小孔有二是也一名涙孔也蓋涙也自</ab>
-<ab xml:id="c012L02" type="column" n="L02">涙腺出而入此孔通涙管以落于鼻中也其間號</ab>
-<ab xml:id="c012L03" type="column" n="L03">涙囊也蓋非留於茲孔甞成管以名涙管也</ab>
+<ab xml:id="c012L01" type="column" n="L01">者迺大眥小孔有<unclear>上</unclear>是也一名涙孔也蓋涙也自</ab>
+<ab xml:id="c012L02" type="column" n="L02">涙腺出而入此孔通涙管以落于鼻中也其間<unclear>號</unclear></ab>
+<ab xml:id="c012L03" type="column" n="L03">涙囊也蓋非留於茲孔<unclear>常</unclear>成管以名涙管也</ab>
 <ab xml:id="c012L04" type="column" n="L04">所謂前章外被膜白膜次膜三雖爲總膜然從外</ab>
 <ab xml:id="c012L05" type="column" n="L05">察之則白膜第一在表而此下通水液而其下通血</ab>
 <ab xml:id="c012L06" type="column" n="L06">液第三裏通乳液也稱乳液者質如乳汁以名也</ab>
-<ab xml:id="c012L07" type="column" n="L07">曽神經汁也此三液俱循環爲交錯也</ab>
+<ab xml:id="c012L07" type="column" n="L07">曾神經汁也此三液倶循環爲交錯也</ab>
 <ab xml:id="c012L08" type="column" n="L08">大凡萬物所以寫映於眼目必先雖爲寫映於角</ab>
 <ab xml:id="c012L09" type="column" n="L09">膜然角膜爲徹通以光彩射入於其裏而寫水様</ab>
 <ab xml:id="c012L10" type="column" n="L10">液反覆以縮収於葡萄膜小孔也故上爲下右爲左</ab>
 <pb n="013" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/12"/>
-<ab xml:id="c013R01" type="column" n="R01">也從横便相反矣蓋廣大景影縮入於細小中則貪</ab>
-<ab xml:id="c013R02" type="column" n="R02">然矣堂塔樓閣影入戸曽如斯也其交移入於</ab>
+<ab xml:id="c013R01" type="column" n="R01">也從横更相反矣蓋廣大景影縮入於細小中則會</ab>
+<ab xml:id="c013R02" type="column" n="R02">然矣堂塔樓閣影入戸曾如斯也其交移入於</ab>
 <ab xml:id="c013R03" type="column" n="R03">小孔中而銷綜也然自所爲銷綜水晶液在後也</ab>
 <ab xml:id="c013R04" type="column" n="R04">故不預于明而移於羅紋膜也故爲倒映也蓋通硝</ab>
 <ab xml:id="c013R05" type="column" n="R05">子液直寫於羅紋膜也水晶液雖如無用者茲實明</ab>
 <ab xml:id="c013R06" type="column" n="R06">鏡而眼目第一主也蓋後面最清潔而倒映於羅紋</ab>
 <ab xml:id="c013R07" type="column" n="R07">膜形影再寫水晶液後面也故反覆以爲正影也此</ab>
-<ab xml:id="c013R08" type="column" n="R08">以鑑則自視神經觀萬物正體明矣曽欲分疏所以</ab>
+<ab xml:id="c013R08" type="column" n="R08">以鑑則自視神經觀萬物正體明矣曾欲分疏所以</ab>
 <ab xml:id="c013R09" type="column" n="R09">正逆直倒應以内障參考稱膿内障者皆雖水様</ab>
 <ab xml:id="c013R10" type="column" n="R10">液中生膿然葡萄膜中而在於水晶液前面也凝而</ab>
 <ab xml:id="c013L01" type="column" n="L01">雖壅塞中間周廻少有透處則其自透隙射入</ab>
-<ab xml:id="c013L02" type="column" n="L02">萬象以猶見也軋物影過葡萄膜直寫映於羅</ab>
+<ab xml:id="c013L02" type="column" n="L02">萬象以猶見也<unclear>軋</unclear>物影過葡萄膜直寫映於羅</ab>
 <ab xml:id="c013L03" type="column" n="L03">紋膜明矣若通水晶液而后寫於羅紋膜則水晶</ab>
 <ab xml:id="c013L04" type="column" n="L04">液前面蔽膿以不見也肯前面雖蔽後面以清更</ab>
 <ab xml:id="c013L05" type="column" n="L05">受羅紋膜反影而顯正影明矣亦稱里内障者膿</ab>
 <ab xml:id="c013L06" type="column" n="L06">壅塞於水晶液底不能受羅紋膜反映也蓋自外表</ab>
 <ab xml:id="c013L07" type="column" n="L07">察之則雖清潔然水晶液後面不清以不能視物也</ab>
-<ab xml:id="c013L08" type="column" n="L08">其理可知於眼疾人乎甞反映理明ケーケル等於</ab>
+<ab xml:id="c013L08" type="column" n="L08">其理可知於眼疾人乎嘗反映理明ケーケル等於</ab>
 <ab xml:id="c013L09" type="column" n="L09">眼鏡也庸醫頗巧言而雖論億度猶緣木而求魚</ab>
 <ab xml:id="c013L10" type="column" n="L10">乎蘭人亦不説茲理而唯所寫羅紋膜謂倒映而</ab>
 <pb n="014" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/13"/>
@@ -212,12 +212,12 @@
 <ab xml:id="c014R04" type="column" n="R04">雖多重徹通耳曽無爲用也凹凸機反覆萬象</ab>
 <ab xml:id="c014R05" type="column" n="R05">随所欲而顯小大也蓋凹鏡爲倒映也凸則正映不筒</ab>
 <ab xml:id="c014R06" type="column" n="R06">也</ab>
-<ab xml:id="c014R07" type="column" n="R07">甞遠眼鏡類外面正映也入筒中則爲倒映也寫真</ab>
+<ab xml:id="c014R07" type="column" n="R07">嘗遠眼鏡類外面正映也入筒中則爲倒映也寫真</ab>
 <ab xml:id="c014R08" type="column" n="R08">鏡之倒映復然矣尋常鏡正映也不徹通復不筒故</ab>
 <ab xml:id="c014R09" type="column" n="R09">也凹鏡以筒爲倒映也故凹鏡置向而前置硝子則</ab>
 <ab xml:id="c014R10" type="column" n="R10">映眼球理明也羅紋膜更如凹鏡也</ab>
 <ab xml:id="c014L01" type="column" n="L01">究理書諸家紛々焉雖衆未可也西洋人猶未</ab>
-<ab xml:id="c014L02" type="column" n="L02">委ヰュルムストース皆同矣ナウエンテイド或</ab>
+<ab xml:id="c014L02" type="column" n="L02">委キュルムストー<unclear>ヒ</unclear>ス皆同矣<unclear>ニ</unclear>ウユンテイド或</ab>
 <ab xml:id="c014L03" type="column" n="L03">ロロツフ等所謂窮理書亦然矣　我邦解</ab>
 <ab xml:id="c014L04" type="column" n="L04">體家妄雖作頗奇説然所爲億見而可謂杜</ab>
 <ab xml:id="c014L05" type="column" n="L05">撰乎予敢非排斥諸家理擇其善者須之</ab>
@@ -231,7 +231,7 @@
 <ab xml:id="c015L05" type="label" n="L05">治方</ab>
 <ab xml:id="c015L06" type="column" n="L06">輕者便以穿山甲薫而嗅之則腫去而向内皮自</ab>
 <ab xml:id="c015L07" type="column" n="L07">愈也亦七八根若十餘根者以摘鑷反生拔睫毛痕</ab>
-<ab xml:id="c015L08" type="column" n="L08">可點猛水也蓋<unclear>棱</unclear>枯毛以尖先點矣使毛孔爲閉塞</ab>
+<ab xml:id="c015L08" type="column" n="L08">可點猛水也蓋<unclear>棱</unclear>梠毛以尖先點矣使毛孔爲閉塞</ab>
 <ab xml:id="c015L09" type="column" n="L09">則再不生也重者用竹夾而敷鳥銃膏防風飲子</ab>
 <ab xml:id="c015L10" type="column" n="L10">主之也</ab>
 <pb n="016" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/15"/>
@@ -241,28 +241,28 @@
 <ab xml:id="c016R04" type="label" n="R04">治方</ab>
 <ab xml:id="c016R05" type="column" n="R05">同於前症也蓋用竹夾更難治者拔亂生而可</ab>
 <ab xml:id="c016R06" type="column" n="R06">敷猛水也亦敷焦肉銀佳也然如前法敷各根也</ab>
-<ab xml:id="c016R07" type="label" n="R07">睫毛眵暗</ab>
+<ab xml:id="c016R07" type="label" n="R07">睫毛眊暗</ab>
 <ab xml:id="c016R08" type="column" n="R08">睫毛亂生則随眴動搖而景影射入於網膜也故</ab>
 <ab xml:id="c016R09" type="column" n="R09">如飛埃者散亂恒意不快也然自外察之則睛珠</ab>
 <ab xml:id="c016R10" type="column" n="R10">更無異睫毛森如眼光轉爽然也</ab>
 <ab xml:id="c016L01" type="label" n="L01">治方</ab>
-<ab xml:id="c016L02" type="column" n="L02">以摘鑷抜亂生者則頓治也痕用焦肉銀也</ab>
+<ab xml:id="c016L02" type="column" n="L02">以摘鑷拔亂生者則頓治也痕用焦肉銀也</ab>
 <ab xml:id="c016L03" type="label" n="L03">眼瞼篇第二</ab>
 <ab xml:id="c016L04" type="label" n="L04">眼瞼閉着</ab>
 <ab xml:id="c016L05" type="column" n="L05">眼瞼閉塞也然眼球依然而上下眼瞼爲閉着也小</ab>
-<ab xml:id="c016L06" type="column" n="L06">兒生而有此症者稀甚分宜探候或有蒙剣或</ab>
+<ab xml:id="c016L06" type="column" n="L06">兒生而有此症者稚甚分宜探候或有蒙剣或</ab>
 <ab xml:id="c016L07" type="column" n="L07">發瘡瘍潰爛而雖疼痛忍累日閉目愈而后爲</ab>
 <ab xml:id="c016L08" type="column" n="L08">閉着者也蓋閉着有皆閉者半明者更不一也</ab>
 <ab xml:id="c016L09" type="label" n="L09">治方</ab>
-<ab xml:id="c016L10" type="column" n="L10">左手攝揚眼瞼右手持竹葉鍼而可截也痕用枝</ab>
+<ab xml:id="c016L10" type="column" n="L10">左手攝揚眼瞼右手持竹葉鍼而可截也痕用枚</ab>
 <pb n="017" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/16"/>
-<ab xml:id="c017R01" type="column" n="R01">甬散摩也</ab>
+<ab xml:id="c017R01" type="column" n="R01">爾散摩也</ab>
 <ab xml:id="c017R02" type="label" n="R02">瞼着眼球</ab>
 <ab xml:id="c017R03" type="column" n="R03">眼球固着於瞼也然多於上瞼故皮端向内而衝白</ab>
 <ab xml:id="c017R04" type="column" n="R04">眼絲而不能閉開日夜恒細開也</ab>
 <ab xml:id="c017R05" type="label" n="R05">治方</ab>
-<ab xml:id="c017R06" type="column" n="R06">以散龜甲消息子所固着候以竹葉鍼截痕宜枝</ab>
-<ab xml:id="c017R07" type="column" n="R07">甬散摩也</ab>
+<ab xml:id="c017R06" type="column" n="R06">以<unclear>散</unclear>龜甲消息子所固着候以竹葉鍼截痕宜枚</ab>
+<ab xml:id="c017R07" type="column" n="R07">爾散摩也</ab>
 <ab xml:id="c017R08" type="label" n="R08">眼瞼焮腫</ab>
 <ab xml:id="c017R09" type="column" n="R09">眼瞼膨脹而爲疼痛也然有輕重雖瞼疾病重者</ab>
 <ab xml:id="c017R10" type="column" n="R10">帶赤色振疼熱痛如裂更不得瞬或有振寒煩渇</ab>
@@ -272,12 +272,12 @@
 <ab xml:id="c017L04" type="column" n="L04">大麻風者用楓子丸也</ab>
 <ab xml:id="c017L05" type="label" n="L05">眼瞼水腫</ab>
 <ab xml:id="c017L06" type="column" n="L06">眼瞼爲微腫也同症而無水氣者號空氣腫也暴風</ab>
-<ab xml:id="c017L07" type="column" n="L07">客熱復有眼瞼水腫者濕眼有此症也餘甞眼瞼</ab>
+<ab xml:id="c017L07" type="column" n="L07">客熱復有眼瞼水腫者濕眼有此症也餘嘗眼瞼</ab>
 <ab xml:id="c017L08" type="column" n="L08">膨脹而已肯無他患也</ab>
 <ab xml:id="c017L09" type="label" n="L09">治方</ab>
 <ab xml:id="c017L10" type="column" n="L10">防風通聖散主之風眼者四物湯加用羌活防風山</ab>
 <pb n="018" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/17"/>
-<ab xml:id="c018R01" type="column" n="R01">梔子將軍也濕眼者辛荑清凉湯加大黄羌活防</ab>
+<ab xml:id="c018R01" type="column" n="R01">卮子將軍也濕眼者辛荑清凉湯加大黄羌活防</ab>
 <ab xml:id="c018R02" type="column" n="R02">風也</ab>
 <ab xml:id="c018R03" type="label" n="R03">眼瞼痼結腫</ab>
 <ab xml:id="c018R04" type="column" n="R04">眼瞼膨脹而硬矣曽歴年序者爲結石宜探候</ab>
@@ -286,28 +286,28 @@
 <ab xml:id="c018R07" type="column" n="R07">有結石者宜截取無石而表硬者鍼而用鳥銃</ab>
 <ab xml:id="c018R08" type="column" n="R08">膏裏硬者鍼口點玄武散也</ab>
 <ab xml:id="c018R09" type="label" n="R09">眼瞼諸腫</ab>
-<ab xml:id="c018R10" type="column" n="R10">眼瞼生小腫者號麥粒腫也誤治則爲大患此號</ab>
+<ab xml:id="c018R10" type="column" n="R10">眼瞼生小腫者號麦粒腫也誤治則爲大患此號</ab>
 <ab xml:id="c018L01" type="column" n="L01">雹腫也蓋雹腫者同於痼結腫而不硬也赤帶微</ab>
-<ab xml:id="c018L02" type="column" n="L02">青色軟而小者號發棊腫也然形容如桑實或</ab>
+<ab xml:id="c018L02" type="column" n="L02">青色軟而小者號發棋腫也然形容如桑實或</ab>
 <ab xml:id="c018L03" type="column" n="L03">色不同而帶白色微而小者號稗腫也又有稱瞼生</ab>
 <ab xml:id="c018L04" type="column" n="L04">風粟者何同症也</ab>
 <ab xml:id="c018L05" type="label" n="L05">治方</ab>
 <ab xml:id="c018L06" type="column" n="L06">防風通聖散主之也小兒宜消毒湯也蓋形状以異名</ab>
-<ab xml:id="c018L07" type="column" n="L07">然原相同矣何用破血法痕當温鍊也</ab>
+<ab xml:id="c018L07" type="column" n="L07">然原相同矣何用破血法痕當温<unclear>錬</unclear>也</ab>
 <ab xml:id="c018L08" type="label" n="L08">眼瞼瘤</ab>
 <ab xml:id="c018L09" type="column" n="L09">眼瞼生結毒腫而潰不愈収也多經久而難治也</ab>
 <ab xml:id="c018L10" type="label" n="L10">治方</ab>
 <pb n="019" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/18"/>
-<ab xml:id="c019R01" type="column" n="R01">薫劑主之也瘡用輕腐末宜輕重從也</ab>
+<ab xml:id="c019R01" type="column" n="R01">薫劑主之也瘡用輕腐茉宜輕重從也</ab>
 <ab xml:id="c019R02" type="label" n="R02">眼瞼瘻瘡</ab>
 <ab xml:id="c019R03" type="column" n="R03">如痔漏者生於瞼也</ab>
 <ab xml:id="c019R04" type="label" n="R04">治方</ab>
 <ab xml:id="c019R05" type="column" n="R05">專可用薫劑外用荒藥然要不取瘡蓋誤而</ab>
-<ab xml:id="c019R06" type="column" n="R06">取瘡蓋則必爲眵也故不取瘡蓋而用薫劑也</ab>
-<ab xml:id="c019R07" type="label" n="R07">眼瞼飼瘤</ab>
+<ab xml:id="c019R06" type="column" n="R06">取瘡蓋則必爲眊也故不取瘡蓋而用薫劑也</ab>
+<ab xml:id="c019R07" type="label" n="R07">眼瞼餬瘤</ab>
 <ab xml:id="c019R08" type="column" n="R08">胞生瘤也重者使目不得開也蓋有粉瘤有肉</ab>
 <ab xml:id="c019R09" type="column" n="R09">瘤或有入小石者亦稱肉眼或謂目痔或謂目肉</ab>
-<ab xml:id="c019R10" type="column" n="R10">貪同工症也漢稱丹眼者乃是也何眼肉勃起也</ab>
+<ab xml:id="c019R10" type="column" n="R10"><unclear>貪</unclear>同工症也漢稱丹眼者乃是也何眼肉勃起也</ab>
 <ab xml:id="c019L01" type="label" n="L01">治方</ab>
 <ab xml:id="c019L02" type="column" n="L02">不異於瘤方法也目痔目肉類以絲結而敷鳥銃</ab>
 <ab xml:id="c019L03" type="column" n="L03">膏也曽瞼用腐藥則要不入眼中矣</ab>
@@ -319,21 +319,21 @@
 <ab xml:id="c019L09" type="column" n="L09">眼瞼爲水脹也蓋多於上瞼也</ab>
 <ab xml:id="c019L10" type="label" n="L10">治方</ab>
 <pb n="020" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/19"/>
-<ab xml:id="c020R01" type="column" n="R01">鍼而當温鍊也荊防敗毒散主之蘭人猛水點一</ab>
+<ab xml:id="c020R01" type="column" n="R01">鍼而當温<unclear>錬</unclear>也荊防敗毒散主之蘭人猛水點一</ab>
 <ab xml:id="c020R02" type="column" n="R02">滴矣可謂過烈乎</ab>
 <ab xml:id="c020R03" type="label" n="R03">眼瞼渋刺</ab>
-<ab xml:id="c020R04" type="column" n="R04">瞼裏生小腫衝眼球也軋結毒病也或砂塵之類</ab>
+<ab xml:id="c020R04" type="column" n="R04">瞼裏生小腫衝眼球也輒結毒病也或砂塵之類</ab>
 <ab xml:id="c020R05" type="column" n="R05">粘着於瞼裏而如渋刺有爲疼痛者然砂塵</ab>
 <ab xml:id="c020R06" type="column" n="R06">如爲搖動而非塵者真渋刺也或不生小腫復非</ab>
 <ab xml:id="c020R07" type="column" n="R07">塵而唯如渋刺爲疼痛者所爲熱而多諸症也</ab>
 <ab xml:id="c020R08" type="label" n="R08">治方</ab>
 <ab xml:id="c020R09" type="column" n="R09">砂塵爲疼痛者點神液丹則随涙而流出也難出者</ab>
-<ab xml:id="c020R10" type="column" n="R10">反眼瞼而用綿可取舍或以温鍊探舍佳也非塵而</ab>
+<ab xml:id="c020R10" type="column" n="R10">反眼瞼而用繎可取舍或以温<unclear>錬</unclear>探舍佳也非塵而</ab>
 <ab xml:id="c020L01" type="column" n="L01">爲渋刺者宜破血或爲曇暗者用玉花丹爲疼痛</ab>
 <ab xml:id="c020L02" type="column" n="L02">者用神液丹也内服宜從症渋刺防風通聖散主</ab>
 <ab xml:id="c020L03" type="column" n="L03">之也</ab>
 <ab xml:id="c020L04" type="label" n="L04">眼瞼乾燥</ab>
-<ab xml:id="c020L05" type="column" n="L05">眼瞼之乾也故雖數瞬猶酸澁動爲渋刺誤治則</ab>
+<ab xml:id="c020L05" type="column" n="L05">眼瞼之乾也故雖數瞬猶<unclear>厳</unclear>翳動爲渋刺誤治則</ab>
 <ab xml:id="c020L06" type="column" n="L06">爲翳也</ab>
 <ab xml:id="c020L07" type="label" n="L07">治方</ab>
 <ab xml:id="c020L08" type="column" n="L08">柴胡鼈甲湯及草薢湯主之爲翳點玉花丹</ab>
@@ -365,24 +365,24 @@
 <ab xml:id="c022R02" type="column" n="R02">此工症者似外反而異也唯爲赤爛而已曽非大麻</ab>
 <ab xml:id="c022R03" type="column" n="R03">風也</ab>
 <ab xml:id="c022R04" type="label" n="R04">治方</ab>
-<ab xml:id="c022R05" type="column" n="R05">黄連解毒湯主之兼用火連湯洗且可薫甚者</ab>
+<ab xml:id="c022R05" type="column" n="R05">黄連解毒湯主之兼用艾連湯洗且可薫甚者</ab>
 <ab xml:id="c022R06" type="column" n="R06">宜青龍散也大人加味當皈湯佳也</ab>
-<ab xml:id="c022R07" type="label" n="R07">眼瞼<unclear>瞤</unclear>動</ab>
-<ab xml:id="c022R08" type="column" n="R08">眼瞼振如春蚓動也多有痼家也</ab>
+<ab xml:id="c022R07" type="label" n="R07">眼瞼焏動</ab>
+<ab xml:id="c022R08" type="column" n="R08">眼瞼振如蠢動也多有癎家也</ab>
 <ab xml:id="c022R09" type="label" n="R09">治方</ab>
-<ab xml:id="c022L01" type="column" n="L01">石灰散和梅漿塗瞼以灸三壮速愈也</ab>
+<ab xml:id="c022L01" type="column" n="L01">石羔散和梅漿塗瞼以灸三壮速愈也</ab>
 <ab xml:id="c022L02" type="label" n="L02">眼瞼攣急</ab>
-<ab xml:id="c022L03" type="column" n="L03">似<unclear>瞤</unclear>動然異也<unclear>瞤</unclear>動者常動矣攣急者時々搖</ab>
-<ab xml:id="c022L04" type="column" n="L04">動也多痼家也</ab>
+<ab xml:id="c022L03" type="column" n="L03">似亟動然異也亟動者常動矣攣急者時々搖</ab>
+<ab xml:id="c022L04" type="column" n="L04">動也多癎家也</ab>
 <ab xml:id="c022L05" type="label" n="L05">治方</ab>
 <ab xml:id="c022L06" type="column" n="L06">沉香天麻湯主之也</ab>
 <ab xml:id="c022L07" type="label" n="L07">眼瞼瘙痒</ab>
 <ab xml:id="c022L08" type="column" n="L08">眼瞼之痒也或有發如疥癬小腫者重者赤爛也</ab>
 <ab xml:id="c022L09" type="label" n="L09">治方</ab>
-<ab xml:id="c022L10" type="column" n="L10">宜防風通聖散兼用火連湯生疥癬者用瘡家治</ab>
+<ab xml:id="c022L10" type="column" n="L10">宜防風通聖散兼用艾連湯生疥癬者用瘡家治</ab>
 <pb n="023" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/22"/>
-<ab xml:id="c023R01" type="column" n="R01">或用温鍊也赤爛者宜青龍散也</ab>
-<ab xml:id="c023R02" type="label" n="R02">兎眼</ab>
+<ab xml:id="c023R01" type="column" n="R01">或用温<unclear>錬</unclear>也赤爛者宜青龍散也</ab>
+<ab xml:id="c023R02" type="label" n="R02">兎瞼</ab>
 <ab xml:id="c023R03" type="column" n="R03">雖爲熟睡不能閉也其症反於閉着治方未聞佳</ab>
 <ab xml:id="c023R04" type="column" n="R04">也</ab>
 <ab xml:id="c023R05" type="label" n="R05">眼瞼疫毒腫</ab>
@@ -391,23 +391,23 @@
 <ab xml:id="c023R08" type="label" n="R08">涙管篇第三</ab>
 <ab xml:id="c023R09" type="label" n="R09">眼目乾燥</ab>
 <ab xml:id="c023R10" type="column" n="R10">眼乾而不快開閉也見物然不分光彩殆如<hi rend="bracketed">隔</hi>雲霧</ab>
-<ab xml:id="c023L01" type="column" n="L01">深林望小眥恒如碎疼眦痛然不至於失明也</ab>
+<ab xml:id="c023L01" type="column" n="L01">深林望小眥恒如眵疼眡痛然不至於失明也</ab>
 <ab xml:id="c023L02" type="label" n="L02">治方</ab>
 <ab xml:id="c023L03" type="column" n="L03">六味地黄丸及十一味腎氣丸主之也宜玉花丹也</ab>
 <ab xml:id="c023L04" type="label" n="L04">涙出不止</ab>
-<ab xml:id="c023L05" type="column" n="L05">涙湧溶々不泣也故號多涙眼也</ab>
+<ab xml:id="c023L05" type="column" n="L05">涙涕溶々不泪也故號多涙眼也</ab>
 <ab xml:id="c023L06" type="label" n="L06">治方</ab>
 <ab xml:id="c023L07" type="column" n="L07">蔓荊湯主之或有疼痛者宜白芷湯或當皈</ab>
 <ab xml:id="c023L08" type="column" n="L08">飲子兼用百部根湯復佳也</ab>
 <ab xml:id="c023L09" type="label" n="L09">眼眵</ab>
 <ab xml:id="c023L10" type="column" n="L10">凡生眵者瞼裏小孔有六七十許其孔依熱</ab>
 <pb n="024" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/23"/>
-<ab xml:id="c024R01" type="column" n="R01">壅塞而生膿也眵本涙也涙以熱腐而爲膿也</ab>
+<ab xml:id="c024R01" type="column" n="R01">壅塞而生膿也眵<unclear>者</unclear>涙也涙以熱<unclear>腐</unclear>而爲膿也</ab>
 <ab xml:id="c024R02" type="column" n="R02">膿眵亦相同矣故眠則眵大出而上下閉瞼也</ab>
 <ab xml:id="c024R03" type="column" n="R03">銀海精微曰兩瞼粘睛乃謂眼眵也</ab>
 <ab xml:id="c024R04" type="label" n="R04">治方</ab>
-<ab xml:id="c024R05" type="column" n="R05">焊湿湯主之或防風通聖散兼用火連湯被</ab>
-<ab xml:id="c024R06" type="column" n="R06">佳也甚太者宜薫劑也點薬神液丹或用玉</ab>
+<ab xml:id="c024R05" type="column" n="R05"><unclear>焊</unclear>湿湯主之或防風通聖散兼用火連湯被</ab>
+<ab xml:id="c024R06" type="column" n="R06">佳也甚太者宜薫劑也點茉神液丹或用玉</ab>
 <ab xml:id="c024R07" type="column" n="R07">花丹也</ab>
 <ab xml:id="c024R08" type="label" n="R08">涙囊瘻</ab>
 <ab xml:id="c024R09" type="column" n="R09">一名涙管瘻蓋膿汁溜滯於涙管中　而從</ab>
@@ -415,16 +415,16 @@
 <ab xml:id="c024L01" type="label" n="L01">治方</ab>
 <ab xml:id="c024L02" type="column" n="L02">探瘻以從鼻中用鍼鼻骨外至於涙囊以爲</ab>
 <ab xml:id="c024L03" type="column" n="L03">度用水銃洗浄以用絍也曽雖如難施術然</ab>
-<ab xml:id="c024L04" type="column" n="L04">太易也用經三十日許則愈矣蓋自鼻孔有通</ab>
+<ab xml:id="c024L04" type="column" n="L04">太易也用絍三十日許則愈矣蓋自鼻孔有通</ab>
 <ab xml:id="c024L05" type="column" n="L05">眼中穴也不可弗用心也誤而雖失穴然無爲害</ab>
 <ab xml:id="c024L06" type="column" n="L06">不有此術敢不能奏効乎</ab>
-<ab xml:id="c024L07" type="label" n="L07">涙囊蓄水腫</ab>
-<ab xml:id="c024L08" type="column" n="L08">涙囊水脹也雖同前症然不膿按之則蓄水漏</ab>
+<ab xml:id="c024L07" type="label" n="L07">涙囊畜水腫</ab>
+<ab xml:id="c024L08" type="column" n="L08">涙囊水脹也雖同前症然不膿按之則畜水漏</ab>
 <ab xml:id="c024L09" type="column" n="L09">洩也</ab>
 <ab xml:id="c024L10" type="label" n="L10">治方</ab>
 <pb n="025" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/24"/>
-<ab xml:id="c025R01" type="column" n="R01">同於瘻方法不用鍼曽不治也<gap reason="illegible"/></ab>
-<ab xml:id="c025R02" type="label" n="R02">偸鍼眼</ab>
+<ab xml:id="c025R01" type="column" n="R01">同於瘻方法不用鍼曽不治也</ab>
+<ab xml:id="c025R02" type="label" n="R02">偷鍼眼</ab>
 <ab xml:id="c025R03" type="column" n="R03">習俗稱諸眼疣也烏睛生小腫而催膿也厥</ab>
 <ab xml:id="c025R04" type="column" n="R04">色赤而帶白或四方有星點也此症未見於</ab>
 <ab xml:id="c025R05" type="column" n="R05">蘭書中蓋涙管爲閉塞也蘭書稱内眥腫</ab>
@@ -432,20 +432,20 @@
 <ab xml:id="c025R07" type="label" n="R07">治方</ab>
 <ab xml:id="c025R08" type="column" n="R08">涙點中用絍換易三次全愈也若難治者防風通</ab>
 <ab xml:id="c025R09" type="column" n="R09">聖散兼用神液丹也腫瘍潰瘍生於内眥者</ab>
-<ab xml:id="c025R10" type="column" n="R10">貪宜通聖散也</ab>
+<ab xml:id="c025R10" type="column" n="R10"><unclear>貪</unclear>宜通聖散也</ab>
 <ab xml:id="c025L01" type="label" n="L01">内眥瘜肉</ab>
-<ab xml:id="c025L02" type="column" n="L02">涙阜膨脹而大眥生如贅肉者也</ab>
+<ab xml:id="c025L02" type="column" n="L02">涙阜膨脹而大眥生如頑肉者也</ab>
 <ab xml:id="c025L03" type="label" n="L03">治方</ab>
-<ab xml:id="c025L04" type="column" n="L04">用竹葉鍼截瘜肉上痕點玄武散或用温鍊也</ab>
+<ab xml:id="c025L04" type="column" n="L04">用竹葉鍼截瘜肉上痕點玄武散或用温鉄也</ab>
 <ab xml:id="c025L05" type="column" n="L05">川芎湯主之也</ab>
 <ab xml:id="c025L06" type="label" n="L06">涙阜毀損</ab>
-<ab xml:id="c025L07" type="column" n="L07">一名涙羅胞缺損也所謂涙阜者大眥如贅肉</ab>
+<ab xml:id="c025L07" type="column" n="L07">一名涙羅胞缺損也所謂涙阜者大眥如頑肉</ab>
 <ab xml:id="c025L08" type="column" n="L08">者是也蓋謂創傷而毀損也</ab>
 <ab xml:id="c025L09" type="label" n="L09">治方</ab>
-<ab xml:id="c025L10" type="column" n="L10">宜玄武散甚者用天<unclear>冬</unclear>朝白湯也</ab>
+<ab xml:id="c025L10" type="column" n="L10">宜玄武散甚者用<unclear>人參</unclear>朝白湯也</ab>
 <pb n="026" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/25"/>
 <ab xml:id="c026R01" type="label" n="R01">大眥汚穢</ab>
-<ab xml:id="c026R02" type="column" n="R02">如膿眵之凝固也蓋同於眼眵治宜參考於眼</ab>
+<ab xml:id="c026R02" type="column" n="R02">如膿眵之凝固也蓋同於眼眵治宜参考於眼</ab>
 <ab xml:id="c026R03" type="column" n="R03">眵篇也</ab>
 <ab xml:id="c026R04" type="label" n="R04">眼眵爛蝕</ab>
 <ab xml:id="c026R05" type="column" n="R05">大小眥潰爛也多所爲胎毒也曽近于爛瞼風</ab>
@@ -455,74 +455,74 @@
 <ab xml:id="c026R09" type="column" n="R09">硫黄精少許佳也</ab>
 <ab xml:id="c026R10" type="label" n="R10">白膜篇第四</ab>
 <ab xml:id="c026L01" type="label" n="L01">白膜焮腫</ab>
-<ab xml:id="c026L02" type="column" n="L02">白膜爲焮腫也或兼稱眼珠疼痛也故大易混</ab>
+<ab xml:id="c026L02" type="column" n="L02">白膜爲焮腫也或兼稱眼珠疼痛也故太易混</ab>
 <ab xml:id="c026L03" type="column" n="L03">也蘭人類分二十三症也我邦所謂稱風眼者</ab>
 <ab xml:id="c026L04" type="column" n="L04">最多矣即白膜焮腫病也風眼候多出眼而</ab>
-<ab xml:id="c026L05" type="column" n="L05">非工如渥丹脉中更抑架如翻甑或楓葉鬢</ab>
-<ab xml:id="c026L06" type="column" n="L06">髴搖落也一日夜大膨脹眼瞼復帶腫或自晡</ab>
-<ab xml:id="c026L07" type="column" n="L07">時脊條振々發惡寒戰慄而徹於七九椎鼻宇</ab>
+<ab xml:id="c026L05" type="column" n="L05">非々如渥丹眼中更抑架如翩<unclear>飜</unclear>或楓葉髣</ab>
+<ab xml:id="c026L06" type="column" n="L06">髴搖落也一日夜大膨脹眼瞼復帶腫或自哺</ab>
+<ab xml:id="c026L07" type="column" n="L07">時脊條振々發惡寒戰慄而徹於七九椎氣宇</ab>
 <ab xml:id="c026L08" type="column" n="L08">不和或頭痛發熱煩渇而出菌肉瞼疼珠痛</ab>
 <ab xml:id="c026L09" type="column" n="L09">多出薄膜涙津々焉漏洩更使目不能開苦</ab>
-<ab xml:id="c026L10" type="column" n="L10">楚益猛不可忍食咋間亂悶至使勿人性也</ab>
+<ab xml:id="c026L10" type="column" n="L10">楚益猛不可忍<unclear>金</unclear>呻間亂悶至使<unclear>勿</unclear>人性也</ab>
 <pb n="027" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/26"/>
-<ab xml:id="c027R01" type="column" n="R01">蓋中冷風而遏温則寒暖相搏爲風眼也</ab>
+<ab xml:id="c027R01" type="column" n="R01">蓋中冷風而遇<unclear>温</unclear>温則寒暖相搏<unclear>爲</unclear>風眼也</ab>
 <ab xml:id="c027R02" type="column" n="R02">漢書稱之暴風客熱或傷寒眼也</ab>
 <ab xml:id="c027R03" type="label" n="R03">治方</ab>
-<ab xml:id="c027R04" type="column" n="R04">羌活六物湯主之或初發用葛根湯一日夜轉</ab>
+<ab xml:id="c027R04" type="column" n="R04">羌活六物湯主之或初發用葛根湯二日夜轉</ab>
 <ab xml:id="c027R05" type="column" n="R05">於加味四物湯眼胞有腫者加羌活防風也點</ab>
-<ab xml:id="c027R06" type="column" n="R06">芋根石散或用神液丹也眼目大膨脹而難眴</ab>
-<ab xml:id="c027R07" type="column" n="R07">多出眵肉者宜白礬散疼痛甚者可瀉血或</ab>
-<ab xml:id="c027R08" type="column" n="R08">吸玉用於魚尾最太者鍼於尺澤而神液丹點</ab>
+<ab xml:id="c027R06" type="column" n="R06"><unclear>芋</unclear>根石散或用神液丹也眼目大膨脹而難眴</ab>
+<ab xml:id="c027R07" type="column" n="R07">多出<unclear>胬</unclear>肉者宜白礬散疼痛甚者可瀉血或</ab>
+<ab xml:id="c027R08" type="column" n="R08">吸玉用於<unclear>魚</unclear>尾最太者鍼於尺澤而神液丹點</ab>
 <ab xml:id="c027R09" type="column" n="R09">於清明穴以灸三壮而後應製白菜根湯熨胞</ab>
 <ab xml:id="c027R10" type="column" n="R10">用ハーレム點丹礬精也蓋疼痛止則直可用</ab>
-<ab xml:id="c027L01" type="column" n="L01">薫劑不然風毒不解永終於眵膜星翳諸症</ab>
+<ab xml:id="c027L01" type="column" n="L01">薫劑不然風毒不解永終於眊膜星翳諸症</ab>
 <ab xml:id="c027L02" type="column" n="L02">矣凡諸眼疼痛太甚者宜此方法然難施者唯</ab>
-<ab xml:id="c027L03" type="column" n="L03">損傷而已矣</ab>
+<ab xml:id="c027L03" type="column" n="L03">撞傷而已矣</ab>
 <ab xml:id="c027L04" type="label" n="L04">疫毒腫</ab>
 <ab xml:id="c027L05" type="column" n="L05">習俗是稱病目也其候似風眼而異也蓋流行</ab>
 <ab xml:id="c027L06" type="column" n="L06">之疫病而風之如流行耳重者爲疫眼輕者爲</ab>
 <ab xml:id="c027L07" type="column" n="L07">流行眼也蘭書曰眼瞼疫毒腫或謂白膜疫毒</ab>
 <ab xml:id="c027L08" type="column" n="L08">腫也漢稱天行赤眼也疫眼候多出脉疼痛而</ab>
-<ab xml:id="c027L09" type="column" n="L09">有小腫或大出眵肉也流行眼者白膜有脉而</ab>
-<ab xml:id="c027L10" type="column" n="L10">淡紅梅布如包裏白玉潤色淡紅少疼痛及發</ab>
+<ab xml:id="c027L09" type="column" n="L09">有小腫或大出<unclear>胬</unclear>肉也流行眼者白膜有脉而</ab>
+<ab xml:id="c027L10" type="column" n="L10"><unclear>淡</unclear>紅梅布如包<unclear>裏</unclear>白玉潤色淡紅少疼痛及發</ab>
 <pb n="028" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/27"/>
 <ab xml:id="c028R01" type="column" n="R01">熱則痛而浮腫也即配於眼瞼疫毒腫疫眼配</ab>
 <ab xml:id="c028R02" type="column" n="R02">於白膜疫毒腫也曽<hi rend="bracketed">重</hi>症者厥色淡而頗帶黄彩</ab>
 <ab xml:id="c028R03" type="column" n="R03">動變風眼眞赤而多眵者易治也</ab>
 <ab xml:id="c028R04" type="label" n="R04">治方</ab>
 <ab xml:id="c028R05" type="column" n="R05">荊防敗毒散主之帶湿熱者宜辛清如大黄湯</ab>
-<ab xml:id="c028R06" type="column" n="R06">疼痛太者用白芷湯或以童便洗佳也期一日夜</ab>
-<ab xml:id="c028R07" type="column" n="R07">而可點玉花丹蚤不可也或根石散莖眼散等</ab>
+<ab xml:id="c028R06" type="column" n="R06">疼痛太者用白芷湯或以童便洗佳也期五日夜</ab>
+<ab xml:id="c028R07" type="column" n="R07">而可點玉花丹蚤不可也或根石散蘆眼散等</ab>
 <ab xml:id="c028R08" type="column" n="R08">佳也且熊膽和乳汁點矣或鉄漿水攪匀寒製</ab>
-<ab xml:id="c028R09" type="column" n="R09">燕脂點復佳也或帶湿熱疼痛而無効者琥珀</ab>
+<ab xml:id="c028R09" type="column" n="R09">燕脂點復佳也或帶湿熱疼痛而無効者琥瑱</ab>
 <ab xml:id="c028R10" type="column" n="R10">散加倍用珍珠也</ab>
-<ab xml:id="c028L01" type="label" n="L01">山黴毒眼</ab>
-<ab xml:id="c028L02" type="column" n="L02">山黴毒上攻而爲眼疾者也厥候有種々更<hi rend="bracketed">難</hi>發之</ab>
+<ab xml:id="c028L01" type="label" n="L01">黴毒眼</ab>
+<ab xml:id="c028L02" type="column" n="L02">黴毒上攻而爲眼疾者也厥候有種々更<hi rend="bracketed">難</hi><unclear>發</unclear>之</ab>
 <ab xml:id="c028L03" type="column" n="L03">蘭書眼科秘録所論白膜焮腫篇第十三第十</ab>
-<ab xml:id="c028L04" type="column" n="L04">四之兩章也我邦所謂黴毒上攻眼疾者多欲</ab>
+<ab xml:id="c028L04" type="column" n="L04">四之両章也我邦所謂黴毒上攻眼疾者多欲</ab>
 <ab xml:id="c028L05" type="column" n="L05">療黴毒浴於温泉而后爲患也或骨節疼痛</ab>
-<ab xml:id="c028L06" type="column" n="L06">咽喉腐爛及下疳便毒等自諸症末直爲翳或</ab>
-<ab xml:id="c028L07" type="column" n="L07">疼痛者雖衆茄芙大連翹飲加將軍主之也</ab>
+<ab xml:id="c028L06" type="column" n="L06">咽喉腐爛及下疳便毒等自諸症未直爲翳或</ab>
+<ab xml:id="c028L07" type="column" n="L07">疼痛者雖衆茄美大連<unclear>芫</unclear>飲加將軍主之也</ab>
 <ab xml:id="c028L08" type="label" n="L08">治方</ab>
-<ab xml:id="c028L09" type="column" n="L09">大連翹飲加將軍主之也外治用破血法痕以秦</ab>
-<ab xml:id="c028L10" type="column" n="L10">皮湯薫洗也點薬石墨丹大明散金剛丹白礬散</ab>
+<ab xml:id="c028L09" type="column" n="L09">大連<unclear>芫</unclear>飲加將軍主之也外治用破血法痕以秦</ab>
+<ab xml:id="c028L10" type="column" n="L10">皮湯薫洗也點茉石墨丹大明散金剛丹白礬散</ab>
 <pb n="029" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/28"/>
-<ab xml:id="c029R01" type="column" n="R01">芍薬膏神液丹発雲錠玉花丹等主之薫薬百部</ab>
+<ab xml:id="c029R01" type="column" n="R01">甘<unclear>菊</unclear>膏神液丹発雲錠玉花丹等至于<unclear>薫</unclear>茉百部</ab>
 <ab xml:id="c029R02" type="column" n="R02">根湯紅花湯白菜根湯覆盆湯荊艾湯木賊湯</ab>
-<ab xml:id="c029R03" type="column" n="R03">主之也疼痛不可忍者紅漿水或青龍散貪佳効</ab>
+<ab xml:id="c029R03" type="column" n="R03">主之也疼痛不可忍者紅漿水或青龍散<unclear>貪</unclear>佳効</ab>
 <ab xml:id="c029R04" type="column" n="R04">也蓋黴毒眼者爲變症以難豫約宜薫劑或駈</ab>
-<ab xml:id="c029R05" type="column" n="R05">風解毒湯羚羊角湯佳也或冷涙溶々不泹者桑</ab>
+<ab xml:id="c029R05" type="column" n="R05">風解毒湯羚羊角湯佳也或冷涙溶々不泪者桑</ab>
 <ab xml:id="c029R06" type="column" n="R06">地湯主之也</ab>
 <ab xml:id="c029R07" type="label" n="R07">疥癬眼</ab>
 <ab xml:id="c029R08" type="column" n="R08">眼科秘録所論白膜焮腫篇第十七章諸瘡内</ab>
 <ab xml:id="c029R09" type="column" n="R09">攻之眼疾而兼論麻疹疥癬等也然疥癬爲内</ab>
 <ab xml:id="c029R10" type="column" n="R10">攻者更易治也</ab>
 <ab xml:id="c029L01" type="label" n="L01">治方</ab>
-<ab xml:id="c029L02" type="column" n="L02">周身可用塗薬也蓋用此剱者男子必除陰囊婦</ab>
-<ab xml:id="c029L03" type="column" n="L03">女可除前陰及乳也毒導外則眼疾自愈點薬</ab>
+<ab xml:id="c029L02" type="column" n="L02">周身可用塗茉也蓋用此劑者男子必除陰囊婦</ab>
+<ab xml:id="c029L03" type="column" n="L03">女可除前陰及乳也毒導外則眼疾自愈點茉</ab>
 <ab xml:id="c029L04" type="column" n="L04">用神液丹後宜玉花丹也</ab>
 <ab xml:id="c029L05" type="label" n="L05">痘毒眼</ab>
-<ab xml:id="c029L06" type="column" n="L06">蓋有種々症難豫論也多主星翳失明也</ab>
+<ab xml:id="c029L06" type="column" n="L06">蓋有種々症難豫論也多至星翳失明也</ab>
 <ab xml:id="c029L07" type="label" n="L07">治方</ab>
 <ab xml:id="c029L08" type="column" n="L08">用消毒湯點祥水日三滴或後變而爲星或突</ab>
 <ab xml:id="c029L09" type="column" n="L09">出類爲種々症也從其症而可施治也</ab>
@@ -543,269 +543,269 @@
 <ab xml:id="c030L03" type="column" n="L03">大眥點神液丹以用小灸三壮法前同於風眼方</ab>
 <ab xml:id="c030L04" type="column" n="L04">法又泊夫藍阿片等和水點佳也白芷湯及一方</ab>
 <ab xml:id="c030L05" type="column" n="L05">當皈芍薬湯主之也</ab>
-<ab xml:id="c030L06" type="label" n="L06">白膜脉膜</ab>
-<ab xml:id="c030L07" type="column" n="L07">白膜膨脹而大出脉也蘭書謂焮腫眼後多變於</ab>
+<ab xml:id="c030L06" type="label" n="L06">白膜<unclear>脈</unclear>膜</ab>
+<ab xml:id="c030L07" type="column" n="L07">白膜膨脹而大出<unclear>脈</unclear>也蘭書謂焮腫眼後多變於</ab>
 <ab xml:id="c030L08" type="column" n="L08">此症矣</ab>
 <ab xml:id="c030L09" type="label" n="L09">治方</ab>
 <ab xml:id="c030L10" type="column" n="L10">俗稱藤膜類也以鈎鍼截痕點玄武散宜當</ab>
 <pb n="031" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/30"/>
 <ab xml:id="c031R01" type="column" n="R01">温鍼也</ab>
 <ab xml:id="c031R02" type="label" n="R02">白膜血班</ab>
-<ab xml:id="c031R03" type="column" n="R03">白膜顯血色班點也或有顯青紫班點者蓋貪</ab>
+<ab xml:id="c031R03" type="column" n="R03">白膜顯血色班點也或有顯青紫班點者蓋<unclear>貪</unclear></ab>
 <ab xml:id="c031R04" type="column" n="R04">同症也一種俗有稱毒血眼而如兎眼帶赤色者</ab>
 <ab xml:id="c031R05" type="column" n="R05">乃同症也</ab>
 <ab xml:id="c031R06" type="label" n="R06">治方</ab>
 <ab xml:id="c031R07" type="column" n="R07">大黄芍薬湯主之或用消毒湯可點大明散或</ab>
 <ab xml:id="c031R08" type="column" n="R08">點神液丹亦佳也</ab>
 <ab xml:id="c031R09" type="label" n="R09">白膜膿疱</ab>
-<ab xml:id="c031R10" type="column" n="R10">白膜生微瘡而催膿也依而有出脉者也</ab>
+<ab xml:id="c031R10" type="column" n="R10">白膜生微瘡而催膿也依而有出脈者也</ab>
 <ab xml:id="c031L01" type="label" n="L01">治方</ab>
 <ab xml:id="c031L02" type="column" n="L02">梔子升麻湯及蘇木湯主之或用防風通聖散</ab>
 <ab xml:id="c031L03" type="column" n="L03">而可點神液丹也</ab>
-<ab xml:id="c031L04" type="label" n="L04">白膜水泡</ab>
+<ab xml:id="c031L04" type="label" n="L04">白膜水疱</ab>
 <ab xml:id="c031L05" type="column" n="L05">白膜爲水腫也</ab>
 <ab xml:id="c031L06" type="label" n="L06">治方</ab>
-<ab xml:id="c031L07" type="column" n="L07">以竹葉鍼截而痕用温鍊可點玄武散也内服宜</ab>
+<ab xml:id="c031L07" type="column" n="L07">以竹葉鍼截而痕用温鉄可點玄武散也内服宜</ab>
 <ab xml:id="c031L08" type="column" n="L08">大黄當皈湯也</ab>
 <ab xml:id="c031L09" type="label" n="L09">白膜顆肉</ab>
 <ab xml:id="c031L10" type="column" n="L10">白膜生細微顆肉也正宗所謂如眼丹者也</ab>
 <pb n="032" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/31"/>
 <ab xml:id="c032R01" type="column" n="R01">精微謂雞冠蜆肉也</ab>
 <ab xml:id="c032R02" type="label" n="R02">治方</ab>
-<ab xml:id="c032R03" type="column" n="R03">肝瀉湯主之或宜洗眼散川芎湯點薬石美丹</ab>
-<ab xml:id="c032R04" type="column" n="R04">及可點神液丹也蔽明者可施贅肉半攀治也</ab>
+<ab xml:id="c032R03" type="column" n="R03">肝瀉湯主之或宜洗眼散川芎湯點薬石羔丹</ab>
+<ab xml:id="c032R04" type="column" n="R04">及可點神液丹也蔽明者可施<unclear>贅</unclear>肉半攀治也</ab>
 <ab xml:id="c032R05" type="label" n="R05">白膜潰瘍</ab>
 <ab xml:id="c032R06" type="column" n="R06">眼瘡之類統云也白膜生小腫而催膿也亦不膿</ab>
-<ab xml:id="c032R07" type="column" n="R07">者號瘡痍蓋雖有種々症然方法肯無異也</ab>
+<ab xml:id="c032R07" type="column" n="R07">者號瘡<unclear>痍</unclear>蓋雖有種々症然方法肯無異也</ab>
 <ab xml:id="c032R08" type="label" n="R08">治方</ab>
 <ab xml:id="c032R09" type="column" n="R09">五靈膏及神液丹佳也内服桑地湯洗薬紅花</ab>
 <ab xml:id="c032R10" type="column" n="R10">湯主之也</ab>
 <ab xml:id="c032L01" type="label" n="L01">諸膜病</ab>
-<ab xml:id="c032L02" type="column" n="L02">在諸症以習俗自古雖名異然貪相同矣當</ab>
-<ab xml:id="c032L03" type="column" n="L03">從形状而異名而已矣故方法復無差也蓋取</ab>
-<ab xml:id="c032L04" type="column" n="L04">之重者而不易疾病也厥候竊寒暑熱或</ab>
+<ab xml:id="c032L02" type="column" n="L02">在諸症以習俗自古雖名異然<unclear>貪</unclear>相同矣<unclear>嘗</unclear></ab>
+<ab xml:id="c032L03" type="column" n="L03">從形状而異名而已矣故方法復無差也蓋<unclear>取</unclear></ab>
+<ab xml:id="c032L04" type="column" n="L04">之重者而不易疾病也厥候<unclear>竊</unclear>寒暑熱或</ab>
 <ab xml:id="c032L05" type="column" n="L05">上衝及憑強弱其形状復異也諸眼疾自兩</ab>
 <ab xml:id="c032L06" type="column" n="L06">眥黄色出毛條者皆膜之幾發而終爲大患</ab>
-<ab xml:id="c032L07" type="column" n="L07">也治療後期則變症而至于失明厥近畧載左</ab>
+<ab xml:id="c032L07" type="column" n="L07">也治療後期則變症而至于失明厥症畧載左</ab>
 <ab xml:id="c032L08" type="column" n="L08">矣</ab>
-<ab xml:id="c032L09" type="column" n="L09">號蟹眼膜者形如瘻筆而腫子爲突出也或</ab>
-<ab xml:id="c032L10" type="column" n="L10">如蟹目出腫子破而自腫子端視物也此症太</ab>
+<ab xml:id="c032L09" type="column" n="L09">號蟹眼膜者形如<unclear>瘻</unclear>筆而瞳子爲突出也或</ab>
+<ab xml:id="c032L10" type="column" n="L10">如蟹目出瞳子破而自瞳子端視物也此症太</ab>
 <pb n="033" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/32"/>
 <ab xml:id="c033R01" type="column" n="R01">不易而葡萄膜突出之一種也雖非白膜症然有</ab>
 <ab xml:id="c033R02" type="column" n="R02">膜名以録於此篇矣</ab>
-<ab xml:id="c033R03" type="column" n="R03">號切膜者眼中窒然而生膜俄々出挙下筋際也</ab>
-<ab xml:id="c033R04" type="column" n="R04">多爲疼痛也甞遽然有發一時者形如雲霧會</ab>
-<ab xml:id="c033R05" type="column" n="R05">蔽翳而疼痛不可忍卒爾而自大小眥出血也</ab>
-<ab xml:id="c033R06" type="column" n="R06">號簾膜者状如簾箔罩也乃角膜病也</ab>
-<ab xml:id="c033R07" type="column" n="R07">號膜膜者多出脉而大小眥腐爛痒痛也</ab>
+<ab xml:id="c033R03" type="column" n="R03">號切膜者眼中窒然而生膜俄〻出挐下筋際也</ab>
+<ab xml:id="c033R04" type="column" n="R04">多爲疼痛也<unclear>當</unclear>遽然有發一時者形如雲霧會</ab>
+<ab xml:id="c033R05" type="column" n="R05">蔽翳而疼痛不可忍乎爾而自大小眥出血也</ab>
+<ab xml:id="c033R06" type="column" n="R06">號簾膜者状如簾箔<unclear>譯</unclear>也乃角膜病也</ab>
+<ab xml:id="c033R07" type="column" n="R07">號賊膜者多出脈而大小眥腐爛痒痛也</ab>
 <ab xml:id="c033R08" type="column" n="R08">號藤膜者如蔓藤出赤血條轉似枝幹也</ab>
-<ab xml:id="c033R09" type="column" n="R09">號絲膜者脉如眼球縛絲縱横且遮睛也</ab>
-<ab xml:id="c033R10" type="column" n="R10">號痒膜者出膜而太痒也一種有稱蓋膜者上下</ab>
-<ab xml:id="c033L01" type="column" n="L01">瞼及大小眥爛且痒而不可忍者云爾</ab>
+<ab xml:id="c033R09" type="column" n="R09">號<unclear>絣</unclear>膜者脈如眼球縛絲縱横且遮睛也</ab>
+<ab xml:id="c033R10" type="column" n="R10">號痒膜者出膜而太痒也一種有稱蠱膜者上下</ab>
+<ab xml:id="c033L01" type="column" n="L01">瞼反大小眥爛且痒而不<hi rend="bracketed">可</hi>忍者云爾</ab>
 <ab xml:id="c033L02" type="column" n="L02">號草膜者發於諸草芽萌時與枯萎時也蓋</ab>
 <ab xml:id="c033L03" type="column" n="L03">眼中生白膜而視物不明也</ab>
-<ab xml:id="c033L04" type="column" n="L04">號交加膜者自大小眥贅肉及出脉而爲膨脹也</ab>
-<ab xml:id="c033L05" type="column" n="L05">精微曰大眥赤脉付睛遮是也</ab>
-<ab xml:id="c033L06" type="column" n="L06">號赤膜者多出脉而涙阜隱没或痒爛也</ab>
+<ab xml:id="c033L04" type="column" n="L04">號交加膜者自大小眥贅肉及出脈而爲膨脹也</ab>
+<ab xml:id="c033L05" type="column" n="L05">精微曰大眥赤脈付睛遮是也</ab>
+<ab xml:id="c033L06" type="column" n="L06">號赤膜者多出脈而涙阜隱<unclear>淡</unclear>或痒爛也</ab>
 <ab xml:id="c033L07" type="column" n="L07">號白膜者唯痒而不疼痛而蔽於瞳子也期症</ab>
 <ab xml:id="c033L08" type="column" n="L08">多變於星幾發勿治忽矣</ab>
-<ab xml:id="c033L09" type="column" n="L09">號青膜者青中帶微赤彩也然強不至失明甞</ab>
-<ab xml:id="c033L10" type="column" n="L10">爲眵暗蔽翳而已矣</ab>
+<ab xml:id="c033L09" type="column" n="L09">號青膜者青中帶微赤彩也然強不至失明<unclear>嘗</unclear></ab>
+<ab xml:id="c033L10" type="column" n="L10">爲眊暗蔽翳而已矣</ab>
 <pb n="034" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/33"/>
-<ab xml:id="c034R01" type="column" n="R01">號客芙膜者自大小眥出贅肉而至於烏睛内</ab>
-<ab xml:id="c034R02" type="column" n="R02">被於瞳子際状如浮雲而濛蔽白翳也</ab>
-<ab xml:id="c034R03" type="column" n="R03">號亂滿膜者自大小眥紛紜多脉及出惡肉者也</ab>
-<ab xml:id="c034R04" type="column" n="R04">號杉膜者贅膜有惡肉而白色翳蔽於烏睛也</ab>
-<ab xml:id="c034R05" type="column" n="R05">曽森々而杉檜如帶雪蓋星一種也</ab>
-<ab xml:id="c034R06" type="column" n="R06">號蠅膜者状如衝尾或如蠅翅者漸々蔽於烏睛也</ab>
-<ab xml:id="c034R07" type="column" n="R07">或有眵爛也</ab>
-<ab xml:id="c034R08" type="column" n="R08">號分睛者自膜本分多出枝脉或自兩眥出膜</ab>
+<ab xml:id="c034R01" type="column" n="R01">號客<unclear>突</unclear>膜者自大小眥出贅肉而至於烏睛内</ab>
+<ab xml:id="c034R02" type="column" n="R02">被於瞳子際状如浮雲而懞蔽白翳也</ab>
+<ab xml:id="c034R03" type="column" n="R03">號亂滿膜者自大小眥紛紅多脈及出惡肉者也</ab>
+<ab xml:id="c034R04" type="column" n="R04">號杉膜者質膜有惡肉而白色翳蔽於烏睛也</ab>
+<ab xml:id="c034R05" type="column" n="R05">曾森々而杉檜如帶雪蓋星一種也</ab>
+<ab xml:id="c034R06" type="column" n="R06">號蠅膜者如衝尾或如蠅翅者漸々蔽於烏睛也</ab>
+<ab xml:id="c034R07" type="column" n="R07">或有眶爛也</ab>
+<ab xml:id="c034R08" type="column" n="R08">號分睛者自膜本分多出枝脈或自兩眥出膜</ab>
 <ab xml:id="c034R09" type="column" n="R09">而分散以復末合也</ab>
 <ab xml:id="c034R10" type="column" n="R10">號古血膜者自兩眥出而横通也或赤膜如弓</ab>
 <ab xml:id="c034L01" type="column" n="L01">弦自大眥通鋭眥也</ab>
-<ab xml:id="c034L02" type="column" n="L02">號血翳膜者自挙下筋際多脉及出贅肉而</ab>
+<ab xml:id="c034L02" type="column" n="L02">號血翳膜者自挐下筋際多脈及出贅肉而</ab>
 <ab xml:id="c034L03" type="column" n="L03">其色黒矣</ab>
 <pb n="035" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/34"/>
 <ab xml:id="c035L01" type="column" n="L01">號薄係膜者瞳子係懸青翳而達爲大乃瞳子色復變如</ab>
 <ab xml:id="c035L02" type="column" n="L02">青藍也</ab>
-<ab xml:id="c035L03" type="column" n="L03">號光散膜者質膜中生黒點而瞳子之周如日光輪斑如作</ab>
-<ab xml:id="c035L04" type="column" n="L04">黒白交終致失明也</ab>
-<ab xml:id="c035L05" type="column" n="L05">號絲膜者質膜中出脉而通烏睛或有貫瞳子者其膜條殆</ab>
+<ab xml:id="c035L03" type="column" n="L03">號光散膜者質膜中生黒點而瞳子之周如日光輪班如作</ab>
+<ab xml:id="c035L04" type="column" n="L04">黒白文終致失明也</ab>
+<ab xml:id="c035L05" type="column" n="L05">號絲膜者質膜中出脈而通烏睛或有貫瞳子者其膜條殆</ab>
 <ab xml:id="c035L06" type="column" n="L06">絲也</ab>
-<ab xml:id="c035L07" type="column" n="L07">號毛膜者自大小眥出脉而其條如在肉中沉映也或有烏</ab>
+<ab xml:id="c035L07" type="column" n="L07">號毛膜者自大小眥出脈而其條如在肉中沉映也或有烏</ab>
 <ab xml:id="c035L08" type="column" n="L08">睛中在也</ab>
-<ab xml:id="c035L09" type="column" n="L09">號肉毛膜者自大小眥出贅肉而惡血入瞳孔也絲而瞳子爲</ab>
-<ab xml:id="c035L10" type="column" n="L10">散大也或烏睛白瞳子高右勃起者也</ab>
+<ab xml:id="c035L09" type="column" n="L09">號肉毛膜者自大小眥出<unclear>贅</unclear>肉而惡血入瞳孔也<unclear>絲</unclear>而瞳子爲</ab>
+<ab xml:id="c035L10" type="column" n="L10">散大也或烏睛自瞳子高右勃起者也</ab>
 <pb n="036" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/35"/>
-<ab xml:id="c036R01" type="column" n="R01">號閃膜者多出脉膜而如閃塞然真非為閃而已風邪上攻<unclear>略</unclear></ab>
-<ab xml:id="c036R02" type="column" n="R02">畧斯症或涙涕不泹疼痛<unclear>遂</unclear>變眵膜星翳等諸症也非精深</ab>
+<ab xml:id="c036R01" type="column" n="R01">號<unclear>閃</unclear>膜者多出脈膜而如<unclear>閃</unclear>塞然真非爲<unclear>閃</unclear>而已風邪上攻<unclear>故</unclear></ab>
+<ab xml:id="c036R02" type="column" n="R02">發斯症或涙涕不泹疼痛<unclear>終</unclear>變眊膜星翳等諸症也非精深</ab>
 <ab xml:id="c036R03" type="column" n="R03">不能必造其微乎</ab>
-<ab xml:id="c036R04" type="column" n="R04">號血眼膜者烏睛如血腸者叢也色然黒矣或疼痛或處々</ab>
+<ab xml:id="c036R04" type="column" n="R04">號血眼膜者烏睛如血腸者蔽也色然黒矣或疼痛或處々</ab>
 <ab xml:id="c036R05" type="column" n="R05">生星點也</ab>
-<ab xml:id="c036R06" type="column" n="R06">號釣膜者自大小眥出脉而叢於烏睛也</ab>
-<ab xml:id="c036R07" type="column" n="R07">號輪月膜者擎出微翳而其形状如纎月而漸々晋成滿</ab>
+<ab xml:id="c036R06" type="column" n="R06">號釣膜者自大小眥出脈而蔽於烏睛也</ab>
+<ab xml:id="c036R07" type="column" n="R07">號輪月膜者肇出微翳而其形状如纎月而漸々晋成滿</ab>
 <ab xml:id="c036R08" type="column" n="R08">月形終周匝烏睛也療之則滿月亦漸々缺成初月形</ab>
-<ab xml:id="c036R09" type="column" n="R09">而遂全愈也此外有膜名者雖太衆而大相同故畧矣</ab>
+<ab xml:id="c036R09" type="column" n="R09">而遂全愈也此外有膜名者雖太衆而<unclear>貪</unclear>相同故略矣</ab>
 <ab xml:id="c036R10" type="label" n="R10">治方</ab>
-<ab xml:id="c036L01" type="column" n="L01">惣統鍼於大眥截脉而宜用温鍼也多自大眥發也又</ab>
-<ab xml:id="c036L02" type="column" n="L02">自睥上筋際來者眶必有核也以引刀可截其核洗肝散</ab>
+<ab xml:id="c036L01" type="column" n="L01">惣統鍼於大眥截脈而宜用温<unclear>銕</unclear>也多自大眥發也又</ab>
+<ab xml:id="c036L02" type="column" n="L02">自挐上筋際來者眶必有核也以引刀可截其核洗肝散</ab>
 <ab xml:id="c036L03" type="column" n="L03">加蛇骨防風主之也婦人宜加味四物湯也自大眥來者</ab>
-<ab xml:id="c036L04" type="column" n="L04">用鍥金佳也其法鹽堪水而毛髪浮一根以當試鍥金</ab>
-<ab xml:id="c036L05" type="column" n="L05">浮毛以切為度而其無過不及以鍥金當患處也登</ab>
+<ab xml:id="c036L04" type="column" n="L04">用<unclear>熱</unclear>金佳也其法鹽堪水而毛髪浮一根以當試<unclear>熱</unclear>金</ab>
+<ab xml:id="c036L05" type="column" n="L05">浮毛以切爲度而其無過不及以<unclear>熱</unclear>金當患處也蓋</ab>
 <ab xml:id="c036L06" type="column" n="L06">斯術非熟練則易誤也或痒爛者可用青龍散然入於</ab>
-<ab xml:id="c036L07" type="column" n="L07">眼中禁矣諸膜大畧大用此法佳也各症方法載左</ab>
+<ab xml:id="c036L07" type="column" n="L07">眼中禁矣諸膜大畧<unclear>貪</unclear>用此法佳也各症方法載左</ab>
 <ab xml:id="c036L08" type="column" n="L08">矣</ab>
-<ab xml:id="c036L09" type="column" n="L09">蟹眼膜以釣鍼截痕<unclear>宜</unclear>用温鍼也四物三黄各半湯加</ab>
-<ab xml:id="c036L10" type="column" n="L10">乳香主之也四十以上者宜十全大補湯加乳香<unclear>如</unclear></ab>
+<ab xml:id="c036L09" type="column" n="L09">蟹眼膜以釣鍼截痕<unclear>可</unclear>用温<unclear>銕</unclear>也四物三黄各半湯加</ab>
+<ab xml:id="c036L10" type="column" n="L10">乳香主之也四十以上者宜十全大補湯加乳香<unclear>也</unclear></ab>
 <pb n="037" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/36"/>
 <ab xml:id="c037R01" type="column" n="R01">點藥玉花丹或用蘆眼散佳也</ab>
-<ab xml:id="c037R02" type="column" n="R02">切膜五氣湯主之點<unclear>藥</unclear>用石羔散爐眼散等也</ab>
-<ab xml:id="c037R03" type="column" n="R03">篤膜點石羔散也大小眥用温鍼製百菜根湯洗且</ab>
+<ab xml:id="c037R02" type="column" n="R02">切膜五氣湯主之點藥用石羔散爐眼散等也</ab>
+<ab xml:id="c037R03" type="column" n="R03"><unclear>筫</unclear>膜點石羔散也大小眥用温<unclear>銕</unclear>製百菜根湯洗且</ab>
 <ab xml:id="c037R04" type="column" n="R04">可熨或宜灸於絶骨穴灸不多厭也</ab>
-<ab xml:id="c037R05" type="column" n="R05">臟膜眵用青龍散嬰児宜消毒湯大人用破血法加</ab>
+<ab xml:id="c037R05" type="column" n="R05">賊膜眶用青龍散嬰児宜消毒湯大人用破血法加</ab>
 <ab xml:id="c037R06" type="column" n="R06">味當皈湯主之也</ab>
-<ab xml:id="c037R07" type="column" n="R07">藤膜防風通聖散草蘚湯主之肝火亢者三黄加辰</ab>
+<ab xml:id="c037R07" type="column" n="R07">藤膜防風通聖散草薢湯主之肝火亢者三黄加辰</ab>
 <ab xml:id="c037R08" type="column" n="R08">砂湯佳也或帶温熱者宜辛夷清凉湯加將軍也</ab>
 <ab xml:id="c037R09" type="column" n="R09">絣膜加味四物湯加紅花主之或宜駈風散熱飲</ab>
-<ab xml:id="c037R10" type="column" n="R10">子及蘇木湯點藥用玉花丹亦清晨未歩前可</ab>
-<ab xml:id="c037L01" type="column" n="L01">灸於足三里與手曲池並多為可也</ab>
-<ab xml:id="c037L02" type="column" n="L02">痒膜防風通聖散盖用艾連湯而點石羔散</ab>
+<ab xml:id="c037R10" type="column" n="R10">子及蘇木湯點藥用玉花丹尓清晨未歩前可</ab>
+<ab xml:id="c037L01" type="column" n="L01">灸於足三里與手曲池<unclear>竝</unclear>多爲可也</ab>
+<ab xml:id="c037L02" type="column" n="L02">痒膜防風通聖散兼用艾連湯而點石羔散</ab>
 <ab xml:id="c037L03" type="column" n="L03">加辰砂或用神湯丹佳也</ab>
-<ab xml:id="c037L04" type="column" n="L04">草膜上下眼瞼宜瀉血痕用温鍼敗毒散主之</ab>
+<ab xml:id="c037L04" type="column" n="L04">草膜上下眼瞼宜瀉血痕用温<unclear>銕</unclear>敗毒散主之</ab>
 <ab xml:id="c037L05" type="column" n="L05">定加膜用艾連湯而可點玉花丹及金明丹等也或</ab>
 <ab xml:id="c037L06" type="column" n="L06">用破血法宜内服地黄湯也</ab>
-<ab xml:id="c037L07" type="column" n="L07">赤膜檳木湯主之或瞹為疼痛者宜三和湯用温</ab>
-<ab xml:id="c037L08" type="column" n="L08">鍼復佳也</ab>
-<ab xml:id="c037L09" type="column" n="L09">白膜防風柴胡湯<unclear>主</unclear>之宜玉花丹或肇用爐眼散</ab>
-<ab xml:id="c037L10" type="column" n="L10">而後用龍胆散佳也</ab>
+<ab xml:id="c037L07" type="column" n="L07">赤膜<unclear>檳</unclear>木湯主之或瞹爲疼痛者宜三和湯用温</ab>
+<ab xml:id="c037L08" type="column" n="L08"><unclear>銕</unclear>復佳也</ab>
+<ab xml:id="c037L09" type="column" n="L09">白膜防風柴胡湯主之宜玉花丹或肇用爐眼散</ab>
+<ab xml:id="c037L10" type="column" n="L10">而後用龍<unclear>胆</unclear>散佳也</ab>
 <pb n="038" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/37"/>
-<ab xml:id="c038R01" type="column" n="R01">青膜加味洗肝湯主之宜爐眼散或點大明散佳<unclear>也</unclear></ab>
-<ab xml:id="c038R02" type="column" n="R02">客呉膜續黄湯主<unclear>之</unclear>宜大明散也</ab>
-<ab xml:id="c038R03" type="column" n="R03">亂滿膜防風通聖散盖用加味四物湯點神液丹或</ab>
+<ab xml:id="c038R01" type="column" n="R01">青膜加味洗肝湯主之宜爐眼散或點大明散佳也</ab>
+<ab xml:id="c038R02" type="column" n="R02">客呉膜續黄湯主之宜大明散也</ab>
+<ab xml:id="c038R03" type="column" n="R03">亂滿膜防風通聖散兼用加味四物湯點神液丹或</ab>
 <ab xml:id="c038R04" type="column" n="R04">用石羔散加辰砂而後宜玉花丹也</ab>
-<ab xml:id="c038R05" type="column" n="R05">杉膜專用温鍼日三次或艾連湯加用枯凡大也或</ab>
+<ab xml:id="c038R05" type="column" n="R05">杉膜專用温<unclear>銕</unclear>日三次或艾連湯加用枯几大也或</ab>
 <ab xml:id="c038R06" type="column" n="R06">點玉花丹宜洗眼湯也</ab>
 <ab xml:id="c038R07" type="column" n="R07">蝿膜地黄湯主之宜點蘆眼散也</ab>
 <ab xml:id="c038R08" type="column" n="R08">分膜退血湯主之宜點玉花丹也</ab>
-<ab xml:id="c038R09" type="column" n="R09">古血膜宜用烙鍼而燒脉根也若誤而中白膜則疼</ab>
+<ab xml:id="c038R09" type="column" n="R09">古血膜宜用烙鍼而燒脈根也若誤而中白膜則疼</ab>
 <ab xml:id="c038R10" type="column" n="R10">痛也爐眼散調和鷄子白而可點也烙鍼術非習</ab>
-<ab xml:id="c038L01" type="column" n="L01">熟精練難施故多竹葉鍼及用釣鍼也盖硼砂</ab>
-<ab xml:id="c038L02" type="column" n="L02">及穀用玄武散也三和湯或防風通聖散盖用秦</ab>
+<ab xml:id="c038L01" type="column" n="L01">熟精練難施故多竹葉鍼及用釣鍼也蓋硼砂</ab>
+<ab xml:id="c038L02" type="column" n="L02">及<unclear>殻</unclear>用玄武散也三和湯或防風通聖散兼用秦</ab>
 <ab xml:id="c038L03" type="column" n="L03">皮湯也一方鉛粉和童便點矣</ab>
 <ab xml:id="c038L04" type="column" n="L04">血翳膜大小眥及上下之眶偕宜破血内服桂枝</ab>
-<ab xml:id="c038L05" type="column" n="L05">茯苓丸加倍牡丹皮也盖牡丹皮用半生半炒也</ab>
-<ab xml:id="c038L06" type="column" n="L06">或用防風通聖散點大明散亦佳也</ab>
+<ab xml:id="c038L05" type="column" n="L05">茯苓丸加倍牡丹皮也蓋杜丹皮用半生半炒也</ab>
+<ab xml:id="c038L06" type="column" n="L06">或用防風通聖散點大明散尓佳也</ab>
 <ab xml:id="c038L07" type="column" n="L07">薄絲膜宜烏睛上用掬鍼去水氣鍼而後内外</ab>
 <ab xml:id="c038L08" type="column" n="L08">治同於内障法與大黄當皈湯或用鉛糖也一</ab>
 <ab xml:id="c038L09" type="column" n="L09">方四苓散加用夏枯草大也</ab>
-<ab xml:id="c038L10" type="column" n="L10">光散膜宜巨黄加辰砂湯或加用鉄繡亦釣<unclear>藤</unclear></ab>
+<ab xml:id="c038L10" type="column" n="L10">光散膜宜巨黄加辰砂湯或加用鉄繡尓釣藤</ab>
 <pb n="039" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/38"/>
-<ab xml:id="c039R01" type="column" n="R01">湯加用菊花點石羔散加辰砂也或用秦皮湯<unclear>或</unclear></ab>
+<ab xml:id="c039R01" type="column" n="R01">湯加用菊花點石羔散加辰砂也或用秦皮湯或</ab>
 <ab xml:id="c039R02" type="column" n="R02">用紅花散洗佳也</ab>
 <ab xml:id="c039R03" type="column" n="R03">絲膜防風通聖散加用辰砂菊花也外治同於藤</ab>
-<ab xml:id="c039R04" type="column" n="R04">膜或點鉛糖也盖絲膜治而後有烏翳者宜玉</ab>
+<ab xml:id="c039R04" type="column" n="R04">膜或點鉛糖也蓋絲膜治而後有烏翳者宜玉</ab>
 <ab xml:id="c039R05" type="column" n="R05">花丹也</ab>
-<ab xml:id="c039R06" type="column" n="R06">毛膜須血湯主之外治同於藤膜也盖刀勿深入耳</ab>
-<ab xml:id="c039R07" type="column" n="R07">點藥用鉛糖盖藥百藥根湯加用鉄漿水也有</ab>
+<ab xml:id="c039R06" type="column" n="R06">毛膜須血湯主之外治同於藤膜也蓋刀少深入耳</ab>
+<ab xml:id="c039R07" type="column" n="R07">點藥用鉛糖莖藥百藥根湯加用鉄漿水也有</ab>
 <ab xml:id="c039R08" type="column" n="R08">疼痛者宜用紅漿水也</ab>
-<ab xml:id="c039R09" type="column" n="R09">肉毛膜用釣鍼截兩眥赤肉而用温鍼宜便凝血散</ab>
-<ab xml:id="c039R10" type="column" n="R10">也點藥根石散加用辰砂也亦熨藥百藥根湯加</ab>
-<ab xml:id="c039L01" type="column" n="L01">用鍼漿水也或點青龍散復佳也宜加味四物湯盖</ab>
+<ab xml:id="c039R09" type="column" n="R09">肉毛膜用釣鍼截兩眥赤肉而用温<unclear>銕</unclear>宜便凝血散</ab>
+<ab xml:id="c039R10" type="column" n="R10">也點藥根石散加用辰砂也尓熨藥百藥根湯加</ab>
+<ab xml:id="c039L01" type="column" n="L01">用<unclear>銕</unclear>漿水也或點青龍散復佳也宜加味四物湯兼</ab>
 <ab xml:id="c039L02" type="column" n="L02">用薫劑也</ab>
-<ab xml:id="c039L03" type="column" n="L03">閃膜加味四物湯加用防風荊芥也點藥用鉛</ab>
+<ab xml:id="c039L03" type="column" n="L03">閉膜加味四物湯加用防風荊芥也點藥用鉛</ab>
 <ab xml:id="c039L04" type="column" n="L04">糖如風邪上攻者宜擇用梔子枡麻湯防風</ab>
 <ab xml:id="c039L05" type="column" n="L05">散類涙涕不泹者宜菊花湯疼痛者羌活六物</ab>
 <ab xml:id="c039L06" type="column" n="L06">湯主之也</ab>
-<ab xml:id="c039L07" type="column" n="L07">血眼膜川芎湯主之或宜用防風通聖散草蘚</ab>
+<ab xml:id="c039L07" type="column" n="L07">血眼膜川芎湯主之或宜用防風通聖散草薢</ab>
 <ab xml:id="c039L08" type="column" n="L08">湯柴胡鼈甲湯防風柴胡湯凉膈清脾飲加味</ab>
 <ab xml:id="c039L09" type="column" n="L09">大黄湯加味當皈湯羚羊角湯加味地黄丸定心</ab>
-<ab xml:id="c039L10" type="column" n="L10">丸類也外治宜以引刀截斷血腸盖用横刀<unclear>也</unclear></ab>
+<ab xml:id="c039L10" type="column" n="L10">丸類也外治宜以引刀截<unclear>断</unclear>血腸蓋用横刀<unclear>也</unclear></ab>
 <pb n="040" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/39"/>
-<ab xml:id="c040R01" type="column" n="R01">莫用縱刀點大明散疼痛太者辰砂膏或用<unclear>青</unclear></ab>
+<ab xml:id="c040R01" type="column" n="R01">莫用縱刀點大明散疼痛太者辰砂膏或用青</ab>
 <ab xml:id="c040R02" type="column" n="R02">龍散也</ab>
 <ab xml:id="c040R03" type="column" n="R03">釣膜治同於藤膜方法也於兩眥截膜以可用温</ab>
-<ab xml:id="c040R04" type="column" n="R04">鍼也蒸藥紅花散加用菊花點花點藥玉花丹</ab>
+<ab xml:id="c040R04" type="column" n="R04"><unclear>銕</unclear>也蒸藥紅花散加用菊花點花點藥玉花丹</ab>
 <ab xml:id="c040R05" type="column" n="R05">或用鉛糖疼痛太者宜玄武散或用琥珀散也</ab>
 <ab xml:id="c040R06" type="column" n="R06">防風散主之也</ab>
 <ab xml:id="c040R07" type="column" n="R07">輪月膜補血圓主之或宜十一味腎氣丸澤蘭</ab>
-<ab xml:id="c040R08" type="column" n="R08">丸洗荣艾連湯去用枯礬點藥蘆眼散加用丹</ab>
-<ab xml:id="c040R09" type="column" n="R09">以紅梅色為度也</ab>
+<ab xml:id="c040R08" type="column" n="R08">丸洗薬艾連湯去用枯礬點藥蘆眼散加用丹</ab>
+<ab xml:id="c040R09" type="column" n="R09">以紅梅色爲度也</ab>
 <ab xml:id="c040R10" type="label" n="R10">囊翳</ab>
-<ab xml:id="c040L01" type="column" n="L01">習俗号稲水膜也以消息子宜揚候揚而白者乃</ab>
-<ab xml:id="c040L02" type="column" n="L02">囊翳也或蛙之如歌袋為浮腫者也亦同症而離</ab>
-<ab xml:id="c040L03" type="column" n="L03">珠生者稱眼腸一名胬肉半攀也盖在於質膜然</ab>
-<ab xml:id="c040L04" type="column" n="L04">粘着眼珠且有者號囊翳一名水膜也自質膜漸</ab>
+<ab xml:id="c040L01" type="column" n="L01">習俗是稱水膜也以消息子宜揚候揚而白者乃</ab>
+<ab xml:id="c040L02" type="column" n="L02">囊翳也或蛙之如歌袋爲浮腫者也尓同症而離</ab>
+<ab xml:id="c040L03" type="column" n="L03">球生者稱眼腸一名胬肉半攀也蓋在於質膜然</ab>
+<ab xml:id="c040L04" type="column" n="L04">粘着眼球且有者號囊翳一名水膜也自質膜漸</ab>
 <ab xml:id="c040L05" type="column" n="L05">々長大而被烏睛者號眼腸也</ab>
 <ab xml:id="c040L06" type="label" n="L06">治方</ab>
 <ab xml:id="c040L07" type="column" n="L07">宜以釣鍼截所痕點玄武散也洗肝散加蛇骨防</ab>
-<ab xml:id="c040L08" type="column" n="L08">風敗毒散主之胬肉半攀者肝冩湯主之或宜川</ab>
+<ab xml:id="c040L08" type="column" n="L08">風敗毒散主之胬肉半攀者肝瀉湯主之或宜川</ab>
 <ab xml:id="c040L09" type="column" n="L09">芎湯也鍼痕愈後宜玉花丹也</ab>
 <ab xml:id="c040L10" type="label" n="L10">砂塵眼</ab>
 <pb n="041" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/40"/>
-<ab xml:id="c041R01" type="column" n="R01">風塵飛埃品稟粘着於瞼裏而難取舍也盖雖眼<unclear>瞼</unclear></ab>
-<ab xml:id="c041R02" type="column" n="R02">病然摩白膜而為疼痛也故載於白膜篇蘭書</ab>
+<ab xml:id="c041R01" type="column" n="R01">風塵飛埃品彙粘着於瞼裏而難取舍也蓋雖眼瞼</ab>
+<ab xml:id="c041R02" type="column" n="R02">病然摩白膜而爲疼痛也故載於白膜篇蘭書</ab>
 <ab xml:id="c041R03" type="column" n="R03">亦然矣</ab>
 <ab xml:id="c041R04" type="label" n="R04">治方</ab>
 <ab xml:id="c041R05" type="column" n="R05">點神液丹而使涙涕出則隨涙自流出也尚不出</ab>
 <ab xml:id="c041R06" type="column" n="R06">者反眶而可取舍痕宜玄武散也</ab>
 <ab xml:id="c041R07" type="label" n="R07">角膜篇第五</ab>
-<ab xml:id="c041R08" type="column" n="R08">角膜者所謂玲瓏角膜也盖眼目第一表者稱白</ab>
-<ab xml:id="c041R09" type="column" n="R09">膜也其一室裏而為周廻於眼珠者號強膜也其</ab>
-<ab xml:id="c041R10" type="column" n="R10">強膜真正面如霰而為徹通者稱玲瓏角膜也盖外</ab>
-<ab xml:id="c041L01" type="column" n="L01">表白膜所映於角膜軌有孔罅也</ab>
-<ab xml:id="c041L02" type="label" n="L02">角膜曇晴</ab>
-<ab xml:id="c041L03" type="column" n="L03">玲瓏角膜為鈍昧也庸醫及習俗稱障也漢迺用</ab>
-<ab xml:id="c041L04" type="column" n="L04">障字也障罣也<hi rend="bracketed">音諧</hi>矣以曇暗為障乎障有三症</ab>
-<ab xml:id="c041L05" type="column" n="L05">物為礙罣以名障軌在底者稱内障在中間者稱</ab>
-<ab xml:id="c041L06" type="column" n="L06">中障在表者稱外障也盖號障者皆在角膜裏也</ab>
+<ab xml:id="c041R08" type="column" n="R08">角膜者所謂玲瓏角膜也蓋眼目第一表者稱白</ab>
+<ab xml:id="c041R09" type="column" n="R09">膜也其一室裏而爲周廻於眼珠者號強膜也其</ab>
+<ab xml:id="c041R10" type="column" n="R10">強膜真正面如<unclear>霧</unclear>而爲徹通者稱玲瓏角膜也蓋外</ab>
+<ab xml:id="c041L01" type="column" n="L01">表白膜所映於角膜輒有孔<unclear>鐸</unclear>也</ab>
+<ab xml:id="c041L02" type="label" n="L02">角膜曇暗</ab>
+<ab xml:id="c041L03" type="column" n="L03">玲瓏角膜爲鈍映也庸醫及習俗稱障也漢迺用</ab>
+<ab xml:id="c041L04" type="column" n="L04">障字也障罣也<hi rend="bracketed">音諧</hi>矣以曇暗爲障乎障有三症</ab>
+<ab xml:id="c041L05" type="column" n="L05">物爲礙罣以名障輒在底者稱内障在中間者稱</ab>
+<ab xml:id="c041L06" type="column" n="L06">中障在表者稱外障也蓋號障者皆在角膜裏也</ab>
 <ab xml:id="c041L07" type="column" n="L07">在白膜者皆號膜乃用膜字也</ab>
 <ab xml:id="c041L08" type="label" n="L08">治方</ab>
-<ab xml:id="c041L09" type="column" n="L09">統用下劑佳也嘗諸毒上攻而為眵暗故也然強</ab>
-<ab xml:id="c041L10" type="column" n="L10">下劑復不可也宜防風通聖散也點藥用玉花<unclear>丹</unclear></ab>
+<ab xml:id="c041L09" type="column" n="L09">統用下劑佳也曾諸毒上攻而爲眊暗故也然強</ab>
+<ab xml:id="c041L10" type="column" n="L10">下劑復不可也宜防風通聖散也點藥用玉花丹</ab>
 <pb n="042" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/41"/>
-<ab xml:id="c042R01" type="column" n="R01">也蘭人用士テリウムアンチモニ<unclear>ー</unclear>也雖頗可用此<unclear>療</unclear></ab>
-<ab xml:id="c042R02" type="column" n="R02">方然為流溢則眼瞼漫亂也故好而非可用於治也</ab>
+<ab xml:id="c042R01" type="column" n="R01">也蘭人用<unclear>ヱ</unclear>テリウムアンチモニ<unclear>ー</unclear>也雖頗可用此<unclear>療</unclear></ab>
+<ab xml:id="c042R02" type="column" n="R02">方然爲流溢則眼瞼潰亂也故好而非可用於方也</ab>
 <ab xml:id="c042R03" type="column" n="R03">強而欲用則使患者仰卧目覆厚紙穿小孔以自其</ab>
 <ab xml:id="c042R04" type="column" n="R04">孔點矣</ab>
 <ab xml:id="c042R05" type="label" n="R05">翳</ab>
-<ab xml:id="c042R06" type="column" n="R06">角膜曇晴之一種而異也此症自疫眼或風眼等</ab>
-<ab xml:id="c042R07" type="column" n="R07">來或自瘻眼胎毒痘毒諸症來也厥色純白而如基</ab>
-<ab xml:id="c042R08" type="column" n="R08">石或周匝於烏睛而如白雲簇々焉叢於角膜也多生</ab>
-<ab xml:id="c042R09" type="column" n="R09">血氣於強過也盖翳有厚薄之次也稱厚翳者烏</ab>
-<ab xml:id="c042R10" type="column" n="R10">睛潔白而如碁石也稱薄翳者烏睛朦朧而如晩霞</ab>
+<ab xml:id="c042R06" type="column" n="R06">角膜曇暗之一種而異也此症自疫眼或風眼等</ab>
+<ab xml:id="c042R07" type="column" n="R07">來或自瘻眼胎毒痘毒諸症來也厥色純白而如碁</ab>
+<ab xml:id="c042R08" type="column" n="R08">石或周匝於烏睛而如白雲<unclear>簇</unclear>々焉蔽於角膜也多生</ab>
+<ab xml:id="c042R09" type="column" n="R09">血氣於強過也蓋翳有厚薄之次也稱厚翳者烏</ab>
+<ab xml:id="c042R10" type="column" n="R10">睛潔白而如碁石也稱薄翳者烏睛朦朧而如晩<unclear>霞</unclear></ab>
 <ab xml:id="c042L01" type="column" n="L01">或如薄雪而係於烏睛也</ab>
 <ab xml:id="c042L02" type="label" n="L02">治方</ab>
-<ab xml:id="c042L03" type="column" n="L03">自何來者薄翳以竹葉鍼剌而痕宜點玄武散也厚</ab>
-<ab xml:id="c042L04" type="column" n="L04">翳者宜鉛糖或點玉花丹也盖歴年序而厚重者殆</ab>
+<ab xml:id="c042L03" type="column" n="L03">自何來者薄翳以竹葉鍼<unclear>劘</unclear>而痕宜點玄武散也厚</ab>
+<ab xml:id="c042L04" type="column" n="L04">翳者宜鉛糖或點玉花丹也蓋歴年序而厚重者良</ab>
 <ab xml:id="c042L05" type="column" n="L05">不治也宜洗肝散也</ab>
 <ab xml:id="c042L06" type="label" n="L06">角膜汚點</ab>
-<ab xml:id="c042L07" type="column" n="L07">所謂星也漢星稱翳也曾精微有稱釘翳者盖謂之</ab>
-<ab xml:id="c042L08" type="column" n="L08">歟蘭稱翅翳者軌是也嘗星與翳大同而小異也或</ab>
-<ab xml:id="c042L09" type="column" n="L09">傳曰星也同於目瘡盖目瘡者出白膜與烏睛間也</ab>
-<ab xml:id="c042L10" type="column" n="L10">星出瞳子害烏睛間而多疼痛<unclear>也</unclear>又曰切之膜形<unclear>状</unclear></ab>
+<ab xml:id="c042L07" type="column" n="L07">所謂星也漢星稱翳也曾精微有稱釘翳者蓋謂之</ab>
+<ab xml:id="c042L08" type="column" n="L08"><unclear>喎</unclear>蘭稱翅翳者輒是也嘗星與翳大同而小異也或</ab>
+<ab xml:id="c042L09" type="column" n="L09">傳曰星也同於目瘡蓋目瘡者出白膜與烏睛間也</ab>
+<ab xml:id="c042L10" type="column" n="L10">星出瞳子<unclear>與</unclear>烏睛間而多疼痛也又曰切之膜形状</ab>
 <pb n="043" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/42"/>
-<ab xml:id="c043R01" type="column" n="R01">凸而隨療為凹應治又曰星者白膜出紫脉而入<unclear>烏</unclear></ab>
-<ab xml:id="c043R02" type="column" n="R02">睛也或如風眼至日晡為振寒云云即以為迷辭也星</ab>
-<ab xml:id="c043R03" type="column" n="R03">乃點也翳乃蔽也分形容廼星小而厚且硬也或然</ab>
+<ab xml:id="c043R01" type="column" n="R01">凸而隨療爲凹應治又曰星素<unclear>白</unclear>膜出紫脈而入<unclear>烏</unclear></ab>
+<ab xml:id="c043R02" type="column" n="R02">睛也或如風眼至日晡爲振寒云云<unclear>昻</unclear>以爲<unclear>遯</unclear>辭也星</ab>
+<ab xml:id="c043R03" type="column" n="R03">乃點也翳乃蔽也分形容迺星小而厚且硬也或<unclear>簇</unclear></ab>
 <ab xml:id="c043R04" type="column" n="R04">々焉有七星文也翳乃大而薄且軟而在裏也故所</ab>
 <ab xml:id="c043R05" type="column" n="R05">謂大同而小異也星翳誼和漢偕混焉咨哀哉</ab>
 <ab xml:id="c043R06" type="label" n="R06">治方</ab>
 <ab xml:id="c043R07" type="column" n="R07">痘毒或胎毒之星消毒湯主之諸症星羚羊角飲<unclear>元</unclear></ab>
-<ab xml:id="c043R08" type="column" n="R08">為丸盖用黄連解毒湯也外治以竹葉鍼剌而痕點玄</ab>
-<ab xml:id="c043R09" type="column" n="R09">武散也盖微小而軟者宜便蛇頭石吸也若出疼痛</ab>
+<ab xml:id="c043R08" type="column" n="R08">爲丸兼用黄連解毒湯也外治以竹葉鍼劘而痕點玄</ab>
+<ab xml:id="c043R09" type="column" n="R09">武散也蓋微小而軟者宜便蛇頭石吸也若出疼痛</ab>
 <ab xml:id="c043R10" type="column" n="R10">則點虎真散也曾生星而不日浅柔且微者不用外</ab>
 <ab xml:id="c043L01" type="column" n="L01">治點玉花丹佳也</ab>
 <ab xml:id="c043L02" type="label" n="L02">角膜翅翳</ab>
-<ab xml:id="c043L03" type="column" n="L03">雖同於汚點然異也其形如蝿羽者係也盖翳之一</ab>
+<ab xml:id="c043L03" type="column" n="L03">雖同於汚點然異也其形如蝿羽者係也蓋翳之一</ab>
 <ab xml:id="c043L04" type="column" n="L04">種而習俗稱血暈膜也蔽翳多號膜也漢稱障稱</ab>
 <ab xml:id="c043L05" type="column" n="L05">翳稱膜者皆紛々焉易混也　我邦復號膜號</ab>
-<ab xml:id="c043L06" type="column" n="L06">星號翳或號眵曇總不明也庸醫作妄説以星與</ab>
-<ab xml:id="c043L07" type="column" n="L07">眵配障暈配膜也故星翳俱混矣</ab>
+<ab xml:id="c043L06" type="column" n="L06">星號翳或號眊<unclear>暈</unclear>總不明也庸醫作妄説以星與</ab>
+<ab xml:id="c043L07" type="column" n="L07">眊配障暈配膜也故星翳俱混矣</ab>
 <ab xml:id="c043L08" type="label" n="L08">治方</ab>
-<ab xml:id="c043L09" type="column" n="L09">大人宜童劑外治法及嬰兒者同於汚點方法矣</ab>
+<ab xml:id="c043L09" type="column" n="L09">大人宜薫劑外治法及嬰兒者同於汚點方法矣</ab>
 <ab xml:id="c043L10" type="label" n="L10">凹星</ab>
 <pb n="044" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/43"/>
-<ab xml:id="c044R01" type="column" n="R01">角腫曇暗之一變種也如羃雲<unclear>烟</unclear>出烏睛於中間<unclear>無</unclear></ab>
+<ab xml:id="c044R01" type="column" n="R01">角腫曇暗之一變種也如<unclear>羃</unclear>雲<unclear>灼</unclear>出烏睛於中間無</ab>
 <ab xml:id="c044R02" type="column" n="R02">無痒高齊於烏睛斯症甚多而無奏速効徐々可</ab>
 <ab xml:id="c044R03" type="column" n="R03">療也</ab>
 <ab xml:id="c044R04" type="label" n="R04">治方</ab>
@@ -816,14 +816,14 @@
 <ab xml:id="c044R09" type="label" n="R09">治方</ab>
 <ab xml:id="c044R10" type="column" n="R10">以竹葉鍼破割而可療也</ab>
 <ab xml:id="c044L01" type="label" n="L01">角膜膿瘍</ab>
-<ab xml:id="c044L02" type="column" n="L02">角膜生瘡也或稱潰瘍亦有號膿泡水瘍等者</ab>
+<ab xml:id="c044L02" type="column" n="L02">角膜生瘡也或稱潰瘍尓有號膿疱水瘍等者</ab>
 <ab xml:id="c044L03" type="column" n="L03">皆同於目瘡也</ab>
 <ab xml:id="c044L04" type="label" n="L04">治方</ab>
 <ab xml:id="c044L05" type="column" n="L05">黄連解毒湯主之宜點神液丹也</ab>
 <ab xml:id="c044L06" type="label" n="L06">角膜瘻</ab>
 <ab xml:id="c044L07" type="column" n="L07">有瘻孔也宜用燒鍼也</ab>
 <ab xml:id="c044L08" type="label" n="L08">角膜創</ab>
-<ab xml:id="c044L09" type="column" n="L09">玄武散主之也盖創雖在何並皆宜玄武散甚者</ab>
+<ab xml:id="c044L09" type="column" n="L09">玄武散主之也蓋創雖在何並皆宜玄武散甚者</ab>
 <ab xml:id="c044L10" type="column" n="L10">大黄當皈湯主之也</ab>
 <pb n="045" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/44"/>
 <ab xml:id="c045R01" type="label" n="R01">角膜皺縮</ab>
@@ -832,75 +832,75 @@
 <ab xml:id="c045R04" type="label" n="R04">治方</ab>
 <ab xml:id="c045R05" type="column" n="R05">消毒湯加用釣藤鈎也</ab>
 <ab xml:id="c045R06" type="label" n="R06">角膜肉粒</ab>
-<ab xml:id="c045R07" type="column" n="R07">角膜生微肉也盖有稱肉眼者曾相同矣然質膜</ab>
-<ab xml:id="c045R08" type="column" n="R08">與角膜異耳何出肉勃起者大所為風毒也或肌</ab>
-<ab xml:id="c045R09" type="column" n="R09">肉間有畜熱上衝而入眼則自上蔓而達白膜也<unclear>為</unclear></ab>
-<ab xml:id="c045R10" type="column" n="R10">諸赤腸施治遅則為盲也</ab>
+<ab xml:id="c045R07" type="column" n="R07">角膜生微肉也蓋有稱肉眼者曾相同矣然質膜</ab>
+<ab xml:id="c045R08" type="column" n="R08">與角膜異耳何出肉勃起者<unclear>貪</unclear>所爲風毒也或肌</ab>
+<ab xml:id="c045R09" type="column" n="R09">肉間有畜熱上衝而入眼則自上<unclear>婁</unclear>而達白膜也<unclear>名</unclear></ab>
+<ab xml:id="c045R10" type="column" n="R10">諸赤腸施治遅則爲盲也</ab>
 <ab xml:id="c045L01" type="label" n="L01">治方</ab>
 <ab xml:id="c045L02" type="column" n="L02">生肉者皆宜截斷軽者點蘆眼散也宜凉隔清脾飲</ab>
-<ab xml:id="c045L03" type="column" n="L03">也或盖用艾連湯也</ab>
-<ab xml:id="c045L04" type="label" n="L04">眼珠篇第六</ab>
-<ab xml:id="c045L05" type="label" n="L05">眼珠減耗</ab>
-<ab xml:id="c045L06" type="column" n="L06">三液偕么麼也盖水晶液潰而水様涸也凡水晶液潰</ab>
-<ab xml:id="c045L07" type="column" n="L07">則必坎陷也故至失明盖陷者大三液么麼而眼球減</ab>
-<ab xml:id="c045L08" type="column" n="L08">耗也曾非脱失也然坎陷症有數種風眼陷者亦痘毒</ab>
-<ab xml:id="c045L09" type="column" n="L09">疳毒黴毒等皆坎陷也</ab>
+<ab xml:id="c045L03" type="column" n="L03">也或兼用艾連湯也</ab>
+<ab xml:id="c045L04" type="label" n="L04">眼球篇第六</ab>
+<ab xml:id="c045L05" type="label" n="L05">眼球減耗</ab>
+<ab xml:id="c045L06" type="column" n="L06">三液偕么麼也蓋水晶液潰而水様涸也凡水晶液潰</ab>
+<ab xml:id="c045L07" type="column" n="L07">則必坎陷也故至失明蓋陷者<unclear>貪</unclear>三液么麼而眼球減</ab>
+<ab xml:id="c045L08" type="column" n="L08">耗也曾非脱失也然坎陷症有數種風眼陷者尓痘毒</ab>
+<ab xml:id="c045L09" type="column" n="L09">疳毒<unclear>微</unclear>毒等皆坎陷也</ab>
 <ab xml:id="c045L10" type="label" n="L10">治方</ab>
 <pb n="046" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/45"/>
 <ab xml:id="c046R01" type="column" n="R01">鷄卵油主之宜用補血圓然水晶液潰而陷者不治</ab>
 <ab xml:id="c046R02" type="column" n="R02">也</ab>
-<ab xml:id="c046R03" type="label" n="R03">眼珠突出</ab>
-<ab xml:id="c046R04" type="column" n="R04">此症有數種自白膜為突出者稱眼珠突出自網</ab>
+<ab xml:id="c046R03" type="label" n="R03">眼球突出</ab>
+<ab xml:id="c046R04" type="column" n="R04">此症有數種自白膜為突出者稱眼球突出自網</ab>
 <ab xml:id="c046R05" type="column" n="R05">膜底來者必一面突出也復有玲瓏角膜膨脹者乃</ab>
-<ab xml:id="c046R06" type="column" n="R06">水様液涸竭而突出也或眼珠大膨出者稱牛眼也</ab>
+<ab xml:id="c046R06" type="column" n="R06">水様液涸竭而突出也或眼球大膨出者稱牛眼也</ab>
 <ab xml:id="c046R07" type="label" n="R07">治方</ab>
 <ab xml:id="c046R08" type="column" n="R08">平肝清火湯主之調理十有余日將施外療則加</ab>
 <ab xml:id="c046R09" type="column" n="R09">用將軍三日而天氣擇清爽快明日而鍼矣須以辰</ab>
-<ab xml:id="c046R10" type="column" n="R10">巳異也鍼邊遠四分而通水様液而已矣挿絆七<unclear>八</unclear>分</ab>
-<ab xml:id="c046L01" type="column" n="L01">也或三日而有頭痛者換易絆則止矣其明日可去絆</ab>
+<ab xml:id="c046R10" type="column" n="R10">巳異也鍼邊遠四分而通水様液而已矣挿絍七八分</ab>
+<ab xml:id="c046L01" type="column" n="L01">也或三日而有頭痛者換易絍則止矣其明日可去絍</ab>
 <ab xml:id="c046L02" type="column" n="L02">也或有大膨脹而疼痛者宜用防風通聖散或有</ab>
 <ab xml:id="c046L03" type="column" n="L03">湯藥不受者大動揺故也或雖有振寒發熱惡</ab>
 <ab xml:id="c046L04" type="column" n="L04">心呃吐為諸症者然自愈矣不可用點藥突出治</ab>
 <ab xml:id="c046L05" type="column" n="L05">而后宜玉花丹或丹蘆眼散也</ab>
-<ab xml:id="c046L06" type="label" n="L06">眼珠癌</ab>
-<ab xml:id="c046L07" type="column" n="L07">眼珠生癌也非重劑應諸療無方法也</ab>
-<ab xml:id="c046L08" type="label" n="L08">眼珠瞤動</ab>
-<ab xml:id="c046L09" type="column" n="L09">眼珠轉々揺動而不輟也亦稱眼珠緊急者睥附</ab>
+<ab xml:id="c046L06" type="label" n="L06">眼球癌</ab>
+<ab xml:id="c046L07" type="column" n="L07">眼球生癌也非董劑應諸療無方法也</ab>
+<ab xml:id="c046L08" type="label" n="L08">眼球瞤動</ab>
+<ab xml:id="c046L09" type="column" n="L09">眼球轉々揺動而不輟也尓稱眼球緊急者<unclear>睥</unclear>附</ab>
 <ab xml:id="c046L10" type="column" n="L10">於大眥曾同症也</ab>
 <pb n="047" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/46"/>
 <ab xml:id="c047R01" type="label" n="R01">治方</ab>
 <ab xml:id="c047R02" type="column" n="R02">釣藤湯主之歴年者為難治症矣</ab>
 <ab xml:id="c047R03" type="label" n="R03">葡萄膜篇第七</ab>
-<ab xml:id="c047R04" type="column" n="R04">號葡萄膜者玲瓏角膜一室在裏也其中間盈水様</ab>
-<ab xml:id="c047R05" type="column" n="R05">液也葡萄膜者廼烏睛也盖其論元始則眼珠為周</ab>
+<ab xml:id="c047R04" type="column" n="R04">號葡萄膜者玲瓏角膜一重在裏也其中間盈水様</ab>
+<ab xml:id="c047R05" type="column" n="R05">液也葡萄膜者迺烏睛也蓋其論元始則眼球為周</ab>
 <ab xml:id="c047R06" type="column" n="R06">廻者稱脉様膜也其脉膜之前面即號葡萄膜是真</ab>
 <ab xml:id="c047R07" type="column" n="R07">烏睛也脉様膜之包外者號強膜也故葡萄膜之表</ab>
-<ab xml:id="c047R08" type="column" n="R08">軌當玲瓏角膜也</ab>
+<ab xml:id="c047R08" type="column" n="R08">輒當玲瓏角膜也</ab>
 <ab xml:id="c047R09" type="label" n="R09">瞳孔濶大</ab>
 <ab xml:id="c047R10" type="column" n="R10">所謂瞳子散大也乃増滋水晶液也然依熱以滋也故</ab>
-<ab xml:id="c047L01" type="column" n="L01">如張大多在於婦人産后或在温眼胎毒眼等也廼葡</ab>
-<ab xml:id="c047L02" type="column" n="L02">萄膜之孔罅為廣大也故以瞳孔濶大名矣</ab>
+<ab xml:id="c047L01" type="column" n="L01">如張大多在於婦人産后或在温眼胎毒眼等也迺葡</ab>
+<ab xml:id="c047L02" type="column" n="L02">萄膜之孔<unclear>鐔</unclear>為廣大也故以瞳孔濶大名矣</ab>
 <ab xml:id="c047L03" type="label" n="L03">治方</ab>
-<ab xml:id="c047L04" type="column" n="L04">一方當皈湯主之點藥宜神液丹或用玉花丹也多</ab>
+<ab xml:id="c047L04" type="column" n="L04">一方當皈湯主之點茉宜神液丹或用玉花丹也多</ab>
 <ab xml:id="c047L05" type="column" n="L05">水氣而滋水様液以為此症者四苓散加用夏枯草宜</ab>
 <ab xml:id="c047L06" type="column" n="L06">點鉛糖也</ab>
 <ab xml:id="c047L07" type="label" n="L07">瞳孔收小</ab>
 <ab xml:id="c047L08" type="column" n="L08">習俗稱赤内障也雖有内障之名而非内障也即葡萄</ab>
-<ab xml:id="c047L09" type="column" n="L09">膜為縮小也盖自外察之則帶赤彩故稱赤内障耳青</ab>
-<ab xml:id="c047L10" type="column" n="L10">黄赤白黒之五障盖計以便蒙其色<unclear>名</unclear>耳曾世人好配</ab>
+<ab xml:id="c047L09" type="column" n="L09">膜為縮小也蓋自外察之則帶赤彩故稱赤内障耳青</ab>
+<ab xml:id="c047L10" type="column" n="L10">黄赤白黒之五障並計以便蒙其色<unclear>名</unclear>耳曾世人好配</ab>
 <pb n="048" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/47"/>
-<ab xml:id="c048R01" type="column" n="R01">強而配五彩便属五臓以雖巧名大庸醫之空論妄説</ab>
+<ab xml:id="c048R01" type="column" n="R01">強而配五彩便属五臓以雖巧名僉庸醫之空論妄談</ab>
 <ab xml:id="c048R02" type="column" n="R02">而慌忙殆至惑衆更誤而勿泥矣</ab>
 <ab xml:id="c048R03" type="label" n="R03">治方</ab>
-<ab xml:id="c048R04" type="column" n="R04">大柴胡加龍膽主之點藥宜神液丹或用蘆眼散也或</ab>
-<ab xml:id="c048R05" type="column" n="R05">依黴毒而為此症者必眼胞有核也應核割去有結核</ab>
+<ab xml:id="c048R04" type="column" n="R04">大柴胡加龍膽主之點茉宜神液丹或用蘆眼散也或</ab>
+<ab xml:id="c048R05" type="column" n="R05">依徵毒而為此症者必眼胞有核也應核割去有結核</ab>
 <ab xml:id="c048R06" type="column" n="R06">者防風散結湯主之或宜家方新製解毒加用大黄也</ab>
 <ab xml:id="c048R07" type="label" n="R07">瞳子陷缺</ab>
-<ab xml:id="c048R08" type="column" n="R08">瞳神缺損而為邪状也盖縮小之一變種而或縮小且缺</ab>
+<ab xml:id="c048R08" type="column" n="R08">瞳神缺損而為邪状也蓋縮小之一變種而或縮小且缺</ab>
 <ab xml:id="c048R09" type="column" n="R09">損虚來者必形容憔悴羸勞也症候雖微失明也</ab>
 <ab xml:id="c048R10" type="label" n="R10">治方</ab>
-<ab xml:id="c048L01" type="column" n="L01">十一味牛車腎氣丸主之或大雲中飲宜合黄芪附</ab>
-<ab xml:id="c048L02" type="column" n="L02">子點藥宜玉花丹或點龍脳散或補血圓盖用五靈膏</ab>
+<ab xml:id="c048L01" type="column" n="L01">十一味牛車腎氣丸主之或大雲中飲宜合黄<unclear>芪</unclear>附</ab>
+<ab xml:id="c048L02" type="column" n="L02">子點茉宜玉花丹或點龍脳散或補血圓盖用五靈膏</ab>
 <ab xml:id="c048L03" type="column" n="L03">復佳也</ab>
 <ab xml:id="c048L04" type="label" n="L04">葡萄膜突出</ab>
 <ab xml:id="c048L05" type="column" n="L05">葡萄膜為突出也或稱突垂也</ab>
@@ -908,23 +908,23 @@
 <ab xml:id="c048L07" type="column" n="L07">鍼而祓水様液痕點玄武散而可施繃帶也平肝清火</ab>
 <ab xml:id="c048L08" type="column" n="L08">湯主之鍼口愈後宜點玉花丹也</ab>
 <ab xml:id="c048L09" type="label" n="L09">外障</ab>
-<ab xml:id="c048L10" type="column" n="L10">類翳而大異也翳者蔽翳於角膜表而為眵故角膜疾</ab>
+<ab xml:id="c048L10" type="column" n="L10">類翳而大異也翳者蔽翳於角膜表而為眊故角膜疾</ab>
 <pb n="049" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/48"/>
-<ab xml:id="c049R01" type="column" n="R01">病也外障者水様液浸革沮遏而其混濁為膿而壅塞</ab>
+<ab xml:id="c049R01" type="column" n="R01">病也外障者水様液<unclear>淀</unclear>革泹遏而其混濁為膿而壅塞</ab>
 <ab xml:id="c049R02" type="column" n="R02">於葡萄膜中故殆至失明也所有障角膜裏在水様液外</ab>
 <ab xml:id="c049R03" type="column" n="R03">表也</ab>
 <ab xml:id="c049R04" type="label" n="R04">治方</ab>
-<ab xml:id="c049R05" type="column" n="R05">須血湯主之或宜二和湯當皈地黄湯類也點藥辰砂</ab>
+<ab xml:id="c049R05" type="column" n="R05">須血湯主之或宜二和湯當皈地黄湯類也點茉辰砂</ab>
 <ab xml:id="c049R06" type="column" n="R06">散或用石羔丹也嘗不及用鍼且不療則終為中障也</ab>
 <ab xml:id="c049R07" type="column" n="R07">此症幾發如蔽翳症不可弗詳乎</ab>
 <ab xml:id="c049R08" type="label" n="R08">中障</ab>
-<ab xml:id="c049R09" type="column" n="R09">此症也倭漢及唖蘭未説也盖中障者自外障少深矣然</ab>
+<ab xml:id="c049R09" type="column" n="R09">此症也倭漢及<unclear>喎</unclear>蘭未説也蓋中障者自外障少深矣然</ab>
 <ab xml:id="c049R10" type="column" n="R10">障不見表而深沉者也即水様液膿而為障也曾雖水様</ab>
 <ab xml:id="c049L01" type="column" n="L01">液渾濁病而自葡萄膜來故載於斯篇矣</ab>
 <ab xml:id="c049L02" type="label" n="L02">治方</ab>
-<ab xml:id="c049L03" type="column" n="L03">披風解毒湯主之宜盖用童劑而點鉛糖重者鍼而祓</ab>
-<ab xml:id="c049L04" type="column" n="L04">水様液膿也用鍼者宜大黄當皈湯盖水様液者浸革</ab>
-<ab xml:id="c049L05" type="column" n="L05">而不泹故雖祓去之復生々而盈滿也盖三液偕新舊相替</ab>
+<ab xml:id="c049L03" type="column" n="L03">披風解毒湯主之宜<unclear>兼</unclear>用董劑而點鉛糖重者鍼而祓</ab>
+<ab xml:id="c049L04" type="column" n="L04">水様液膿也用鍼者宜大黄當皈湯蓋水様液者<unclear>淀</unclear>革</ab>
+<ab xml:id="c049L05" type="column" n="L05">而不泹故雖祓去之復生々而盈滿也蓋三液偕新舊相替</ab>
 <ab xml:id="c049L06" type="column" n="L06">而為生々也他如血液反之矣鍼深一分用玄武散也保護</ab>
 <ab xml:id="c049L07" type="column" n="L07">之法同於内障也</ab>
 <ab xml:id="c049L08" type="label" n="L08">蠏睛</ab>
@@ -934,15 +934,15 @@
 <ab xml:id="c050R01" type="label" n="R01">治方</ab>
 <ab xml:id="c050R02" type="column" n="R02">載於諸膜病中矣</ab>
 <ab xml:id="c050R03" type="label" n="R03">瞳孔異常</ab>
-<ab xml:id="c050R04" type="column" n="R04">蘭人分變形與異常也矣雖謂生質者盖生質者更</ab>
-<ab xml:id="c050R05" type="column" n="R05">不治録病而為兹症者應療也同瞳神陷缺之方法也</ab>
+<ab xml:id="c050R04" type="column" n="R04">蘭人分變形與異常也矣雖謂生質者蓋生質者更</ab>
+<ab xml:id="c050R05" type="column" n="R05">不治録病而為茲症者應療也同瞳神陷缺之方法也</ab>
 <ab xml:id="c050R06" type="label" n="R06">治方</ab>
-<ab xml:id="c050R07" type="column" n="R07">宜芎黄散盖用童劑有口傳也</ab>
+<ab xml:id="c050R07" type="column" n="R07">宜芎黄散盖用董劑有口傳也</ab>
 <ab xml:id="c050R08" type="label" n="R08">瞳孔不同</ab>
 <ab xml:id="c050R09" type="column" n="R09">雖似於真視症而異也真視者眼珠不動而已矣此症</ab>
 <ab xml:id="c050R10" type="column" n="R10">者瞳孔不動也蘭人斯症之外雖論縮閉或不定葡萄</ab>
 <ab xml:id="c050L01" type="column" n="L01">膜附着等致症我邦未曾有也精微所謂鶻眼凝睛</ab>
-<ab xml:id="c050L02" type="column" n="L02">或癇癧展開等皆相同矣</ab>
+<ab xml:id="c050L02" type="column" n="L02">或轆轤展開等皆相同矣</ab>
 <ab xml:id="c050L03" type="label" n="L03">水様液篇第八</ab>
 <ab xml:id="c050L04" type="label" n="L04">水腫眼</ab>
 <ab xml:id="c050L05" type="column" n="L05">葡萄膜膨脹而盈滿水氣也</ab>
@@ -951,10 +951,10 @@
 <ab xml:id="c051L01" type="column" n="L01">鍼而祓盈水痕宜點玄武散且防風通聖散加倍</ab>
 <ab xml:id="c051L02" type="column" n="L02">倍用麻黄也</ab>
 <ab xml:id="c051L03" type="label" n="L03">膿眼</ab>
-<ab xml:id="c051L04" type="column" n="L04">習俗稱膿内障是也盖蘭人有在表復在裏者</ab>
-<ab xml:id="c051L05" type="column" n="L05">有膿者大稱膿眼也主治方法述于内障章矣</ab>
+<ab xml:id="c051L04" type="column" n="L04">習俗稱膿内障是也蓋於蘭人有在表復在裏者</ab>
+<ab xml:id="c051L05" type="column" n="L05">有膿者僉稱膿眼也主治方法述于内障章矣</ab>
 <ab xml:id="c051L06" type="label" n="L06">血眼</ab>
-<ab xml:id="c051L07" type="column" n="L07">血液井陷於水様液中也其候眼中充滿血色也盖</ab>
+<ab xml:id="c051L07" type="column" n="L07">血液井陷於水様液中也其候眼中充滿血色也蓋</ab>
 <ab xml:id="c051L08" type="column" n="L08">玲瓏角膜裏皆血液也血液裏乳液也此症即血液</ab>
 <ab xml:id="c051L09" type="column" n="L09">失位而混溢於水様液中也水様液者質如水而</ab>
 <ab xml:id="c051L10" type="column" n="L10">盈滿於前室也曾血乳之二液一為凝滯則直為膿</ab>
@@ -965,75 +965,75 @@
 <ab xml:id="c052R04" type="column" n="R04">加味四物湯主之宜點蘆眼散也或紅花當皈散亦</ab>
 <ab xml:id="c052R05" type="column" n="R05">佳也毒血眼者消毒湯主之宜大明散也</ab>
 <ab xml:id="c052R06" type="label" n="R06">乳眼</ab>
-<ab xml:id="c052R07" type="column" n="R07">乳液病也乳液最傷而渾濁於水様液中也或乳</ab>
+<ab xml:id="c052R07" type="column" n="R07">乳液病也乳液毀傷而渾濁於水様液中也或乳</ab>
 <ab xml:id="c052R08" type="column" n="R08">液膨脹而混溢也或蒙創則血液留滯故乳液蔽血</ab>
 <ab xml:id="c052R09" type="column" n="R09">液也其候太白矣稱汚點眼也</ab>
 <ab xml:id="c052R10" type="label" n="R10">治方</ab>
-<ab xml:id="c052L01" type="column" n="L01">荊防敗毒散主之外治用蛇石也盖乳液病者如脉</ab>
-<ab xml:id="c052L02" type="column" n="L02">奴<unclear>肉</unclear><unclear>肉</unclear>叢於烏睛也施釣鍼宜用温鍼也</ab>
+<ab xml:id="c052L01" type="column" n="L01">荊防敗毒散主之外治用蛇石也蓋乳液病者如脉</ab>
+<ab xml:id="c052L02" type="column" n="L02">奴肉肉之<unclear>敝</unclear>於烏睛也施釣鍼宜用温<unclear>鋉</unclear>也</ab>
 <ab xml:id="c052L03" type="label" n="L03">水様液渾濁</ab>
 <ab xml:id="c052L04" type="column" n="L04">即中障軽者也易誤監察治復相同矣重者稱中</ab>
 <ab xml:id="c052L05" type="column" n="L05">障也</ab>
 <ab xml:id="c052L06" type="label" n="L06">水様液漏泄</ab>
 <ab xml:id="c052L07" type="column" n="L07">水様液漏出也必有小孔者也</ab>
 <ab xml:id="c052L08" type="label" n="L08">治方</ab>
-<ab xml:id="c052L09" type="column" n="L09">能伺孔罅而燒銀鍼以可當於孔也痕點<unclear>祓</unclear><unclear>風</unclear></ab>
+<ab xml:id="c052L09" type="column" n="L09">能伺孔<unclear>鏬</unclear>而燒銀鍼以可當於孔也痕點祓<unclear>扇</unclear></ab>
 <ab xml:id="c052L10" type="column" n="L10">散摩也</ab>
 <pb n="053" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/52"/>
 <ab xml:id="c053R01" type="label" n="R01">水晶液篇第九</ab>
-<ab xml:id="c053R02" type="column" n="R02">水晶液者軌水様液與硝子様液在中間而盈於一</ab>
-<ab xml:id="c053R03" type="column" n="R03">微珠中液汁也盖前方水様液而侠矣後硝子様</ab>
+<ab xml:id="c053R02" type="column" n="R02">水晶液者輒水様液與硝子様液在中間而盈於一</ab>
+<ab xml:id="c053R03" type="column" n="R03">微珠中液<unclear>沛</unclear>也蓋前方水様液而侠矣後硝子様</ab>
 <ab xml:id="c053R04" type="column" n="R04">液而太廣洪也水晶液者質如珠而漂浮於二液中</ab>
 <ab xml:id="c053R05" type="column" n="R05">間而從遠近寄前倚後也實眼目第一主也</ab>
 <ab xml:id="c053R06" type="label" n="R06">内障</ab>
 <ab xml:id="c053R07" type="column" n="R07">真内障而所謂黒内障也庸醫分五色而雖配</ab>
 <ab xml:id="c053R08" type="column" n="R08">當於五臓可謂真内障者黒内障與青内障二。而</ab>
-<ab xml:id="c053R09" type="column" n="R09">已矣他大浅而非内障也辨別各症則稱白内障者</ab>
+<ab xml:id="c053R09" type="column" n="R09">已矣他㑒浅而非内障也辨別各症則稱白内障者</ab>
 <ab xml:id="c053R10" type="column" n="R10">水様液混濁而為膿也故蘭人稱膿眼而論於水様</ab>
 <ab xml:id="c053L01" type="column" n="L01">液病中也所為障乃葡萄膜裏膿凝則白矣庸醫</ab>
 <ab xml:id="c053L02" type="column" n="L02">此稱白内障也然浅而軽者也稱赤内障者與白深而</ab>
-<ab xml:id="c053L03" type="column" n="L03">固凝故頗帶赤彩也盖實則深沉而色復黄也故稱</ab>
-<ab xml:id="c053L04" type="column" n="L04">黄内障也然元始廼同症而膏軽重深浅異耳亦稱</ab>
+<ab xml:id="c053L03" type="column" n="L03">固凝故頗帶赤彩也益實則深沉而色復黄也故稱</ab>
+<ab xml:id="c053L04" type="column" n="L04">黄内障也然元始迺同症而嘗軽重深浅異耳亦稱</ab>
 <ab xml:id="c053L05" type="column" n="L05">青内障者乃障在水様液後故受明遠洞而其色稍</ab>
 <ab xml:id="c053L06" type="column" n="L06">青矣稱黒内障者自青内障彌深遠而且在水晶</ab>
 <ab xml:id="c053L07" type="column" n="L07">液後室故色復太黒矣誤而察之則然爽明而頗如</ab>
-<ab xml:id="c053L08" type="column" n="L08">無疾病也或有如蝿羽者散亂或如蚊足者揺動也</ab>
-<ab xml:id="c053L09" type="column" n="L09">故漢稱蝿翅黒花庸醫不知所寓疾病猥泥五輪</ab>
+<ab xml:id="c053L08" type="column" n="L08">無疾病也或有如蝿羽者<unclear>散</unclear>亂或如蚊足者揺動也</ab>
+<ab xml:id="c053L09" type="column" n="L09">故漢稱蝿翅黒花庸醫不知所寓上疾病猥泥五輪</ab>
 <ab xml:id="c053L10" type="column" n="L10">八廓論説而潜配於五臓而定五等色以妄名也咨</ab>
 <pb n="054" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/53"/>
 <ab xml:id="c054R01" type="column" n="R01">非作杜撰而已胡為可得沉痾療耶</ab>
 <ab xml:id="c054R02" type="label" n="R02">治方</ab>
-<ab xml:id="c054R03" type="column" n="R03">眼疾治也鍼眼磨目並稱為要固也盖用鍼以季候</ab>
-<ab xml:id="c054R04" type="column" n="R04">與時日為重軌春以仲春與季春秋以仲秋與晩秋</ab>
-<ab xml:id="c054R05" type="column" n="R05">而擇天氣清爽快明而温暖日且以曦影鍼矣盖鍼</ab>
+<ab xml:id="c054R03" type="column" n="R03">眼疾治也鍼眼磨目並編為鞏固也蓋用鍼以季候</ab>
+<ab xml:id="c054R04" type="column" n="R04">與時日為重輒春以仲春與季春秋以仲秋與晩秋</ab>
+<ab xml:id="c054R05" type="column" n="R05">而擇天氣清爽快明而温暖日且以曦影鍼矣蓋鍼</ab>
 <ab xml:id="c054R06" type="column" n="R06">有浅深度然法於膿塗邊也實我門手術最巧者也</ab>
 <ab xml:id="c054R07" type="column" n="R07">不可弗慎乎療終而後宜以紺布為繃帶高枕倚坐</ab>
 <ab xml:id="c054R08" type="column" n="R08">三日或七日用大黄當皈湯也<hi rend="bracketed">有加減｜口傳</hi>保護間日點玄武</ab>
-<ab xml:id="c054R09" type="column" n="R09">散晝夜七次矣鍼後或妄揺動而有振寒發熱頭痛</ab>
-<ab xml:id="c054R10" type="column" n="R10">而眼珠膨脹疼痛者主治方法載諸目録於内障鍼</ab>
+<ab xml:id="c054R09" type="column" n="R09">散晝夜七次矣鍼後或<unclear>力</unclear>揺動而有振寒發熱頭痛</ab>
+<ab xml:id="c054R10" type="column" n="R10">而眼球膨脹疼痛者主治方法載諸目録於内障鍼</ab>
 <ab xml:id="c054L01" type="column" n="L01">篇矣</ab>
 <ab xml:id="c054L02" type="label" n="L02">水晶液突出</ab>
 <ab xml:id="c054L03" type="column" n="L03">此症軽者稱瞳子散大也重則為突出也</ab>
 <ab xml:id="c054L04" type="label" n="L04">治方</ab>
 <ab xml:id="c054L05" type="column" n="L05">平肝清火一方當皈各半湯主之宜點石羔丹也然</ab>
-<ab xml:id="c054L06" type="column" n="L06">水晶液突出者稚治症也</ab>
+<ab xml:id="c054L06" type="column" n="L06">水晶液突出者雑治症也</ab>
 <ab xml:id="c054L07" type="label" n="L07">硝子様液篇第十</ab>
 <ab xml:id="c054L08" type="label" n="L08">緑眼</ab>
-<ab xml:id="c054L09" type="column" n="L09">烏睛中貌而變於緑色故名矣或俗號青内障也</ab>
-<ab xml:id="c054L10" type="column" n="L10">然青内障者軌論水晶液篇於内障章矣此症</ab>
+<ab xml:id="c054L09" type="column" n="L09">烏睛中<unclear>統</unclear>而變於緑色故名矣或俗號青内障也</ab>
+<ab xml:id="c054L10" type="column" n="L10">然青内障者輒論水晶液篇於内障章矣此症</ab>
 <pb n="055" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/54"/>
-<ab xml:id="c055R01" type="column" n="R01">乃硝子液病也硝子液者在水晶液後也亦唖蘭</ab>
+<ab xml:id="c055R01" type="column" n="R01">乃硝子液病也硝子液者在水晶液後也亦喎蘭</ab>
 <ab xml:id="c055R02" type="column" n="R02">書中論黒翳而為羅紋膜病黒翳即黒内障也蘭</ab>
 <ab xml:id="c055R03" type="column" n="R03">人復可謂不精粹而已矣</ab>
 <ab xml:id="c055R04" type="label" n="R04">硝子液突出</ab>
-<ab xml:id="c055R05" type="column" n="R05">此症者更非出眼珠也瞳神膨脹而硝子液為突出</ab>
-<ab xml:id="c055R06" type="column" n="R06">也故眼珠之形容光澤更不變而至于失明也</ab>
+<ab xml:id="c055R05" type="column" n="R05">此症者更非出眼球也瞳神膨脹而硝子液為突出</ab>
+<ab xml:id="c055R06" type="column" n="R06">也故眼球之形容光澤更不變而至于失明也</ab>
 <ab xml:id="c055R07" type="label" n="R07">治方</ab>
-<ab xml:id="c055R08" type="column" n="R08">辛夷清凉湯兼用薫劑也宜用温鍼也亦秦皮湯</ab>
+<ab xml:id="c055R08" type="column" n="R08">辛夷清凉湯兼用薫劑也宜用温<unclear>鋉</unclear>也亦秦皮湯</ab>
 <ab xml:id="c055R09" type="column" n="R09">熨日十次矣</ab>
 <ab xml:id="c055R10" type="label" n="R10">網膜篇第十一</ab>
 <ab xml:id="c055L01" type="column" n="L01">所謂羅紋膜也在後室而齎持硝子様液也形如覆</ab>
-<ab xml:id="c055L02" type="column" n="L02">盆而褰襞前室於毛状靭帶也</ab>
+<ab xml:id="c055L02" type="column" n="L02">盆而<unclear>襲</unclear>麗前室於毛状靱帶也</ab>
 <ab xml:id="c055L03" type="label" n="L03">羞明眼</ab>
 <ab xml:id="c055L04" type="column" n="L04">此症者不能視明處也欲強而視則涙涕湧出而不泹</ab>
 <ab xml:id="c055L05" type="column" n="L05">也多胎毒眼或有疫眼風眼等也</ab>
@@ -1041,7 +1041,7 @@
 <ab xml:id="c055L07" type="column" n="L07">胎毒者宜消毒湯也風眼者用防風通聖散點神</ab>
 <ab xml:id="c055L08" type="column" n="L08">液丹佳也</ab>
 <ab xml:id="c055L09" type="label" n="L09">乏弱眼</ab>
-<ab xml:id="c055L10" type="column" n="L10">視物而不次其品彙強盯則如痛而不痛或如涙<unclear>出</unclear></ab>
+<ab xml:id="c055L10" type="column" n="L10">視物而不次其品彙強盯則如痛而不痛或如涙出</ab>
 <pb n="056" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/55"/>
 <ab xml:id="c056R01" type="column" n="R01">而不出慎々意不快也</ab>
 <ab xml:id="c056R02" type="label" n="R02">治方</ab>
@@ -1050,19 +1050,19 @@
 <ab xml:id="c056R05" type="column" n="R05">失位而過度者乎此症又失位而不及者也過強眼者</ab>
 <ab xml:id="c056R06" type="column" n="R06">我邦未曾有也類於近視眼而可乎</ab>
 <ab xml:id="c056R07" type="label" n="R07">晩盲眼</ab>
-<ab xml:id="c056R08" type="column" n="R08">稱鷄眼者是也其症自黄昏眵闇而夜益失明矣蘭</ab>
-<ab xml:id="c056R09" type="column" n="R09">書有謂晝盲眼盖其症反之而謂夜則聰明也晝盲之</ab>
+<ab xml:id="c056R08" type="column" n="R08">稱鷄眼者是也其症自黄昏眊闇而夜益失明矣蘭</ab>
+<ab xml:id="c056R09" type="column" n="R09">書有謂晝盲眼蓋其症反之而謂夜則<unclear>聡</unclear>明也晝盲之</ab>
 <ab xml:id="c056R10" type="column" n="R10">症復不在我邦也</ab>
 <ab xml:id="c056L01" type="label" n="L01">治方</ab>
-<ab xml:id="c056L02" type="column" n="L02">四苓散加用夏枯草也盖本以唐嬰兒宜兼用丸藥也</ab>
+<ab xml:id="c056L02" type="column" n="L02">四苓散加用夏枯草也蓋木以唐嬰兒宜兼用丸茉也</ab>
 <ab xml:id="c056L03" type="column" n="L03"><hi rend="bracketed">方口｜傳</hi></ab>
 <ab xml:id="c056L04" type="label" n="L04">近視眼</ab>
 <ab xml:id="c056L05" type="column" n="L05">近眼也多過鋭氣而水晶<hi rend="bracketed">液</hi>位於前室也復有稱遠視</ab>
-<ab xml:id="c056L06" type="column" n="L06">眼者乃衰而水晶液潜於後室也故不能近視也廼</ab>
-<ab xml:id="c056L07" type="column" n="L07">老衰者大然矣壮年如是者乃病也</ab>
+<ab xml:id="c056L06" type="column" n="L06">眼者乃衰而水晶液潜於後室也故不能近視也迺</ab>
+<ab xml:id="c056L07" type="column" n="L07">老衰者僉然矣壮年如是者乃病也</ab>
 <ab xml:id="c056L08" type="label" n="L08">治方</ab>
 <ab xml:id="c056L09" type="column" n="L09">近視眼者遠志菖蒲丸主之遠視眼者天門地黄</ab>
-<ab xml:id="c056L10" type="column" n="L10">丸主之點藥兩症偕宜玉花丹也</ab>
+<ab xml:id="c056L10" type="column" n="L10">丸主之點茉兩症偕宜玉花丹也</ab>
 <pb n="057" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/56"/>
 <ab xml:id="c057R01" type="label" n="R01">半形眼</ab>
 <ab xml:id="c057R02" type="column" n="R02">視萬物其形半見也雖同於瞳子縮小少異也縮</ab>
@@ -1072,38 +1072,38 @@
 <ab xml:id="c057R06" type="label" n="R06">治方</ab>
 <ab xml:id="c057R07" type="column" n="R07">瞳子縮小同於方法也</ab>
 <ab xml:id="c057R08" type="label" n="R08">黒點眼</ab>
-<ab xml:id="c057R09" type="column" n="R09">此症也自外監察而非有黒點眼珠然端美頗如無</ab>
-<ab xml:id="c057R10" type="column" n="R10">疾病矣病夫問如蝿羽者翻飜也盖網膜中之障</ab>
+<ab xml:id="c057R09" type="column" n="R09">此症也自外監察而非有黒點眼球然<unclear>麗</unclear>美頗如無</ab>
+<ab xml:id="c057R10" type="column" n="R10">疾病矣病夫闇如蝿羽者翩飜也蓋網膜中之障</ab>
 <ab xml:id="c057L01" type="column" n="L01">而異於真内障也亦蘭書有稱黒障者乃瞳子散</ab>
-<ab xml:id="c057L02" type="column" n="L02">大也曾瞳孔開則察之太黒矣故誤謂黒障乎或</ab>
+<ab xml:id="c057L02" type="column" n="L02">大也曾瞳孔開則察之太黒矣故誤謂黒障<unclear>乎</unclear>或</ab>
 <ab xml:id="c057L03" type="column" n="L03">睫毛亂生而萬物形體光彩射入亂毛間則如蝿毛者</ab>
-<ab xml:id="c057L04" type="column" n="L04">翻飛也無睫毛錯綜而為障者也軌睫毛眵暗而此症</ab>
+<ab xml:id="c057L04" type="column" n="L04"><unclear>闇</unclear>飛也無睫毛錯綜而為障者也輒睫毛眊暗而此症</ab>
 <ab xml:id="c057L05" type="column" n="L05">亦異也</ab>
 <ab xml:id="c057L06" type="label" n="L06">治方</ab>
 <ab xml:id="c057L07" type="column" n="L07">内障同於方法而有少異也<hi rend="bracketed">口傳</hi></ab>
 <ab xml:id="c057L08" type="label" n="L08">垂羅眼</ab>
 <ab xml:id="c057L09" type="column" n="L09">黒點眼一變症而自外察則如無疾病然視物則</ab>
-<ab xml:id="c057L10" type="column" n="L10">如隔羅布也亦有稱隔霧眼者盖同症而重者</ab>
+<ab xml:id="c057L10" type="column" n="L10">如隔羅布也亦有稱隔霧眼者蓋同症而重者</ab>
 <pb n="058" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/57"/>
-<ab xml:id="c058R01" type="column" n="R01">也兩症大強膜裏網膜際催膿也</ab>
+<ab xml:id="c058R01" type="column" n="R01">也兩症僉強膜裏網膜際催膿也</ab>
 <ab xml:id="c058R02" type="label" n="R02">治方</ab>
-<ab xml:id="c058R03" type="column" n="R03">兩症俱鍼而祓水様液以宜用當皈地黄湯也點</ab>
-<ab xml:id="c058R04" type="column" n="R04">藥用玉花丹也</ab>
+<ab xml:id="c058R03" type="column" n="R03">兩症但鍼而祓水様液以宜用當皈地黄湯也點</ab>
+<ab xml:id="c058R04" type="column" n="R04">茉用玉花丹也</ab>
 <ab xml:id="c058R05" type="label" n="R05">異色眼</ab>
-<ab xml:id="c058R06" type="column" n="R06">雖不變形容然其色變也盖天行赤眼及疫眼風眼</ab>
+<ab xml:id="c058R06" type="column" n="R06">雖不變形容然其色變也蓋天行赤眼及疫眼風眼</ab>
 <ab xml:id="c058R07" type="column" n="R07">類疼痛而涙出羞明者乃物影帶五彩也就原病可</ab>
 <ab xml:id="c058R08" type="column" n="R08">療然所為網膜也</ab>
 <ab xml:id="c058R09" type="label" n="R09">兩形眼</ab>
-<ab xml:id="c058R10" type="column" n="R10">視物則品彙顯二形也盖以指押大眥則顯金輪也</ab>
+<ab xml:id="c058R10" type="column" n="R10">視物則品彙顕二形也蓋以脂押大眥則顕金輪也</ab>
 <ab xml:id="c058L01" type="column" n="L01">乃網膜邪而水晶液失位反映不正整故也兩形症</ab>
-<ab xml:id="c058L02" type="column" n="L02">復反映不正而顯二形也</ab>
+<ab xml:id="c058L02" type="column" n="L02">復反映不正而顕二形也</ab>
 <ab xml:id="c058L03" type="label" n="L03">治方</ab>
 <ab xml:id="c058L04" type="column" n="L04">半形一變症也重者用鉛糖軽者點神液丹也宜加</ab>
 <ab xml:id="c058L05" type="column" n="L05">味四物湯加用菊花大也</ab>
 <ab xml:id="c058L06" type="label" n="L06">斜視眼</ab>
 <ab xml:id="c058L07" type="column" n="L07">習俗號藪白眼者是也漢謂通睛也然通睛者</ab>
 <ab xml:id="c058L08" type="column" n="L08">瞳子不動也稱藪白眼者烏睛倚而不有不動</ab>
-<ab xml:id="c058L09" type="column" n="L09">也盖烏睛倚而觀正面則斜眼而視者稱斜視眼</ab>
+<ab xml:id="c058L09" type="column" n="L09">也蓋烏睛倚而觀正面則斜眼而視者稱斜視眼</ab>
 <ab xml:id="c058L10" type="column" n="L10">也亦不能眼球動而真視則傾頭者號斜動眼也</ab>
 <pb n="059" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/58"/>
 <ab xml:id="c059R01" type="column" n="R01">其症雖相同然異也</ab>
@@ -1111,44 +1111,44 @@
 <ab xml:id="c059R03" type="column" n="R03">紺布作小孔常可蔽眼也釣藤湯主之斜動眼肯</ab>
 <ab xml:id="c059R04" type="column" n="R04">不治也</ab>
 <ab xml:id="c059R05" type="label" n="R05">斜形眼</ab>
-<ab xml:id="c059R06" type="column" n="R06">察之則無異而躬觀物則萬象大如屈曲或有倒</ab>
+<ab xml:id="c059R06" type="column" n="R06">察之則無異而躬觀物則萬象僉如屈曲或有倒</ab>
 <ab xml:id="c059R07" type="column" n="R07">映者然同症也</ab>
 <ab xml:id="c059R08" type="label" n="R08">治方</ab>
 <ab xml:id="c059R09" type="column" n="R09">宜大柴胡湯合釣藤湯也亦兼用龍胆丸佳也多有</ab>
-<ab xml:id="c059R10" type="column" n="R10">有二間家也倒映症者便大怒則治矣盖坎陷水晶</ab>
-<ab xml:id="c059L01" type="column" n="L01">液也故大怒則依怒増勢故自出也可謂絶妙而</ab>
+<ab xml:id="c059R10" type="column" n="R10">有癎家也倒映症者便大怒則治矣蓋坎陷水晶</ab>
+<ab xml:id="c059L01" type="column" n="L01">液也故大怒則依怒增勢故自出也可謂絶妙而</ab>
 <ab xml:id="c059L02" type="column" n="L02">神術乎</ab>
 <ab xml:id="c059L03" type="label" n="L03">大患後生翳</ab>
 <ab xml:id="c059L04" type="column" n="L04">諸症病大患而後為翳也庸醫稱虚眼九國方</ab>
-<ab xml:id="c059L05" type="column" n="L05">言號病眵也多變内障也</ab>
+<ab xml:id="c059L05" type="column" n="L05">言號病眊也多變内障也</ab>
 <ab xml:id="c059L06" type="label" n="L06">治方</ab>
 <ab xml:id="c059L07" type="column" n="L07">十一味腎氣丸主之曾雖變於内障更用此方治</ab>
 <ab xml:id="c059L08" type="column" n="L08">矣</ab>
 <ab xml:id="c059L09" type="label" n="L09">總括篇第十二</ab>
 <ab xml:id="c059L10" type="label" n="L10">瘡瘍</ab>
 <pb n="060" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/59"/>
-<ab xml:id="c060R01" type="column" n="R01">習俗稱目瘡者是也盖出於白膜與角膜間而催</ab>
+<ab xml:id="c060R01" type="column" n="R01">習俗稱目瘡者是也蓋出於白膜與角膜間而催</ab>
 <ab xml:id="c060R02" type="column" n="R02">膿也蘭人細論以大眥瘍或謂潰瘍亦白膜瘡痕</ab>
-<ab xml:id="c060R03" type="column" n="R03">或謂潰瘍亦角膜膿瘍或謂潰瘍也盖其依形</ab>
+<ab xml:id="c060R03" type="column" n="R03">或謂潰瘍亦角膜膿瘍或謂潰瘍也蓋其依形</ab>
 <ab xml:id="c060R04" type="column" n="R04">状而雖區々名肯無方法異也</ab>
 <ab xml:id="c060R05" type="label" n="R05">治方</ab>
-<ab xml:id="c060R06" type="column" n="R06">黄連解毒湯主之點藥用神液而後換玉花丹也</ab>
-<ab xml:id="c060R07" type="column" n="R07">盖経日者宜敷烏鋭膏少許或硬如疣者鍼而痕</ab>
+<ab xml:id="c060R06" type="column" n="R06">黄連解毒湯主之點茉用神液而後換玉花丹也</ab>
+<ab xml:id="c060R07" type="column" n="R07">蓋経日者宜敷烏鋭膏少許或硬如疣者鍼而痕</ab>
 <ab xml:id="c060R08" type="column" n="R08">用祓角散摩後宜玉花丹也</ab>
 <ab xml:id="c060R09" type="label" n="R09">創傷眼</ab>
-<ab xml:id="c060R10" type="column" n="R10">疾目或稱撲目也盖疾目者損傷而得創故太疼痛而</ab>
+<ab xml:id="c060R10" type="column" n="R10">突目或稱撲目也蓋突目者損傷而得創故太疼痛而</ab>
 <ab xml:id="c060L01" type="column" n="L01">膨脹也撲目者觸物而大膨脹而炊熱疼痛且出脉也</ab>
 <ab xml:id="c060L02" type="column" n="L02">故誤治則變網膜病於諸症也嘗創傷眼者須更</ab>
 <ab xml:id="c060L03" type="column" n="L03">雖疼痛然頓刻止粗如治故庸醫怠慢而失保護則</ab>
-<ab xml:id="c060L04" type="column" n="L04">再發振疼熱痛煩擾悶躁喚叫苦楚不可言幾殆</ab>
-<ab xml:id="c060L05" type="column" n="L05">亟非疼痛止百薬漢如無效遂至于失明也業此技</ab>
-<ab xml:id="c060L06" type="column" n="L06">者雖聖智非以望聞問切四不能奏效也唖蘭雖瞼</ab>
-<ab xml:id="c060L07" type="column" n="L07">創創涙阜毁損角膜創剛膜創葡萄膜創等次於</ab>
-<ab xml:id="c060L08" type="column" n="L08">諸症然無異大羅紋膜中凝固瘀血而失明也</ab>
+<ab xml:id="c060L04" type="column" n="L04">再發振疼熱痛煩擾悶躁喚叫苦楚不可言幾斃</ab>
+<ab xml:id="c060L05" type="column" n="L05">亟非疼痛止百茉漢如無效遂至于失明也業此技</ab>
+<ab xml:id="c060L06" type="column" n="L06">者雖聖智非以望聞問切四不能奏效也喎蘭雖瞼</ab>
+<ab xml:id="c060L07" type="column" n="L07">創創涙阜毀損角膜創剛膜創葡萄膜創等次於</ab>
+<ab xml:id="c060L08" type="column" n="L08">諸症然無異僉羅紋膜中凝固瘀血而失明也</ab>
 <ab xml:id="c060L09" type="label" n="L09">治方</ab>
-<ab xml:id="c060L10" type="column" n="L10">雖創傷無膿者大宜玄武散催膿者多至於失明也</ab>
+<ab xml:id="c060L10" type="column" n="L10">雖創傷無膿者僉宜玄武散催膿者多至於失明也</ab>
 <pb n="061" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/60"/>
-<ab xml:id="c061R01" type="column" n="R01">盖膿者點神液丹一二次必輟而拒向失明者可謂玄</ab>
+<ab xml:id="c061R01" type="column" n="R01">蓋膿者點神液丹一二次必輟而拒向失明者可謂玄</ab>
 <ab xml:id="c061R02" type="column" n="R02">妙而且奇也故疼痛太甚催膿者登可點神液丹也</ab>
 <ab xml:id="c061R03" type="column" n="R03">且瞳孔中見血色者乃鍼用於烏睛一分宜去惡血誤</ab>
 <ab xml:id="c061R04" type="column" n="R04">莫使觸於強膜矣哉</ab>
@@ -1160,31 +1160,31 @@
 <ab xml:id="c061R10" type="label" n="R10">治</ab>
 <ab xml:id="c061L01" type="column" n="L01">眼胞有核者宜破血防風散結湯主之眉稜骨疼</ab>
 <ab xml:id="c061L02" type="column" n="L02">痛者宜選奇湯眶腫痛者宜決明湯軽者正氣天</ab>
-<ab xml:id="c061L03" type="column" n="L03">香湯佳也至重而瞹者加味當皈湯主之點藥各</ab>
+<ab xml:id="c061L03" type="column" n="L03">香湯佳也至重而<unclear>瞹</unclear>者加味當皈湯主之點茉各</ab>
 <ab xml:id="c061L04" type="column" n="L04">隨於其宜也</ab>
 <ab xml:id="c061L05" type="label" n="L05">上氣膜</ab>
-<ab xml:id="c061L06" type="column" n="L06">稱上氣膜者軌通稱而所以雑膜也其形状如天行</ab>
+<ab xml:id="c061L06" type="column" n="L06">稱上氣膜者輒通稱而所以雜膜也其形状如天行</ab>
 <ab xml:id="c061L07" type="column" n="L07">赤眼或如暴風客熱而如鷄冠脉大出也然軽者血色</ab>
 <ab xml:id="c061L08" type="column" n="L08">真赤也重者紫赤而頗帶黄彩也手足厥冷寒慄</ab>
-<ab xml:id="c061L09" type="column" n="L09">戰齒烘々蒸熱久之漸定如眠如醒津々汗出暢然</ab>
-<ab xml:id="c061L10" type="column" n="L10">驚醒開眼而發前候殆似瘧病轉如桂葛症心神逆</ab>
+<ab xml:id="c061L09" type="column" n="L09">戰齒烘々蒸熱久之漸定如眠如醒津々汗出惕然</ab>
+<ab xml:id="c061L10" type="column" n="L10">驚醒開眼而發前候殆似痙病轉如桂葛症心神逆</ab>
 <pb n="062" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/61"/>
-<ab xml:id="c062R01" type="column" n="R01">上而氣息奄々飲餌俱廢忽暈倒昏憒煩躁呻吟</ab>
-<ab xml:id="c062R02" type="column" n="R02">不遑進藥頃刻厥極蘇應益劇五越日病崇頓復而</ab>
-<ab xml:id="c062R03" type="column" n="R03">脉膜累々如敗絮漸々壅塞於瞳神也盖黴毒衝上</ab>
-<ab xml:id="c062R04" type="column" n="R04">部心虚肝亢脾氣不化卒然發兹症也凡稱膜者謂</ab>
-<ab xml:id="c062R05" type="column" n="R05">紅紫之脉重層於白膜者也或有自上懸者或有</ab>
-<ab xml:id="c062R06" type="column" n="R06">自下係者或有自左右繫者矣白膜自四邊靡者號</ab>
-<ab xml:id="c062R07" type="column" n="R07">上氣膜也乃以釣鍼揚則浮揚也他大不揚也統稱四</ab>
+<ab xml:id="c062R01" type="column" n="R01">上而氣息奄々飲餌俱廢忽暈倒昏憤煩躁呻吟</ab>
+<ab xml:id="c062R02" type="column" n="R02">不遑進<unclear>茉</unclear>頃刻疲極羸憊益劇五越日病<unclear>崇</unclear>頓復而</ab>
+<ab xml:id="c062R03" type="column" n="R03">脈膜累々如敗絮漸々壅塞於瞳神也蓋<unclear>徽</unclear>毒衝上</ab>
+<ab xml:id="c062R04" type="column" n="R04">部心虚肝亢脾氣不化卒然及茲症也凡稱膜者謂</ab>
+<ab xml:id="c062R05" type="column" n="R05">紅紫之脈重層於白膜者也或有自上懸者或有</ab>
+<ab xml:id="c062R06" type="column" n="R06">自下係者或有自左右繫者矣白膜自四邊<unclear>麋</unclear>者號</ab>
+<ab xml:id="c062R07" type="column" n="R07">上氣膜也乃以釣鍼<unclear>場</unclear>則浮揚也他倶不揚也統稱四</ab>
 <ab xml:id="c062R08" type="column" n="R08">十八膜各症論於白膜篇也亦稱障者謂白膜裏諸</ab>
-<ab xml:id="c062R09" type="column" n="R09">症是稱二十四障也四十八膜二十四障者廼所號於眼科</ab>
+<ab xml:id="c062R09" type="column" n="R09">症是稱二十四障也四十八膜二十四障者迺所號於眼科</ab>
 <ab xml:id="c062R10" type="column" n="R10">者流也</ab>
 <ab xml:id="c062L01" type="label" n="L01">治方</ab>
-<ab xml:id="c062L02" type="column" n="L02">童劑主之外治宜以鈎鍼截脉條而點玄武散童</ab>
-<ab xml:id="c062L03" type="column" n="L03">飲而後宜辛夷清凉湯加大黄也若諸症相繋搏者</ab>
-<ab xml:id="c062L04" type="column" n="L04">以望聞問切要吟點情態嗟稱今之眼科者僅傳</ab>
+<ab xml:id="c062L02" type="column" n="L02">董劑主之外治宜以鈎鍼截脈條而點玄武散董</ab>
+<ab xml:id="c062L03" type="column" n="L03">終而後宜辛夷清凉湯加大黄也若諸症相擊搏者</ab>
+<ab xml:id="c062L04" type="column" n="L04">以望聞問切要吟<unclear>點</unclear>情態嘆稱今之眼科者僅傳</ab>
 <ab xml:id="c062L05" type="column" n="L05">五輪八廓説急於鬻己術往々致呉牛望丹過矣</ab>
-<ab xml:id="c062L06" type="column" n="L06">嘗以有初學術未精欲早施之於事列莊子之見卵</ab>
+<ab xml:id="c062L06" type="column" n="L06">嘗以有初學術未精欲早施之於事<unclear>列</unclear>莊子之見卵</ab>
 <ab xml:id="c062L07" type="column" n="L07">求時夜之譬以警之其可不謹哉</ab>
 <pb n="063" facs="https://kokusho.nijl.ac.jp/biblio/300055625/canvas/62"/>
 <ab xml:id="c063R01" type="label" n="R01">眼科啓蒙終</ab>
